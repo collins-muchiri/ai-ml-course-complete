@@ -53,7 +53,9 @@ def main() -> int:
         print("Result: INCOMPLETE. Run:  pip install -r requirements.txt")
 
     if not dl_ok and core_ok:
-        print("Note: DL stack missing - fine for now. Install with:  pip install -r requirements-dl.txt")
+        print(
+            "Note: DL stack missing - fine for now. Install with:  pip install -r requirements-dl.txt"
+        )
 
     return 0 if core_ok else 1
 
