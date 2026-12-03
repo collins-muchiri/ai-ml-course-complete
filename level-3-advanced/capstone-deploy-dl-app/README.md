@@ -60,3 +60,8 @@ the strongest portfolio proof there is.
 This is the portfolio centerpiece for Level 3 and the natural springboard to
 Capstone IV, where the same rigor applies to reproducing a published paper.
 Log completion in [`progress/PROGRESS_TRACKER.md`](../../progress/PROGRESS_TRACKER.md).
+
+
+## Production readiness assessment
+
+Use the [Production Readiness Checklist](PRODUCTION_READINESS_CHECKLIST.md) as the acceptance criteria for the final submission. A deployed public demo is only one part of the evidence; the capstone must also demonstrate validation, tests, monitoring, rollback, responsible-use boundaries and reproducibility.
