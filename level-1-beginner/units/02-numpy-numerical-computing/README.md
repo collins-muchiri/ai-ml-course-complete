@@ -22,9 +22,9 @@ An `ndarray` is one contiguous block of memory described by a `dtype`, a `shape`
 
 ```python
 a = np.arange(12).reshape(3, 4)
-a.shape      # (3, 4)
-a.dtype      # int64
-a.strides    # (32, 8)  bytes
+a.shape  # (3, 4)
+a.dtype  # int64
+a.strides  # (32, 8)  bytes
 ```
 
 Creation: `np.array`, `np.zeros`, `np.ones`, `np.arange`, `np.linspace`, and the modern random API `rng = np.random.default_rng(42)` with `rng.random`, `rng.integers`, `rng.normal`. Reshaping and stacking: `reshape` returns a view when possible, `vstack`/`hstack` glue arrays. Basic slices are **views** — mutating them mutates the parent — while boolean masks and fancy indexing return **copies**.
