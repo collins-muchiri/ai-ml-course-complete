@@ -73,7 +73,7 @@ Check your understanding with a 10-question knowledge quiz and three practical c
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — lab (offline; one ROC figure)
+- [08-model-evaluation.ipynb](08-model-evaluation.ipynb) — lab (offline; one ROC figure)
 - [assessment.md](assessment.md) — quiz, practicals, and grading rubric
 - [project/README.md](project/README.md) — Evaluation audit specification
 
