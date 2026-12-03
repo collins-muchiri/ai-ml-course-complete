@@ -192,12 +192,32 @@ Open [`progress/PROGRESS_TRACKER.md`](progress/PROGRESS_TRACKER.md), copy it int
 
 ---
 
-## Resources
+## Learning resources
 
-- [`resources/DATASETS.md`](resources/DATASETS.md) — every dataset used in the course, all free
-- [`resources/TOOLS.md`](resources/TOOLS.md) — the complete free toolchain
-- [`resources/YOUTUBE_LIBRARY.md`](resources/YOUTUBE_LIBRARY.md) — curated video lessons per unit
-- [`resources/RESEARCH_PAPERS.md`](resources/RESEARCH_PAPERS.md) — arXiv papers referenced from Unit 15 onward
+Start with the [course navigation index](NAVIGATION.md) and progress through the four levels in sequence. Each unit includes its own lesson notes, notebook lab, assessment and mini-project. The references below are free companion materials for study, implementation and research.
+
+### Course resource library
+
+| Resource | Use it for |
+|---|---|
+| [Free toolchain](resources/TOOLS.md) | Local setup, free notebook/GPU environments, core libraries, hosting and notebook hygiene |
+| [Dataset catalogue](resources/DATASETS.md) | Dataset sources, access methods and the units/capstones that use them |
+| [Video lesson library](resources/YOUTUBE_LIBRARY.md) | Curated free walkthroughs mapped to the course topics |
+| [Research paper library](resources/RESEARCH_PAPERS.md) | Open papers and reading sequence for deep learning, transformers, generative models and LLM engineering |
+| [Progress tracker](progress/PROGRESS_TRACKER.md) | Record unit, assessment and capstone completion |
+
+### Official technical documentation
+
+- **Python and data work:** [Python tutorial](https://docs.python.org/3/tutorial/), [NumPy](https://numpy.org/doc/), [pandas](https://pandas.pydata.org/docs/), [SciPy](https://docs.scipy.org/doc/scipy/), [Matplotlib](https://matplotlib.org/stable/), [seaborn](https://seaborn.pydata.org/) and [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html).
+- **Deep learning:** [PyTorch tutorials](https://pytorch.org/tutorials/) and [torchvision documentation](https://pytorch.org/vision/stable/index.html).
+- **NLP and LLM engineering:** [Hugging Face Transformers](https://huggingface.co/docs/transformers/index), [Datasets](https://huggingface.co/docs/datasets/index) and [PEFT](https://huggingface.co/docs/peft/index).
+- **Production and experiment tracking:** [MLflow documentation](https://mlflow.org/docs/latest/index.html), [FastAPI](https://fastapi.tiangolo.com/), [DVC](https://dvc.org/doc) and [GitHub Actions](https://docs.github.com/en/actions).
+
+### Free learning and compute platforms
+
+Use [Google Colab](https://colab.research.google.com/) or [Kaggle Notebooks](https://www.kaggle.com/code) when local hardware is limited. The free tiers and available accelerators can change; check their current limits before starting long training runs. The course can also be completed locally for the foundation and classical-ML units.
+
+**Study rule:** watch a lesson, reproduce the method in the unit notebook, complete the assessment and mini-project, then document the result. Do not treat a completed video playlist as a substitute for working code or a validated capstone.
 
 ---
 
