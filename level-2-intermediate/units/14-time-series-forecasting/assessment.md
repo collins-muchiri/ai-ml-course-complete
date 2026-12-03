@@ -82,9 +82,9 @@ about where the signal lives?
 Identify each and write the corrected line(s):
 
 ```python
-X['roll_mean'] = series.rolling(12).mean()      # feature for time t
+X["roll_mean"] = series.rolling(12).mean()  # feature for time t
 train, test = series.sample(frac=0.8), series.drop(train.index)
-model.fit(X_train_full, y_train_full)          # fitted on all rows, then split
+model.fit(X_train_full, y_train_full)  # fitted on all rows, then split
 ```
 
 Explain in one sentence per bug why it inflates backtest scores.
