@@ -3,6 +3,7 @@
 The core RAG notebook remains offline. This module is an optional extension;
 it uses Python's standard library and never requires credentials.
 """
+
 from __future__ import annotations
 
 import json
@@ -60,9 +61,9 @@ class OllamaGenerator:
         if not prompt.strip():
             raise ValueError("Prompt must not be empty.")
 
-        payload = json.dumps(
-            {"model": self.model, "prompt": prompt, "stream": False}
-        ).encode("utf-8")
+        payload = json.dumps({"model": self.model, "prompt": prompt, "stream": False}).encode(
+            "utf-8"
+        )
         request = Request(
             f"{self.host}/api/generate",
             data=payload,
