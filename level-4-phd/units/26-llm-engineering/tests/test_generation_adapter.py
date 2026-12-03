@@ -3,8 +3,8 @@ from __future__ import annotations
 
 import json
 import unittest
-from unittest.mock import patch
 from typing import Self
+from unittest.mock import patch
 from urllib.error import URLError
 from urllib.request import Request
 
