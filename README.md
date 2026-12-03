@@ -20,6 +20,12 @@ This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **t
 
 ---
 
+## How this course relates to the Kamama Data Analysis Academy
+
+This repository is the **Python-first AI/ML specialization** in the learning pathway. The [Kamama Data Analysis Academy](https://github.com/collins-muchiri/kamama-data-analysis-academy) develops broad analytical foundations across Python and R, including statistics, SQL, data preparation and research practice. This course extends those foundations into machine learning, deep learning, LLM engineering, deployment and MLOps. There is intentional reinforcement in the early units; the two repositories serve different learning goals rather than being duplicate copies.
+
+**Target learner:** beginner-entry through advanced and research practice, delivered in four progressive levels. No prior ML experience is required to begin Level 1; Levels 2–4 assume the preceding units and progressively stronger Python, mathematics and software-engineering skills.
+
 ## The four levels
 
 | Level | Folder | Units | Focus | Capstone |
@@ -32,6 +38,10 @@ This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **t
 Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4–6 weeks at 10 h/week.
 
 ---
+
+## Navigation
+
+Use the [course navigation index](NAVIGATION.md) for a compact stage-by-stage route through lessons, capstones, environment setup and progress tracking. The notebooks are named after their lesson folders, making the file path identify the topic without relying on a generic `notebook.ipynb` name.
 
 ## Full unit index
 
@@ -121,6 +131,8 @@ Each level folder contains `units/NN-topic/` (README, notebook, assessment, proj
 ---
 
 ## Quickstart
+
+The default local environment supports Levels 1–2. Install the expanded deep-learning and production stack only when you reach Level 3. On Windows, run the setup script from Git Bash or WSL; alternatively create and activate the virtual environment in PowerShell using the commands in [the setup notes](NAVIGATION.md).
 
 ```bash
 git clone https://github.com/collins-muchiri/ai-ml-course-complete.git
