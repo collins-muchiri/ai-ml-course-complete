@@ -2,7 +2,7 @@
 # Rules: self-contained, fast (<2 min), no network downloads, no heavy training.
 # Add a notebook here only when it meets the rules.
 
-level-1-beginner/units/01-python-foundations/notebook.ipynb
-level-1-beginner/units/02-numpy-numerical-computing/notebook.ipynb
-level-1-beginner/units/05-linear-algebra/notebook.ipynb
-level-3-advanced/units/15-neural-networks-from-scratch/notebook.ipynb
+level-1-beginner/units/01-python-foundations/01-python-foundations.ipynb
+level-1-beginner/units/02-numpy-numerical-computing/02-numpy-numerical-computing.ipynb
+level-1-beginner/units/05-linear-algebra/05-linear-algebra.ipynb
+level-3-advanced/units/15-neural-networks-from-scratch/15-neural-networks-from-scratch.ipynb
