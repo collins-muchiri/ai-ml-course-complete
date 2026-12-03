@@ -2,6 +2,7 @@
 
 This is a static validation gate. It does not claim that every notebook executes.
 """
+
 from __future__ import annotations
 
 import ast
@@ -41,16 +42,22 @@ for level, expected_count in LEVELS.items():
         if notebook.is_file():
             try:
                 data = json.loads(notebook.read_text(encoding="utf-8"))
-                require(data.get("nbformat") == 4, f"{notebook.relative_to(ROOT)}: expected nbformat 4")
+                require(
+                    data.get("nbformat") == 4, f"{notebook.relative_to(ROOT)}: expected nbformat 4"
+                )
                 require(
                     isinstance(data.get("cells"), list) and bool(data["cells"]),
                     f"{notebook.relative_to(ROOT)}: missing cells",
                 )
                 for index, cell in enumerate(data.get("cells", [])):
-                    require(cell.get("cell_type") in {"markdown", "code", "raw"},
-                            f"{notebook.relative_to(ROOT)}: invalid cell type at {index}")
-                    require(isinstance(cell.get("source"), (str, list)),
-                            f"{notebook.relative_to(ROOT)}: invalid source at cell {index}")
+                    require(
+                        cell.get("cell_type") in {"markdown", "code", "raw"},
+                        f"{notebook.relative_to(ROOT)}: invalid cell type at {index}",
+                    )
+                    require(
+                        isinstance(cell.get("source"), (str, list)),
+                        f"{notebook.relative_to(ROOT)}: invalid source at cell {index}",
+                    )
             except (OSError, json.JSONDecodeError) as exc:
                 errors.append(f"{notebook.relative_to(ROOT)}: invalid JSON ({exc})")
 
@@ -70,5 +77,9 @@ if errors:
     for error in errors:
         print(f" - {error}")
     sys.exit(1)
-print("PASSED: unit guides, assessment/project entry points, notebook structures and Python syntax.")
-print("NOTE: notebook execution is limited to the explicit smoke-test list in .ci/notebook-smoke.txt.")
+print(
+    "PASSED: unit guides, assessment/project entry points, notebook structures and Python syntax."
+)
+print(
+    "NOTE: notebook execution is limited to the explicit smoke-test list in .ci/notebook-smoke.txt."
+)
