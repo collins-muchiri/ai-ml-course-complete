@@ -1,4 +1,4 @@
-# Unit 15 — Assessment
+# Unit 15 , Assessment
 
 ## Knowledge quiz
 
@@ -84,16 +84,16 @@
 
 ## Answer key
 
-1. B — composition of affine maps is affine, so depth adds nothing without nonlinearity.
-2. C — ReLU passes active inputs through unchanged, so its slope there is 1.
-3. A — softmax + cross-entropy collapses to (predicted probabilities minus one-hot target), averaged over the batch.
-4. B — He initialization doubles the variance of a unit-variance init to compensate for ReLU zeroing half the inputs.
-5. B — a ReLU unit with zero output for every input also has zero gradient forever.
-6. B — backprop is the chain rule applied in reverse order of the forward graph, reusing intermediates.
-7. B — with near-uniform predictions, loss per sample is -log(0.5) = log(2).
-8. B — cross-entropy with softmax yields the simple, strong (P - t) gradient and aligns with probability outputs.
-9. B — the central difference is symmetric and accurate to O(eps^2).
-10. C — autograd records operations and differentiates through them automatically.
+1. B , composition of affine maps is affine, so depth adds nothing without nonlinearity.
+2. C , ReLU passes active inputs through unchanged, so its slope there is 1.
+3. A , softmax + cross-entropy collapses to (predicted probabilities minus one-hot target), averaged over the batch.
+4. B , He initialization doubles the variance of a unit-variance init to compensate for ReLU zeroing half the inputs.
+5. B , a ReLU unit with zero output for every input also has zero gradient forever.
+6. B , backprop is the chain rule applied in reverse order of the forward graph, reusing intermediates.
+7. B , with near-uniform predictions, loss per sample is -log(0.5) = log(2).
+8. B , cross-entropy with softmax yields the simple, strong (P - t) gradient and aligns with probability outputs.
+9. B , the central difference is symmetric and accurate to O(eps^2).
+10. C , autograd records operations and differentiates through them automatically.
 
 ## Grading rubric
 

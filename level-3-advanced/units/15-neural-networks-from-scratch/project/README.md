@@ -1,9 +1,9 @@
-# Unit 15 Project — Deep micrograd
+# Unit 15 Project , Deep micrograd
 
 ## Goal
 
-Build a **scalar autograd engine** in pure Python — the same idea Karpathy's
-micrograd teaches in video form — and use it to train a tiny neural network on
+Build a **scalar autograd engine** in pure Python , the same idea Karpathy's
+micrograd teaches in video form , and use it to train a tiny neural network on
 XOR. When you finish, `.backward()` will hold no mystery: you will have
 implemented it, topological sort and all.
 
@@ -46,10 +46,10 @@ correct.
 
 ## Deliverables
 
-1. `engine.py` — the `Value` class with `backward()`.
-2. `nn.py` — `Neuron`, `Layer`, `MLP` built on `Value`.
-3. `train_xor.py` — training script that prints progress and final accuracy.
-4. `README.md` — explains: what a Value node stores, how `_backward` closures
+1. `engine.py` , the `Value` class with `backward()`.
+2. `nn.py` , `Neuron`, `Layer`, `MLP` built on `Value`.
+3. `train_xor.py` , training script that prints progress and final accuracy.
+4. `README.md` , explains: what a Value node stores, how `_backward` closures
    attach gradients to children, why topological order matters, and a worked
    numeric example of a backward pass (your own, not copied).
 5. Output of the training run pasted into the README (loss curve as text is fine).
