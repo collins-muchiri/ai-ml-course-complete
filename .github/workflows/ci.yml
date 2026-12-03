@@ -20,8 +20,8 @@ jobs:
         run: pip install ruff
       - name: Ruff check
         run: ruff check .
-      - name: Ruff format check (informational)
-        run: ruff format --check . || true
+      - name: Ruff format check
+        run: ruff format --check .
 
   notebook-smoke:
     name: Notebook smoke tests
