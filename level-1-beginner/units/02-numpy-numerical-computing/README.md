@@ -87,7 +87,7 @@ Check your understanding with a 10-question knowledge quiz and three practical c
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — offline smoke lab (no plots, no downloads, no file I/O)
+- [02-numpy-numerical-computing.ipynb](02-numpy-numerical-computing.ipynb) — offline smoke lab (no plots, no downloads, no file I/O)
 - [assessment.md](assessment.md) — quiz, practicals, and grading rubric
 - [project/README.md](project/README.md) — Vectorized statistics library specification
 
