@@ -1,6 +1,10 @@
 # Unit 23 — Paper Reproduction Craft
 
-**Level 4 · Unit 23 · Est. 15 h · Prerequisites: Unit 20**
+**Level 4 · Unit 23 · Est. 15 h · Required prerequisite: Unit 20 · Recommended background: Units 21–22**
+
+## Prerequisites
+
+Unit 20 (Hugging Face fine-tuning) is the required technical prerequisite. Units 21 (MLOps pipelines) and 22 (model testing and monitoring) are recommended background for learners who want to extend the reproduction workflow into a production-quality research pipeline; they are not mandatory to complete this unit.
 
 ## Overview
 
