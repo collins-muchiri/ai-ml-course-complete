@@ -1,4 +1,4 @@
-# Unit 06 — Assessment
+# Unit 06 , Assessment
 
 ## Knowledge quiz
 
@@ -64,24 +64,24 @@
 
 ## Practical tasks
 
-**Task 1 — die simulation.** Simulate 100,000 fair-die rolls and estimate `P(>4)`. Expected output: approximately 1/3 within 0.01, printed alongside the theoretical value.
+**Task 1 , die simulation.** Simulate 100,000 fair-die rolls and estimate `P(>4)`. Expected output: approximately 1/3 within 0.01, printed alongside the theoretical value.
 
-**Task 2 — bootstrap CI.** Draw 500 samples from an exponential distribution with scale 2 and build a 95% percentile bootstrap CI (10,000 resamples) for the median. Expected output: an interval around 1.39 that contains the true median `2 * ln(2)`.
+**Task 2 , bootstrap CI.** Draw 500 samples from an exponential distribution with scale 2 and build a 95% percentile bootstrap CI (10,000 resamples) for the median. Expected output: an interval around 1.39 that contains the true median `2 * ln(2)`.
 
-**Task 3 — multiple testing preview.** Simulate 20 independent hypothesis tests where H0 is true (alpha = 0.05) and count experiments with at least one false positive. Expected output: about `1 - 0.95^20 ≈ 64%` of experiments show at least one false positive.
+**Task 3 , multiple testing preview.** Simulate 20 independent hypothesis tests where H0 is true (alpha = 0.05) and count experiments with at least one false positive. Expected output: about `1 - 0.95^20 ≈ 64%` of experiments show at least one false positive.
 
 ## Answer key
 
-1. B — Independence multiplies probabilities.
-2. B — That is the definition, with P(E) as the normalizing evidence.
-3. A — Binomial mean is np = 10 x 0.5 = 5.
-4. D — Poisson's variance equals its mean, lambda.
-5. B — LLN: running averages converge to the true population mean.
-6. A — CLT: standardized sample means converge to a normal distribution.
-7. B — Frequentist CIs are about the long-run behavior of the procedure.
-8. A — The p-value conditions on H0, not the reverse.
-9. B — Type I is a false alarm; Type II is a miss.
-10. C — Confounders and reverse causality create correlation without causation.
+1. B , Independence multiplies probabilities.
+2. B , That is the definition, with P(E) as the normalizing evidence.
+3. A , Binomial mean is np = 10 x 0.5 = 5.
+4. D , Poisson's variance equals its mean, lambda.
+5. B , LLN: running averages converge to the true population mean.
+6. A , CLT: standardized sample means converge to a normal distribution.
+7. B , Frequentist CIs are about the long-run behavior of the procedure.
+8. A , The p-value conditions on H0, not the reverse.
+9. B , Type I is a false alarm; Type II is a miss.
+10. C , Confounders and reverse causality create correlation without causation.
 
 ## Grading rubric
 

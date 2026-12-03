@@ -1,18 +1,18 @@
-# Unit 05 Project — Matrix Toolkit from Scratch
+# Unit 05 Project , Matrix Toolkit from Scratch
 
 ## Goal
 
-Implement the three workhorse matrix operations — multiplication, transpose, and inversion — in pure Python with no NumPy in the implementations, then validate them against `numpy.linalg` on random matrices. The goal is to demystify the operations every ML model depends on, and to give you a reusable accuracy harness.
+Implement the three workhorse matrix operations , multiplication, transpose, and inversion , in pure Python with no NumPy in the implementations, then validate them against `numpy.linalg` on random matrices. The goal is to demystify the operations every ML model depends on, and to give you a reusable accuracy harness.
 
 ## Dataset
 
-Random matrices you generate with a seeded NumPy generator (`np.random.default_rng(42)`): shapes like 2x2, 3x3, 10x10, and 50x50 — well-conditioned, checked with `np.linalg.det` before inverting. No downloads.
+Random matrices you generate with a seeded NumPy generator (`np.random.default_rng(42)`): shapes like 2x2, 3x3, 10x10, and 50x50 , well-conditioned, checked with `np.linalg.det` before inverting. No downloads.
 
 ## Requirements
 
 - [ ] Implement `matmul(A, B)` in pure Python with correct shape handling and a clear error for mismatched inner dimensions
 - [ ] Implement `transpose(A)` in pure Python
-- [ ] Implement `inverse(A)` using Gauss-Jordan elimination with partial pivoting, raising a clear error when a pivot is (near) zero — i.e., the matrix is singular
+- [ ] Implement `inverse(A)` using Gauss-Jordan elimination with partial pivoting, raising a clear error when a pivot is (near) zero , i.e., the matrix is singular
 - [ ] No NumPy inside the three implementations (NumPy is allowed only in the validation harness)
 - [ ] Validate `matmul` and `transpose` against NumPy on random matrices of sizes 2, 3, 10, and 50, reporting max absolute error per size
 - [ ] Validate `inverse` by checking `A @ inv(A) ≈ I` (max abs error) and by comparing against `np.linalg.inv` on at least three random well-conditioned matrices
@@ -21,8 +21,8 @@ Random matrices you generate with a seeded NumPy generator (`np.random.default_r
 
 ## Deliverables
 
-- `matrix_toolkit.py` — the three operations, documented
-- `validate.py` (or a notebook) — the seeded validation harness printing the results table
+- `matrix_toolkit.py` , the three operations, documented
+- `validate.py` (or a notebook) , the seeded validation harness printing the results table
 - A short README note reporting your measured max absolute errors
 
 ## Rubric

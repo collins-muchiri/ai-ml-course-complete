@@ -1,4 +1,4 @@
-# Unit 05 — Assessment
+# Unit 05 , Assessment
 
 ## Knowledge quiz
 
@@ -23,7 +23,7 @@
 4. For any conformable matrix `A`, `A @ I` returns:
    - A) The identity
    - B) `A` itself
-   - C) Nothing — undefined
+   - C) Nothing , undefined
    - D) The transpose of `A`
 
 5. `||x||_2` for `x = (3, -4)` equals:
@@ -64,24 +64,24 @@
 
 ## Practical tasks
 
-**Task 1 — hand-check matmul.** Compute `[[1, 2, 3], [4, 5, 6]] @ [[7, 8], [9, 10], [11, 12]]` by hand and with NumPy. Expected result: `[[58, 64], [139, 154]]`.
+**Task 1 , hand-check matmul.** Compute `[[1, 2, 3], [4, 5, 6]] @ [[7, 8], [9, 10], [11, 12]]` by hand and with NumPy. Expected result: `[[58, 64], [139, 154]]`.
 
-**Task 2 — solve a system.** Solve `[[2, 1], [1, 3]] z = [4, 7]` with `np.linalg.solve` and verify `A @ z == b`. Expected solution: `z = (1.0, 2.0)`.
+**Task 2 , solve a system.** Solve `[[2, 1], [1, 3]] z = [4, 7]` with `np.linalg.solve` and verify `A @ z == b`. Expected solution: `z = (1.0, 2.0)`.
 
-**Task 3 — norms and cosine.** For `u = (1, 0)` and `v = (1, 1)`, compute both L2 norms and the cosine similarity. Expected output: norms 1.0 and 1.4142, cosine `1/sqrt(2) ≈ 0.7071`.
+**Task 3 , norms and cosine.** For `u = (1, 0)` and `v = (1, 1)`, compute both L2 norms and the cosine similarity. Expected output: norms 1.0 and 1.4142, cosine `1/sqrt(2) ≈ 0.7071`.
 
 ## Answer key
 
-1. B — Inner dimensions (k) cancel, leaving `(n, m)`.
-2. B — That identity is the geometric definition of the dot product.
-3. C — An inverse exists exactly when the matrix is full rank / det != 0.
-4. B — The identity transformation leaves A unchanged.
-5. D — The L2 norm is sqrt(9 + 16) = 5.
-6. A — Eigenpairs satisfy `A v = lambda v`.
-7. D — Symmetric matrices have real eigenvalues and orthogonal eigenvectors.
-8. A — `solve` uses stable LU factorization; explicit inverses accumulate error.
-9. C — The second row is twice the first, so only one row is independent.
-10. D — The top eigenvector of the covariance matrix captures maximum variance.
+1. B , Inner dimensions (k) cancel, leaving `(n, m)`.
+2. B , That identity is the geometric definition of the dot product.
+3. C , An inverse exists exactly when the matrix is full rank / det != 0.
+4. B , The identity transformation leaves A unchanged.
+5. D , The L2 norm is sqrt(9 + 16) = 5.
+6. A , Eigenpairs satisfy `A v = lambda v`.
+7. D , Symmetric matrices have real eigenvalues and orthogonal eigenvectors.
+8. A , `solve` uses stable LU factorization; explicit inverses accumulate error.
+9. C , The second row is twice the first, so only one row is independent.
+10. D , The top eigenvector of the covariance matrix captures maximum variance.
 
 ## Grading rubric
 
