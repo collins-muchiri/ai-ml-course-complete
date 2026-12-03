@@ -1,0 +1,6 @@
+[tool.ruff]
+# Teaching notebooks intentionally contain commented TODO scaffolds, unused
+# teaching imports, and loose formatting - they are excluded from lint.
+line-length = 100
+target-version = "py310"
+extend-exclude = ["*.ipynb"]

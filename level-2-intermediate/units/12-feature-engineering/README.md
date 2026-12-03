@@ -113,6 +113,14 @@ datetime features using future knowledge; (4) feature selection on the full data
 | One Hot Encoding | Channel: StatQuest — search: "One Hot Encoding clearly explained" | search on YouTube |
 | scikit-learn preprocessing + pipeline docs | scikit-learn | https://scikit-learn.org/stable/user_guide.html |
 
+## Exercises
+
+1. **Missingness indicators** — Extend pipeline v1 with `SimpleImputer(add_indicator=True)` on the numeric branch and report the change in test accuracy and 5-fold CV versus the lab's version. Write one sentence on when a "was missing" flag adds more signal than a smarter imputation value.
+2. **Native-NaN model** — Build pipeline v1b that drops the imputer, keeps the scaler and one-hot city branch, and feeds the still-missing numeric features to `HistGradientBoostingClassifier`, which handles NaNs natively. Compare test accuracy and CV against pipelines v1 and v2, and note whether TF-IDF still adds value on top of the stronger model.
+3. **Leakage forensics** — Re-run the lab's leakage demo on pipeline v2 by fitting the `TfidfVectorizer` and every transform on all rows, and quantify the accuracy delta versus the clean pipeline. Then add one extra leakage pattern from the theory checklist (e.g., duplicated rows across the split) to the demo and show its effect.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Mini project: **Feature foundry** — spec in [`project/README.md`](project/README.md).
@@ -124,7 +132,7 @@ ablation table of features added vs CV score.
 
 Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric are in
 [`assessment.md`](assessment.md). Pass mark: 70/100. Check off this unit in
-[`progress/PROGRESS_TRACKER.md`](../../progress/PROGRESS_TRACKER.md) when done.
+[`progress/PROGRESS_TRACKER.md`](../../../progress/PROGRESS_TRACKER.md) when done.
 
 ## Files in this unit
 

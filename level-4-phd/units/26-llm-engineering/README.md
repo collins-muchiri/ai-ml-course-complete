@@ -107,6 +107,14 @@ the demo prompt shows clean `[1]`/`[2]` citations pointing at real source files.
 | Let's build GPT-2 (124M) — the transformer decoder internals from scratch | Andrej Karpathy | https://www.youtube.com/watch?v=l8pRSuU81PU |
 | MLOps Zoomcamp — production practices that apply to LLM systems too | DataTalks.Club | https://github.com/DataTalksClub/mlops-zoomcamp |
 
+## Exercises
+
+1. **Chunking A/B test** — Add a fixed-window chunker (e.g., 400 characters with 50-character overlap) as an alternative to the lab's `##`-heading chunking, rebuild the TF-IDF index over the same corpus, and rerun the unchanged 10-query eval set. Report hit@1 and hit@3 for both chunkers side by side and state, in two sentences, which you would ship and why.
+2. **Harder queries** — Extend the eval set with 5 adversarial queries: paraphrases of existing heading titles, synonyms the corpus never uses, and one multi-file question. Diagnose the worst failure by printing the scored top-5 chunks, then test exactly one fix (raise k, add query expansion, or add the SVD-based semantic layer from the guarded cells) and report the new hit@1.
+3. **Score the answer layer** — Draft a three-criterion rubric (faithfulness, groundedness, relevance) with concrete 0/1/2 anchors, then score the lab's extractive placeholder answers on 3 of your eval queries. Identify one query where retrieval succeeded but the assembled prompt could still yield an unfaithful or uncited answer, and quote the prompt line you would change.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Complete `project/README.md` — **Course copilot**. Ship the mini-RAG as a clean module + CLI, keep

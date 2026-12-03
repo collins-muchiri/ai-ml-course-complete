@@ -123,6 +123,14 @@ whole notebook degrades to skip messages without PyTorch:
 | PyTorch full course (zero-to-hero style, long) | freeCodeCamp | https://www.youtube.com/watch?v=V_xro1bcAuA |
 | Micrograd: spelled-out intro to neural networks (watch first if you skipped Unit 15) | Andrej Karpathy | https://www.youtube.com/watch?v=VMj-3S1tku0 |
 
+## Exercises
+
+1. **Sabotage the training loop** — Comment out `optimizer.zero_grad()` in the stage-4 loop on the digits MLP and observe the damage to loss and test accuracy over the 10 epochs. Explain the failure using autograd's gradient accumulation, restore the line, and confirm the ~96% test accuracy returns.
+2. **Optimizer shootout** — Train the same `MLP(64 -> 64 -> 10)` on the digits split with SGD, SGD+momentum 0.9, and Adam under identical seeds and epochs, logging weighted epoch loss and final test accuracy for each. Report which optimizer you would default to for a small model and why Adam's ~1e-3 learning rate makes it a robust choice.
+3. **Resumable checkpointing** — Extend the stage-5 round trip into a true mid-training resume: after epoch 5, save the model and optimizer `state_dict`s, rebuild a fresh model, load with `map_location`, and continue training to epoch 10. Assert the resumed run reaches the same final test accuracy as the uninterrupted run.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 **From scratch to torch** — port your Unit 15 NumPy MLP (or the lab's) to

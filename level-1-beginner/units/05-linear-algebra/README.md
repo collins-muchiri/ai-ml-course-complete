@@ -56,6 +56,14 @@ Norms measure magnitude: `||x||_1 = sum |x_i|`, `||x||_2 = sqrt(sum x_i^2)`, `||
 | Essence of Linear Algebra | 3Blue1Brown | https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab |
 | numpy.linalg reference (official docs) | NumPy | https://numpy.org/doc/stable/reference/routines.linalg.html |
 
+## Exercises
+
+1. **Angle geometry at scale** — Draw 500 random vector pairs from `np.random.default_rng(42)`, compute each pair's angle from `u . v = |u| |v| cos(theta)` using your pure-Python dot product, and verify the angles match the `np.dot`-based values. Scale one vector by 10 and show the angle is unchanged, then construct an orthogonal pair whose dot product is 0.
+2. **Solve, then break it** — Build a random 5x5 system `A z = b` and solve it both with `np.linalg.solve` and with an explicit inverse, comparing residuals `A @ z - b` and timings. Then duplicate one row of `A` to make it singular, confirm with `np.linalg.matrix_rank`, and explain exactly what breaks and why.
+3. **Two-component projection** — Extend the lab's PCA preview: after eigendecomposing the covariance of the 500 anisotropic Gaussian points, project onto the top two eigenvectors, report each component's share of variance, and verify the two eigenvectors are orthogonal (dot product ≈ 0). Explain why symmetric matrices guarantee orthogonal eigenvectors and what that means for PCA.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Build a **matrix toolkit from scratch**: implement matrix multiplication, transpose, and a Gauss-Jordan inverse in pure Python, then validate all three against `numpy.linalg` on random matrices and report the maximum absolute errors. Full specification and rubric: [project/README.md](project/README.md).

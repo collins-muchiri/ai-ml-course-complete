@@ -115,6 +115,14 @@ downloads, executed automatically in CI, running in under a minute.
 | Backpropagation calculus | 3Blue1Brown | https://www.youtube.com/watch?v=tIeHLnjs5U8 |
 | Micrograd: spelling-out intro to neural networks (build autograd live) | Andrej Karpathy | https://www.youtube.com/watch?v=VMj-3S1tku0 |
 
+## Exercises
+
+1. **Tanh backward + gradient check** — Swap ReLU for tanh in the lab's NumPy network, re-derive the backward pass by hand (the hidden-gradient term becomes `1 - A1²`), and re-run the stage-4 numerical gradient check. Confirm the analytic and numeric gradients still agree to ~1e-11, and add a comment where the dead-ReLU indicator `1[Z1 > 0]` logic changed.
+2. **Learning-rate stress test** — Retrain the two-spiral network with full-batch gradient descent at learning rates {0.01, 0.1, 1.0, 10.0}, printing final loss and spiral accuracy for each. Identify which rate diverges and which crawls, then justify in one sentence the default you would keep.
+3. **Smallest network that clears 95%** — Run a width/depth ablation on the two-spiral problem (hidden widths 4, 8, 16, 32 across one vs two hidden layers) and find the smallest architecture that still passes the lab's >95% accuracy assertion. Explain the result using the Theory section: why stacked linear layers collapse into one linear map, and why the nonlinearity carries the expressive power.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 **Deep micrograd** — build a scalar autograd engine in pure Python: a `Value`

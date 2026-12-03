@@ -92,6 +92,14 @@ The notebook is fully offline (~10 minutes):
 | MLOps Zoomcamp monitoring module | DataTalks.Club | https://github.com/DataTalksClub/mlops-zoomcamp |
 | Testing ML systems talk | Channel: Full Stack Deep Learning — search: "Testing and monitoring machine learning" | search phrase |
 
+## Exercises
+
+1. **Add a directional test** — Extend the lab's pytest suite with a directional-expectation test: push the most influential feature of the small sklearn model toward its extremes and assert the prediction moves in the expected direction in each case. Include one near-boundary input, run pytest from the notebook, and show the whole suite passing.
+2. **Bin-count sensitivity** — Re-run the PSI detector with 5, 10, and 20 quantile bins over the same reference and recent windows, printing PSI at each injected shift size. Identify the binning that first crosses the 0.25 alarm threshold at the smallest shift, and discuss how finer bins trade sensitivity against false-alarm rate.
+3. **Tune the 3 a.m. alarm** — Extend the stage-5 simulation into a small grid: thresholds {0.1, 0.2, 0.25, 0.3} sustained for N in {1, 3, 5} consecutive windows, evaluated on both the calm and the drifted streams. Report false alarms and detection delay per cell, pick an operating point, and justify it against the page-a-human guidance from Theory.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Build a reusable drift-alarm module with tests, then write the operations

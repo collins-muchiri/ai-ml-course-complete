@@ -102,6 +102,14 @@ data picks — the single most useful GBM trick.
 | Gradient boost part 1 — regression main ideas | StatQuest | https://www.youtube.com/watch?v=3CC4N4z3GJc |
 | XGBoost — clearly explained | StatQuest | https://www.youtube.com/watch?v=OtD8wVaFm6E |
 
+## Exercises
+
+1. **Slow the shrinkage** — Re-run the hand-rolled residual-boosting loop with `lr=0.05` and 400 stages instead of `lr=0.3` and 100, printing train/test MSE at stages 1, 5, 25, 100, and 400. Compare the final test MSE against the lab's version and explain the learning-rate/stages trade-off the theory section predicts.
+2. **Early-stopping knobs** — On the breast cancer classification cell, sweep `validation_fraction` in {0.1, 0.2, 0.3} crossed with `n_iter_no_change` in {5, 10, 25} for `HistGradientBoostingClassifier(early_stopping=True)`. Report trees used and test accuracy in a small table and state which combination you would ship, and why.
+3. **Regularization stress test** — Extend the learning-rate sweep with `l2_regularization` in {0.0, 0.1, 1.0, 10.0} at `learning_rate=0.1`, printing trees used and test accuracy per setting. Write two sentences on whether L2 helped here and when you would expect it to matter more (noisy targets, many redundant features).
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Mini project: **Boosting bake-off** — spec in [`project/README.md`](project/README.md).
@@ -113,7 +121,7 @@ on California Housing under one CV protocol and write up exactly when boosting w
 
 Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric are in
 [`assessment.md`](assessment.md). Pass mark: 70/100. Check off this unit in
-[`progress/PROGRESS_TRACKER.md`](../../progress/PROGRESS_TRACKER.md) when done.
+[`progress/PROGRESS_TRACKER.md`](../../../progress/PROGRESS_TRACKER.md) when done.
 
 ## Files in this unit
 

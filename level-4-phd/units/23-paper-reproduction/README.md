@@ -95,6 +95,14 @@ reported at toy scale.
 | Let's build GPT-2 (124M) — watch as a reimplementation exemplar: Karpathy rebuilds a published model from scratch, narrating every deviation from the paper | Andrej Karpathy | https://www.youtube.com/watch?v=l8pRSuU81PU |
 | Adam optimizer paper review | Channel: Yannic Kilcher — search: "Adam optimizer paper review" | search phrase |
 
+## Exercises
+
+1. **RMSprop row** — Implement RMSprop (Algorithm 2 of the Adam paper) in the lab's NumPy style and slot it into the paired harness, reusing the shared initialization and the batch schedule from RNG seed 7 so the comparison stays attributable. Add its row to the results table and issue a VERIFIED / NOT VERIFIED verdict against the same pre-stated tolerances you used for SGD, momentum, and Adam.
+2. **Five-seed stress test** — Rerun the full optimizer comparison under 5 different batch-order seeds (e.g., 7, 11, 13, 42, 99) and report mean +/- std for epochs-to-0.90-train-accuracy and final test accuracy per optimizer. Answer in two sentences: which of claims C1-C3 is most sensitive to the seed, and does the lab's single-seed conclusion survive?
+3. **Claims table for a second paper** — Skim the Scaling Laws paper (arXiv:2001.08361, listed in Further reading) in Pass 2 style and extract at least three claims into the full table format (claim | where stated | metric | expected direction | tolerance), marking any claim that is not testable on free compute rather than dropping it. Close with a feasibility-triage paragraph: which reproduction tier would you choose on free Colab compute, and which red flags from the Theory section does the paper trip?
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Complete `project/README.md` — **Paper dissection**. Pick one paper from the approved arXiv list,

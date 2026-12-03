@@ -108,6 +108,14 @@ Neither dominates — hence the Unit 09 project compares them under the same CV 
 | Bias and variance (why ensembles work) | StatQuest | https://www.youtube.com/watch?v=EuBBz3bI-aA |
 | Pruning & depth intuition (optional) | Channel: StatQuest — search: "Decision Tree Pruning clearly explained" | search on YouTube |
 
+## Exercises
+
+1. **Leaf budget ladder** — Retrain the breast cancer `DecisionTreeClassifier` with `max_depth=None` and `min_samples_leaf` in {1, 5, 20, 50}, recording train accuracy, test accuracy, and leaf count for each value. Explain the trend in bias-variance terms and identify which setting behaves most like the depth-3 tree from the lab.
+2. **OOB vs cross-validation** — Fit a 500-tree `RandomForestClassifier` with `oob_score=True` on the same stratified split and compare its OOB score against a 5-fold `cross_val_score` run on the training pool. Repeat with `max_features` set to 1, 10, and 30 and describe how the OOB-test gap moves as trees become more or less correlated.
+3. **Importance cross-check** — In the Friedman-1 regression setup from the lab's final cell, fit a `RandomForestRegressor` and report impurity-based `feature_importances_` next to `permutation_importance` computed on held-out rows. Write two sentences on where the rankings disagree and which measure you would put in the project's when-to-use note, and why.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Mini project: **Forest vs the rest** — spec in [`project/README.md`](project/README.md).
@@ -119,7 +127,7 @@ write a short when-to-use-each note backed by your measured numbers.
 
 Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric are in
 [`assessment.md`](assessment.md). Pass mark: 70/100. Check off this unit in
-[`progress/PROGRESS_TRACKER.md`](../../progress/PROGRESS_TRACKER.md) when done.
+[`progress/PROGRESS_TRACKER.md`](../../../progress/PROGRESS_TRACKER.md) when done.
 
 ## Files in this unit
 

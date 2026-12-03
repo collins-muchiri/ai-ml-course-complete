@@ -88,6 +88,14 @@ The notebook takes ~15 minutes on CPU:
 | Full Stack Deep Learning lectures | FSDL | https://fullstackdeeplearning.com/course/ |
 | MLflow deep dive | Channel: DataTalks.Club — search: "MLflow crash course" | search phrase |
 
+## Exercises
+
+1. **Third run, ranked** — Log a third Ridge run (a new alpha) to the lab's California Housing experiment with a tag such as `variant=alpha-10`, then use `MlflowClient` to list all runs, sort by RMSE, and print the best run's params, metrics, and artifact URI. Confirm the programmatic ranking matches a manual read of the logged metrics.
+2. **Sabotage the reproducibility drill** — Rerun the stage-3 drill with one seed deliberately removed (for example `random_state` on the train/test split), run twice, and show the RMSEs diverge. Restore the full checklist — seeds, pinned requirements, relative paths — assert identical metrics across two runs, and record the one-line lesson in a markdown cell.
+3. **One-command pipeline** — Wrap the lab's train, log, and query steps into a single script that runs end to end with one command and a fixed seed, writing to the local `mlruns/` store. Map each step to a lifecycle stage (data -> train -> evaluate -> monitor) and say which stage you would re-trigger on a data change in production.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Retrofit MLOps discipline onto a model you built in Level 2: wrap training in

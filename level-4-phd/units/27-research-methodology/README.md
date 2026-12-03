@@ -103,6 +103,14 @@ what the abstract claims it can and cannot resolve.
 | Stanford CS224n course page — lecture structure and readings as a model for study design | Stanford | https://web.stanford.edu/class/cs224n/ |
 | Deep dive into LLMs like ChatGPT — how empirical claims about models are built and tested | Andrej Karpathy | https://www.youtube.com/watch?v=7xTGNNLPyMI |
 
+## Exercises
+
+1. **Ten-seed replication** — Re-run the 3x3 mini study with 10 seeds per optimizer instead of 3, preserving the paired design (shared initialization and shared batch order within each seed). Recompute mean +/- std, the paired t-tests, the Bonferroni-corrected alpha (0.05/3), and paired Cohen's d, then state whether any comparison now survives and what changed besides the p-values.
+2. **Swap the endpoint metric** — Change the outcome from final test accuracy to epochs-to-0.90-train-accuracy, the convergence measure behind H1, and redo the full analysis on the same runs. Discuss whether H1 is easier to resolve on this metric, and what the metric's larger seed variance does to the power of a paired t-test with 3 seeds.
+3. **Review your own mini paper** — Save the generated mini paper as `mini_paper.md` and write a 3-strengths / 3-weaknesses referee report on it, specific and actionable enough that you could act on every point. Then draft your own rebuttal: concede one weakness outright, answer one with a checkable artifact, and rewrite one abstract sentence so every number in it traces to the results table.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Complete `project/README.md` — **Research proposal**. Write a 2-page proposal: a falsifiable

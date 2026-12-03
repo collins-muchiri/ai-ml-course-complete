@@ -67,6 +67,14 @@ result = (tips.assign(pct=lambda d: d["tip"] / d["total_bill"])
 | Data Analysis with Python - Full Course | freeCodeCamp | https://www.youtube.com/watch?v=r-uOLxNrNk8 |
 | Complete Python pandas tutorial | Keith Galli | Channel: Keith Galli — search: "Complete Python pandas tutorial" |
 
+## Exercises
+
+1. **Deeper tips aggregation** — Using the lab's tips data, build a chained pipeline that adds a tip-percentage column with `assign`, filters with `query`, and produces a named aggregation by `smoker` and `time` (count, mean total_bill, mean tip percentage). Pivot the day x time mean tip percentage with `unstack` and state in one sentence which combination tips most generously.
+2. **Group-aware repair, quantified** — Audit the penguins nulls, then repair `bill_length_mm` two ways: the global median and the species-level median via `groupby` + `transform`, exactly as in the lab. Report how many rows each strategy touches and how far the two fills diverge per species, and argue which one you would defend in the dataset-dissection project.
+3. **Weekend lookup and dtype polish** — Build your own two-column lookup mapping day to a weekend flag, merge it into tips with `how="left"`, convert `day`, `smoker`, and the new flag to category dtype, and compare `info()` memory usage before and after. Finish by querying weekend dinners whose tip percentage exceeds the 75th percentile.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Perform a **dataset dissection** of the penguins data: audit and sensibly repair every missing value, build a per-species summary table, export the cleaned result to CSV, and back five written findings with the numbers you computed. Full specification and rubric: [project/README.md](project/README.md).

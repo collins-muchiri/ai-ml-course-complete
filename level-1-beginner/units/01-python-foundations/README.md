@@ -69,6 +69,14 @@ Modules: `import math` or `from collections import Counter`; your own `.py` file
 | Python OOP series | Corey Schafer | https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU |
 | Python tutorial for beginners | Corey Schafer | Channel: Corey Schafer — search: "Python tutorial for beginners" |
 
+## Exercises
+
+1. **Word-frequency report** — Take a paragraph of English text, lowercase it, strip punctuation, and use `Counter` to print the five most frequent words in an f-string table with aligned counts. Recompute the same table with a plain dict loop and assert the two results are equal.
+2. **Extend the Student class** — Add a `letter_grade` method driven by a class-level grade-boundaries dict, tighten the score validator to also reject values above 100, and re-sort the lab's leaderboard to confirm the top student's `__repr__`. Verify the JSON round-trip from the lab still passes its equality assert.
+3. **Ledger round-trip** — Write a small expense ledger to an in-memory CSV with `csv.DictWriter` over `io.StringIO`, read it back with `DictReader`, total the amounts per category, and serialize the summary with `json.dumps`. Wrap the parsing in try / except so a row with a non-numeric amount is skipped with a printed warning — the same pure-function/IO split the expense tracker project demands.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 The mini project is a dependency-free **Expense tracker CLI**: it reads and writes a CSV ledger, supports add / list / summary commands, handles malformed input gracefully, and keeps pure functions separated from I/O so they can be unit-tested without a terminal. Full specification and rubric: [project/README.md](project/README.md).

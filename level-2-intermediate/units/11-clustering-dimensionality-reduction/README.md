@@ -103,6 +103,14 @@ fitted on training rows only, inside a pipeline when it feeds a downstream model
 | t-SNE clearly explained | StatQuest | https://www.youtube.com/watch?v=NEaUSP4YerM |
 | Hierarchical clustering (optional) | Channel: StatQuest — search: "Hierarchical Clustering clearly explained" | search on YouTube |
 
+## Exercises
+
+1. **Skip the scaler, pay the price** — Re-run the wine k-means sweep (k = 2..8) on raw, unstandardized features and compare inertia, silhouette, and ARI against the lab's standardized table. Identify which feature dominates the Euclidean distances and explain in two sentences why `StandardScaler` changed the answer.
+2. **DBSCAN's other dial** — Fix `eps` at the lab's best value on `make_moons` and sweep `min_samples` in {2, 5, 10, 20}, reporting cluster count, noise points, and ARI for each. Compare this sensitivity with the `eps` sweep and state which parameter you would tune first on a new dataset, and why.
+3. **Digits compression ladder** — With PCA on digits, find how many components carry 90% and 99% of the variance, reconstruct the images at each level, and compare reconstruction MSE against the lab's 95% figure. Then run `AgglomerativeClustering` (Ward linkage, 10 clusters) on the top-component projection and compare its ARI with the lab's k-means result.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Mini project: **Structure without labels** — spec in [`project/README.md`](project/README.md).
@@ -113,7 +121,7 @@ criteria, quantify alignment with ground truth, and write a when-clustering-fail
 
 Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric are in
 [`assessment.md`](assessment.md). Pass mark: 70/100. Check off this unit in
-[`progress/PROGRESS_TRACKER.md`](../../progress/PROGRESS_TRACKER.md) when done.
+[`progress/PROGRESS_TRACKER.md`](../../../progress/PROGRESS_TRACKER.md) when done.
 
 ## Files in this unit
 

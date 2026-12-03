@@ -101,6 +101,14 @@ scale, which is the papers' whole argument.
 | Masked Autoencoders (MAE) paper review — high mask ratios, asymmetric encoder-decoder | Channel: Yannic Kilcher — search: "Masked Autoencoders paper review" | search phrase |
 | Stanford CS25: Transformers United — seminar talks including self-supervised frontiers | Stanford | https://web.stanford.edu/class/cs25/ |
 
+## Exercises
+
+1. **Swap the pretext to masking** — Keep the same `load_digits` split, CNN encoder, and probe protocol, but replace the rotation head with a masked-reconstruction pretext: zero out one quadrant of each 8x8 image and train a small decoder to restore it from the encoder's 32-dim features. Compare the masked model's linear probe against the rotation encoder and the random-encoder control, and state which pretext forced the more transferable features.
+2. **Add a kNN probe** — Reuse the cached features from all three encoders (pretrained, random, supervised) and classify the test digits with a 5-nearest-neighbor vote instead of a trained linear head. Report the six numbers in one table and comment on why the kNN probe tracks the linear probe closely at zero training cost.
+3. **Pretext-quality stress test** — Deliberately weaken the pretext: retrain the rotation head for 1 epoch and for 5 epochs instead of 15, re-probing after each. Tabulate linear-probe accuracy against pretext strength and explain the trend using the "features the task forces" idea from the Theory section, including what a near-chance pretext should predict.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Complete `project/README.md` — **Learn without labels**. Run the SSL pipeline on digits with two

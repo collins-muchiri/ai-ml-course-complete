@@ -54,6 +54,14 @@ Regression metrics: MAE is robust and in target units; MSE/RMSE punish large err
 | Bias and variance | StatQuest | https://www.youtube.com/watch?v=EuBBz3bI-aA |
 | Cross validation | StatQuest | https://www.youtube.com/watch?v=fSytzGwwBVw |
 
+## Exercises
+
+1. **Fine-grained threshold sweep** — Extend the lab's five-threshold table to a 0.01-0.99 grid of decision thresholds for the breast-cancer logistic model, find the threshold that maximizes F1, and report its precision, recall, and confusion matrix against the 0.5 default. Name a deployment scenario where you would deliberately choose a lower threshold.
+2. **Imbalance stress test** — Re-run the synthetic imbalance experiment at 90/10, 99/1, and 99.5/0.5 splits, recording the majority-class dummy's accuracy alongside its recall each time. Then refit the classifier with `class_weight="balanced"` and report how much recall recovers — and why accuracy still is not the headline.
+3. **Regression metrics under outliers** — Compute MAE, MSE, RMSE, and R2 for the lab's Ridge-on-diabetes predictions, then inflate ten test targets by +500 and recompute all four. Explain which metrics moved most and which one you would report when outliers are present.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Perform an **evaluation audit** of your Unit 07 models: add stratified cross-validation, confusion-matrix analysis, a leakage check, and consolidate everything into a one-page metrics report. Full specification and rubric: [project/README.md](project/README.md).

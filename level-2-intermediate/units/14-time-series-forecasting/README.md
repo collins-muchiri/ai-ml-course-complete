@@ -111,6 +111,14 @@ Always compare all models on the identical test window; quote one primary metric
 | Time series overview | Channel: StatQuest — search: "time series forecasting" | search on YouTube |
 | ACF/PACF intuition (optional) | Channel: StatQuest — search: "Autocorrelation function clearly explained" | search on YouTube |
 
+## Exercises
+
+1. **Baseline upgrades** — Add a 24-month rolling-mean baseline and a seasonal-drift baseline (seasonal-naive plus a fitted trend on the seasonal gaps) to the AirPassengers table on the same last-24-month window. Rank every baseline plus ARIMA and the lag-feature forest by sMAPE and confirm the lab's claim that seasonal-naive is hard to beat.
+2. **Give ARIMA its seasons** — Fit `SARIMAX(order=(2, 1, 2), seasonal_order=(1, 1, 1, 12))` on the training tail, forecast 24 months, and add it to the metric table. In two sentences explain why it should beat the non-seasonal ARIMA(2,1,2), then check honestly whether it also beats seasonal-naive.
+3. **Feature ablation walk-forward** — Retrain the lag-feature `RandomForestRegressor` with lags 1-3 only (drop lag 12, the rolling means, and month sin/cos) under the same expanding-window walk-forward protocol, scoring MAE, RMSE, and sMAPE on the identical window. Report what the seasonal features were worth and whether the simplified model still beats seasonal-naive.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Mini project: **Forecast a real series** — spec in [`project/README.md`](project/README.md).
@@ -122,7 +130,7 @@ backtesting.
 
 Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric are in
 [`assessment.md`](assessment.md). Pass mark: 70/100. Check off this unit in
-[`progress/PROGRESS_TRACKER.md`](../../progress/PROGRESS_TRACKER.md) when done.
+[`progress/PROGRESS_TRACKER.md`](../../../progress/PROGRESS_TRACKER.md) when done.
 
 ## Files in this unit
 

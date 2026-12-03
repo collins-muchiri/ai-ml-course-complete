@@ -121,6 +121,14 @@ extensions:
 | But what is a neural network? (visual NN foundations) | 3Blue1Brown | https://www.youtube.com/watch?v=aircAruvnKk |
 | ResNet paper review (fallback if the playlist link moves) | Yannic Kilcher | Channel: Yannic Kilcher — search: "ResNet paper review" |
 
+## Exercises
+
+1. **Kernel zoo** — Following the stage-1 Sobel demo, push blur, vertical-edge, and identity kernels through `F.conv2d` on 8x8 digit images and print feature-map shapes and activation statistics for each. Verify the output-size formula by hand for padding=1/stride=1 versus padding=0/stride=2, and state what each configuration does to spatial resolution.
+2. **Augmentation ablation** — Retrain the `SmallCNN` on sklearn digits with small random rotations and translations added on the fly, holding seeds and the 6-epoch budget fixed. Compare test accuracy against the unaugmented CNN and the flat MLP baseline, and explain why horizontal flips — helpful for cats — would be the wrong augmentation for digits.
+3. **Frozen head vs fine-tune** — Extend the guarded ResNet18 cell on the 2,000-image CIFAR-10 subset with a second regime that unfreezes `layer4` and trains it at a 10x smaller learning rate. Print the trainable-parameter ratio and test accuracy for both regimes, and argue which one you would ship under free-tier compute.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 **Digit detector** — build a CNN on sklearn digits that beats a flat MLP

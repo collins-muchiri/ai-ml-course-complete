@@ -58,6 +58,14 @@ Annotation is not optional: every chart needs axis labels with units, a title th
 | Complete matplotlib tutorial | Keith Galli | Channel: Keith Galli — search: "Complete matplotlib tutorial" |
 | Pyplot tutorial (official docs) | matplotlib | https://matplotlib.org/stable/tutorials/pyplot.html |
 
+## Exercises
+
+1. **MPG distribution panel** — Using the lab's mpg data, draw one figure with a histogram of `mpg` beside a boxplot of `mpg` grouped by `origin`. Title each Axes with the takeaway, label units, keep one accent color plus muted grays, and save the PNG at 150 dpi with `bbox_inches="tight"`.
+2. **Redeem another bad chart** — Build a rainbow-colored pie of mean penguin body mass by species, then fix it the way the lab redeemed the group-means pie: a sorted, single-color horizontal bar chart with values labeled at the bar ends and the chart junk deleted. Write one sentence on why the bar version answers the question faster.
+3. **Faceted tip behavior** — With tips, create a `displot` of tip percentage faceted by `smoker` (columns) and `time` (rows) on a shared x-scale, annotate the overall median with a vertical line, and state which facet skews highest. Save the figure at 300 dpi for print.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 **Tell a story with 4 charts**: pick one seaborn dataset, pose four questions, answer each with one publication-quality chart saved as a PNG, and bind them together with a short written narrative. Full specification and rubric: [project/README.md](project/README.md).

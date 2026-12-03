@@ -110,6 +110,14 @@ III formalizes the model card.
 | Hugging Face free course (NLP course with notebooks) | Hugging Face | https://huggingface.co/learn |
 | Let's build GPT-2 (124M): what fine-tuning adapts | Andrej Karpathy | https://www.youtube.com/watch?v=l8pRSuU81PU |
 
+## Exercises
+
+1. **Tokenizer forensics** — In the guarded tokenizer cell, run encode/decode round trips on a contraction ("don't"), a misspelling ("beatuful"), a rare word, and a sentence longer than `max_length`. Print ids, tokens, and the attention mask, and explain how WordPiece handles each case, connecting the robustness to Unit 18's character n-grams.
+2. **Fine-tune hyperparameter probe** — Re-run the guarded distilbert-base-uncased fine-tune on the 300-example SST-2 subset at learning rates {2e-5, 5e-5, 1e-4}, keeping 1 epoch and batch 16 fixed. Report accuracy and F1 for each next to the offline TF-IDF + LogisticRegression floor, and recommend a default learning rate in one sentence.
+3. **LoRA budget explorer** — Extend the optional LoRA cell: sweep rank r in {4, 8, 16} and add the output projection alongside `q_lin`/`v_lin` as target modules, printing the trainable-parameter count and ratio for each configuration. State the memory-and-checkpoint trade-off for a 66M-parameter encoder, and when you would still choose full fine-tuning.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 **Fine-tune and evaluate** — fine-tune a small model on a text

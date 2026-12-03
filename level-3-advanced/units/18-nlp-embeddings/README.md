@@ -125,6 +125,14 @@ and is guarded:
 | CS224n: NLP with Deep Learning — full course page with lecture videos and notes | Stanford | https://web.stanford.edu/class/cs224n/ |
 | Word2Vec clearly explained (fallback row) | StatQuest | Channel: StatQuest — search: "word2vec clearly explained" |
 
+## Exercises
+
+1. **TF-IDF by hand** — Recompute the lab's top-terms breakdown for one corpus sentence in pure NumPy using the smoothed idf formula from Theory, L2-normalizing the result. Assert your vector matches `TfidfVectorizer`'s output for the same document to ~1e-6, and explain any residual difference against sklearn's exact formula.
+2. **Break the lexical retriever** — Extend the 24-sentence corpus with paraphrases (for example, a cooking sentence sharing no keywords with its query) and craft two queries: one where TF-IDF retrieval ranks the wrong topic first and one where it succeeds. Explain both outcomes via word overlap versus meaning overlap, then confirm the guarded `all-MiniLM-L6-v2` semantic search repairs the failure case.
+3. **Char n-gram sweep** — On the lab's typo query "machne lerning", sweep character n-gram ranges (2-4, 3-5, 4-6) against the word-level baseline, recording which settings still retrieve the machine-learning sentences. Report the most typo-robust configuration that does not degrade the four clean queries, and justify the vocabulary-size trade-off.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 **Semantic search engine** — author a ~50-sentence corpus, build both a

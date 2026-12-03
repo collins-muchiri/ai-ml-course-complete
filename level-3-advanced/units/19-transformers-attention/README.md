@@ -130,6 +130,14 @@ without it; CPU-only, nothing trained):
 | Transformer neural networks, debunked step by step | StatQuest | https://www.youtube.com/watch?v=zxQytk8KZyY |
 | Let's build GPT from scratch (train the exact skeleton you built here) | Andrej Karpathy | https://www.youtube.com/watch?v=kCc8FmEb1nY |
 
+## Exercises
+
+1. **Remove the scale** — Delete the `1/sqrt(d_k)` factor from the lab's six-line attention, re-run it on the toy `(B=2, T=4, D=8)` batch, then repeat with `D=64` to amplify the effect. Keep the assert that rows sum to 1, print the weight rows before and after, and explain the softmax saturation described in Theory.
+2. **Permutation probe** — Verify that the lab's `MultiHeadAttention` (before positional encoding) is permutation-equivariant: shuffle the token dimension of the input, run the forward pass, unshuffle the outputs, and assert they match the originals. Then add the sinusoidal encoding from stage 4, show the assertion now fails, and state why position information must be injected.
+3. **Greedy generation from the skeleton** — Extend the mini-GPT skeleton to two pre-LN blocks and implement 10 steps of greedy autoregressive decoding from a random start token, applying the causal mask at every step. Assert each step's shapes, confirm future-position attention weights are exactly 0, and name the Unit 20 component this hand-rolled forward pass corresponds to.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 **Attention explorer** — implement multi-head attention from scratch with

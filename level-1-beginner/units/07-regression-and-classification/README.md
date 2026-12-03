@@ -58,6 +58,14 @@ Logistic regression squashes a linear score through the sigmoid `sigma(z) = 1 / 
 | Ridge | StatQuest | https://www.youtube.com/watch?v=Q81RR3yKn30 |
 | Lasso | StatQuest | https://www.youtube.com/watch?v=GCvWD-QtLsc |
 
+## Exercises
+
+1. **Lasso joins the lineup** — Extend the regularization comparison: fit Lasso on the diabetes data with alphas 0.01, 0.1, and 1.0 inside the same standardized Pipeline, count how many coefficients each alpha drives to exactly zero, and compare test R2 against LinearRegression and Ridge. State which alpha you would ship and why.
+2. **Threshold for the clinic** — For the breast-cancer logistic model, scan thresholds from 0.05 to 0.95 and find the lowest one that keeps recall for malignant tumors at 0.95 or above, reporting its precision cost versus the 0.5 default. Justify the choice in terms of the relative cost of a missed cancer and a false alarm.
+3. **Break k-NN on purpose** — Refit the lab's k-NN (k = 5) on breast cancer twice: once inside the StandardScaler Pipeline and once on raw features. Report the test-accuracy gap, inspect the feature ranges to identify which ones dominate the Euclidean distance, and tie the result to the scaling warning in the theory.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Train **two mini-models**: regression on California Housing (`fetch_california_housing`, which downloads on first use) and classification on the bundled breast cancer data — each inside a Pipeline, each compared against a trivial baseline, each reported honestly on train vs test. Full specification and rubric: [project/README.md](project/README.md).

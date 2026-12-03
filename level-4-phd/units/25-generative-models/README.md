@@ -101,6 +101,14 @@ GAN mode collapse, diffusion coarseness" discussion concrete.
 | GAN paper review (optional, the original adversarial idea) | Channel: Yannic Kilcher — search: "Generative Adversarial Networks paper review" | search phrase |
 | Stanford CS25: Transformers United — talks on transformer-based generative models | Stanford | https://web.stanford.edu/class/cs25/ |
 
+## Exercises
+
+1. **Five-level diffusion** — Extend the toy diffusion model from 2 noise levels (`abar = [0.9, 0.5]`) to 5 (e.g., `[0.95, 0.85, 0.7, 0.5, 0.25]`), keeping the level-conditioned MLP, MSE epsilon-prediction, and reverse loop structure from the lab. Compare the final sample mean/std against both the 2-level model and the printed data reference statistics, and state whether a finer schedule closes the spread gap.
+2. **Latent-dimension ablation** — Retrain the VAE twice with the latent dimension changed to 1 and to 4, holding everything else fixed. Report reconstruction loss, KL term, and prior-sample statistics for all three latent sizes, and explain the trade-off you observe between reconstruction fidelity and sample spread.
+3. **Honest evaluation drill** — Add a distributional check on top of the printed means and stds: run `scipy.stats.ks_2samp` per dimension between each model's 500 prior samples and the 300 test points, for the VAE and the toy diffusion model. Write three sentences judging which family is closest to the data under your protocol — and name one classic failure mode (blur, mode collapse, coarseness) that a per-dimension KS statistic cannot see.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Complete `project/README.md` — **Toy generative lab**. Ship the VAE and diffusion demos as clean

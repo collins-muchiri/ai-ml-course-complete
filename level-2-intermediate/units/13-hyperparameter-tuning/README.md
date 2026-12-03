@@ -110,6 +110,14 @@ of the winner as the expected performance — selection bias is already inside i
 | Bias and variance (context for overfitting validation) | StatQuest | https://www.youtube.com/watch?v=EuBBz3bI-aA |
 | Machine Learning for Everybody (tuning chapters) | freeCodeCamp | https://www.youtube.com/watch?v=i_LwzRVP7bg |
 
+## Exercises
+
+1. **Double the budget** — Re-run `RandomizedSearchCV` with 40 iterations instead of 10, keeping the same distributions and seed, and compare best CV score, untouched-test score, and chosen parameters against the lab's run. Comment on diminishing returns and on whether the winner's test score moved more than selection noise alone would predict.
+2. **Prune the study** — Add `optuna.pruners.MedianPruner` to the Optuna study, report an intermediate value from each trial, and rerun the 20 trials. Report how many trials were pruned, whether the best value changed, and the wall-clock savings versus the lab's unpruned study.
+3. **Nested vs flat, explained** — Run the nested CV sketch three times with different outer seeds and collect the three mean-outer estimates next to the flat CV score. Write a short paragraph explaining why the outer estimates sit lower on average, and state which number you would quote as expected production performance in the project report.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 Mini project: **Tune with discipline** — spec in [`project/README.md`](project/README.md).
@@ -121,7 +129,7 @@ correctly.
 
 Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric are in
 [`assessment.md`](assessment.md). Pass mark: 70/100. Check off this unit in
-[`progress/PROGRESS_TRACKER.md`](../../progress/PROGRESS_TRACKER.md) when done.
+[`progress/PROGRESS_TRACKER.md`](../../../progress/PROGRESS_TRACKER.md) when done.
 
 ## Files in this unit
 

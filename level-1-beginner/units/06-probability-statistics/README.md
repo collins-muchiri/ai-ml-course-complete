@@ -58,6 +58,14 @@ The LLN says a running sample mean converges to the true mean; the CLT says samp
 | Confidence intervals | StatQuest | https://www.youtube.com/watch?v=TqOeMYtOc1w |
 | Maximum likelihood | StatQuest | https://www.youtube.com/watch?v=XepXtl9YKwc |
 
+## Exercises
+
+1. **Bayes with new numbers** — Re-run the medical-test analysis with sensitivity 0.90, specificity 0.95, and prevalence 0.5%: compute the positive predictive value exactly with Bayes' theorem, then confirm it with the 1,000,000-person simulation from the lab. Write two sentences on why the PPV collapses as the condition gets rarer.
+2. **Bootstrap the mean vs the median** — For an exponential sample of 200 draws, build 95% percentile bootstrap intervals for both the mean and the median with B = 2,000 resamples, and check the median interval against the true value `scale * ln(2)` from the lab. Re-run with B = 10,000 and report how much the endpoints move.
+3. **CLT from a skewed source** — Repeat the standardized-sample-mean experiment with exponential draws instead of uniform, for n = 2, 10, 100, and 1,000, tracking skewness at each size. State the smallest n at which the means look plausibly normal and connect the observed `sigma / sqrt(n)` shrinkage to the CLT statement.
+
+Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+
 ## Project
 
 **Simulate to understand**: answer two questions by simulation — how large must n be before sample means look normal, and what false-positive rate emerges from testing 20 independent hypotheses at alpha = 0.05 — then write up your conclusions. Full specification and rubric: [project/README.md](project/README.md).
