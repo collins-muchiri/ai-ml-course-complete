@@ -1,10 +1,10 @@
 """Offline tests for the optional Unit 26 generation adapter."""
 from __future__ import annotations
 
-import io
 import json
 import unittest
 from unittest.mock import patch
+from typing import Self
 from urllib.error import URLError
 from urllib.request import Request
 
@@ -15,7 +15,7 @@ class MockResponse:
     def __init__(self, payload: dict[str, str]) -> None:
         self.raw = json.dumps(payload).encode("utf-8")
 
-    def __enter__(self) -> MockResponse:
+    def __enter__(self) -> Self:
         return self
 
     def __exit__(self, *_args: object) -> None:
@@ -52,18 +52,18 @@ class GenerationAdapterTests(unittest.TestCase):
 
     def test_ollama_reports_unavailable_service(self) -> None:
         generator = OllamaGenerator()
-        with patch("generation_adapter.urlopen", side_effect=URLError("offline")):
-            with self.assertRaisesRegex(RuntimeError, "Could not reach Ollama"):
-                generator.generate("Question")
+        with patch(
+            "generation_adapter.urlopen", side_effect=URLError("offline")
+        ), self.assertRaisesRegex(RuntimeError, "Could not reach Ollama"):
+            generator.generate("Question")
 
     def test_ollama_rejects_empty_response(self) -> None:
         generator = OllamaGenerator()
         with patch(
             "generation_adapter.urlopen",
             return_value=MockResponse({"response": "  "}),
-        ):
-            with self.assertRaisesRegex(RuntimeError, "did not contain generated text"):
-                generator.generate("Question")
+        ), self.assertRaisesRegex(RuntimeError, "did not contain generated text"):
+            generator.generate("Question")
 
     def test_ollama_requires_http_host_and_positive_timeout(self) -> None:
         with self.assertRaises(ValueError):
