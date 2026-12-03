@@ -3,7 +3,7 @@
 [![CI](https://github.com/collins-muchiri/ai-ml-course-complete/actions/workflows/ci.yml/badge.svg)](https://github.com/collins-muchiri/ai-ml-course-complete/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**From zero Python to research-grade AI. 27 units, 4 levels, 4 capstone projects - 100% free and open.**
+**From zero Python to research-grade AI. 27 units, 4 progressive levels, 4 capstone projects - free and open.**
 
 This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **theory** with a hands-on **notebook lab**, a **mini project**, an **assessment**, and **free video lessons**. No paid tools are required anywhere in the course - all compute runs on your laptop, Google Colab, or Kaggle Notebooks (both free).
 
@@ -29,7 +29,7 @@ This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **t
 | 3 - Advanced | [`level-3-advanced/`](level-3-advanced) | 15–22 | Neural nets from scratch, PyTorch, CNNs, NLP, transformers, fine-tuning, MLOps, testing/monitoring | Deploy a deep-learning app |
 | 4 - PhD level | [`level-4-phd/`](level-4-phd) | 23–27 | Paper reproduction, self-supervised learning, generative models, LLM engineering, research methodology | Reproduce a published paper |
 
-Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4–6 weeks at 10 h/week.
+Estimated total: **~350 focused hours** (about 35 weeks at 10 h/week). Actual duration depends on prior experience, compute access and time spent on assessments and capstones. Most learners finish Level 1 in 4–6 weeks at 10 h/week.
 
 ---
 
@@ -78,7 +78,7 @@ Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4–6 w
 
 **Capstone III:** [Deploy a deep-learning application](level-3-advanced/capstone-deploy-dl-app)
 
-### Level 4 - PhD level
+### Level 4 - Research practice
 
 | # | Unit | Est. time |
 |---|---|---|
