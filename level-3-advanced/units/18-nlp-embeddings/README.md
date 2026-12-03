@@ -92,7 +92,7 @@ medical jargon).
 
 ## Lab walkthrough
 
-`notebook.ipynb` is mostly offline; only the final section downloads a model
+`18-nlp-embeddings.ipynb` is mostly offline; only the final section downloads a model
 and is guarded:
 
 1. **Corpus** — 24 sentences across four topics built in-cell (ML, cooking,
@@ -149,7 +149,7 @@ and a 100-point rubric (pass >= 70) — see
 ## Files in this unit
 
 - [`README.md`](README.md) — this file
-- [`notebook.ipynb`](notebook.ipynb) — text pipeline lab (offline core + guarded embeddings)
+- [`18-nlp-embeddings.ipynb`](18-nlp-embeddings.ipynb) — text pipeline lab (offline core + guarded embeddings)
 - [`assessment.md`](assessment.md) — quiz, practical tasks, answer key, rubric
 - [`project/README.md`](project/README.md) — "Semantic search engine" project spec
 

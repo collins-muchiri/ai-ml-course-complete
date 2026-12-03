@@ -101,7 +101,7 @@ build-GPT video (see lessons) walks every step of this scaling in miniature.
 
 ## Lab walkthrough
 
-`notebook.ipynb` (guarded torch import; all cells degrade to skip messages
+`19-transformers-attention.ipynb` (guarded torch import; all cells degrade to skip messages
 without it; CPU-only, nothing trained):
 
 1. **Scaled dot-product attention** — implemented in six lines on a toy
@@ -154,7 +154,7 @@ and a 100-point rubric (pass >= 70) — see
 ## Files in this unit
 
 - [`README.md`](README.md) — this file
-- [`notebook.ipynb`](notebook.ipynb) — attention lab (guarded, CPU-only)
+- [`19-transformers-attention.ipynb`](19-transformers-attention.ipynb) — attention lab (guarded, CPU-only)
 - [`assessment.md`](assessment.md) — quiz, practical tasks, answer key, rubric
 - [`project/README.md`](project/README.md) — "Attention explorer" project spec
 

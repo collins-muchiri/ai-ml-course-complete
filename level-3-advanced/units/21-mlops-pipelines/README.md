@@ -109,7 +109,7 @@ Quiz + practical tasks + rubric: [`assessment.md`](assessment.md).
 ## Files in this unit
 
 - [README.md](README.md)
-- [notebook.ipynb](notebook.ipynb)
+- [21-mlops-pipelines.ipynb](21-mlops-pipelines.ipynb)
 - [assessment.md](assessment.md)
 - [project/README.md](project/README.md)
 
