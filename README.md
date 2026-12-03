@@ -206,3 +206,14 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md). Fixes to broken links, clearer explana
 ## License
 
 MIT - see [`LICENSE`](LICENSE).
+
+---
+
+## Learner support and quality standards
+
+- **[Choose your learning pathway](LEARNING_PATHWAYS.md):** prerequisites, level selection, pacing, compute needs and completion evidence.
+- **[Learning experience standard](docs/LEARNING_EXPERIENCE_STANDARD.md):** the expected sequence and quality criteria for every unit.
+- **[Learner support](SUPPORT.md):** how to ask reproducible questions and participate in peer review.
+- **[Contribute](CONTRIBUTING.md):** propose lesson corrections, tests and learning improvements.
+
+The course separates static curriculum validation from notebook execution. The CI workflow checks the required structure of all 27 units and executes only the fast, offline notebooks listed in `.ci/notebook-smoke.txt`. Other notebooks remain subject to unit-specific or manual execution review, especially where downloads or GPU resources are required.
