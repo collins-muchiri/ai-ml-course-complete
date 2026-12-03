@@ -44,7 +44,7 @@ Tip: commit this file to your own fork so your progress has history.
 
 **Level 3 complete: [date]**
 
-## Level 4 - PhD level
+## Level 4 - Research practice
 
 - [ ] Unit 23 - Paper Reproduction Craft
 - [ ] Unit 24 - Self-Supervised Learning
