@@ -47,12 +47,11 @@ learning: each finished trial sharpens the next suggestion. Optuna API in one gl
 
 ```python
 def objective(trial):
-    lr = trial.suggest_float('learning_rate', 0.01, 0.3, log=True)
-    leaves = trial.suggest_categorical('max_leaf_nodes', [15, 31, 63])
+    lr = trial.suggest_float("learning_rate", 0.01, 0.3, log=True)
+    leaves = trial.suggest_categorical("max_leaf_nodes", [15, 31, 63])
     return cross_val_score(model(**params), X, y, cv=3).mean()
 
-study = optuna.create_study(direction='maximize',
-                            sampler=optuna.samplers.TPESampler(seed=42))
+study = optuna.create_study(direction="maximize", sampler=optuna.samplers.TPESampler(seed=42))
 study.optimize(objective, n_trials=20)
 study.best_value, study.best_params
 ```
