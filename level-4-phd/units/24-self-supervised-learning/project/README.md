@@ -1,11 +1,11 @@
-# Unit 24 Project — Learn Without Labels
+# Unit 24 Project , Learn Without Labels
 
 ## Goal
 
 Turn the lab into a small controlled study: implement a **second pretext task** besides rotation
 prediction, run both SSL pipelines on the digits dataset, compare their linear probes against the
 random-encoder control and the supervised baseline, and write a findings memo that explains which
-pretext learned the more transferable features — and why, with evidence.
+pretext learned the more transferable features , and why, with evidence.
 
 ## Dataset
 
@@ -25,10 +25,10 @@ scikit-learn `load_digits` (offline, 1797 8x8 images, 10 classes), split with
 
 ## Deliverables
 
-- `ssl_variants.ipynb` or `ssl_variants.py` — both pipelines, runnable offline
-- `results_table.md` — the comparison table with the seeds you ran
-- `findings_memo.md` — the 300-600 word memo
-- `reproduction_log.md` — dated experiment notes
+- `ssl_variants.ipynb` or `ssl_variants.py` , both pipelines, runnable offline
+- `results_table.md` , the comparison table with the seeds you ran
+- `findings_memo.md` , the 300-600 word memo
+- `reproduction_log.md` , dated experiment notes
 
 ## Rubric
 
