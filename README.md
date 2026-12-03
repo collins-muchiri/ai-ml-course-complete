@@ -41,7 +41,7 @@ Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4–6 w
 
 ## Navigation
 
-Use the [course navigation index](NAVIGATION.md) for a compact stage-by-stage route through lessons, capstones, environment setup and progress tracking. The notebooks are named after their lesson folders, making the file path identify the topic without relying on a generic `lesson-named notebook` name.
+Use the [course navigation index](NAVIGATION.md) for a compact stage-by-stage route through lessons, capstones, environment setup and progress tracking. The notebooks are named after their lesson folders, so the filename identifies the topic at a glance.
 
 ## Full unit index
 
@@ -132,7 +132,7 @@ Each level folder contains `units/NN-topic/` (README, notebook, assessment, proj
 
 ## Quickstart
 
-The default local environment supports Levels 1–2. Install the expanded deep-learning and production stack only when you reach Level 3. On Windows, run the setup script from Git Bash or WSL; alternatively create and activate the virtual environment in PowerShell using the commands in [the setup notes](NAVIGATION.md).
+The default local environment supports Levels 1–2. Install the expanded deep-learning and production stack only when you reach Level 3. On Windows, run the setup script from Git Bash or WSL; alternatively create and activate the virtual environment in PowerShell using the PowerShell commands in [the navigation index](NAVIGATION.md).
 
 ```bash
 git clone https://github.com/collins-muchiri/ai-ml-course-complete.git
