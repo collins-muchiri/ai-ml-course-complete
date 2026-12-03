@@ -77,7 +77,7 @@ Check your understanding with a 10-question knowledge quiz and three practical c
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — offline simulation lab (prints only, no plots)
+- [06-probability-statistics.ipynb](06-probability-statistics.ipynb) — offline simulation lab (prints only, no plots)
 - [assessment.md](assessment.md) — quiz, practicals, and grading rubric
 - [project/README.md](project/README.md) — Simulate-to-understand specification
 

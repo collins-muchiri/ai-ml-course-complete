@@ -88,7 +88,7 @@ matches the data's structure.
 
 ## Lab walkthrough
 
-`notebook.ipynb` has an offline core and two guarded, Colab-friendly
+`17-convolutional-neural-networks.ipynb` has an offline core and two guarded, Colab-friendly
 extensions:
 
 1. **Offline core (digits, no downloads):**
@@ -145,7 +145,7 @@ and a 100-point rubric (pass >= 70) — see
 ## Files in this unit
 
 - [`README.md`](README.md) — this file
-- [`notebook.ipynb`](notebook.ipynb) — conv demo + CNN lab (offline core, guarded extras)
+- [`17-convolutional-neural-networks.ipynb`](17-convolutional-neural-networks.ipynb) — conv demo + CNN lab (offline core, guarded extras)
 - [`assessment.md`](assessment.md) — quiz, practical tasks, answer key, rubric
 - [`project/README.md`](project/README.md) — "Digit detector" project spec
 

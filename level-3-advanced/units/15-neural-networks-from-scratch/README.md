@@ -84,7 +84,7 @@ doing — and you can debug it when it lies.
 
 ## Lab walkthrough
 
-The notebook `notebook.ipynb` is a **smoke lab**: pure NumPy, no plots, no
+The notebook `15-neural-networks-from-scratch.ipynb` is a **smoke lab**: pure NumPy, no plots, no
 downloads, executed automatically in CI, running in under a minute.
 
 1. **Setup** — imports, seed 42, timer.
@@ -141,7 +141,7 @@ and a 100-point rubric (pass >= 70) — see
 ## Files in this unit
 
 - [`README.md`](README.md) — this file
-- [`notebook.ipynb`](notebook.ipynb) — the NumPy smoke lab (offline, CI-executed)
+- [`15-neural-networks-from-scratch.ipynb`](15-neural-networks-from-scratch.ipynb) — the NumPy smoke lab (offline, CI-executed)
 - [`assessment.md`](assessment.md) — quiz, practical tasks, answer key, rubric
 - [`project/README.md`](project/README.md) — "Deep micrograd" project spec
 

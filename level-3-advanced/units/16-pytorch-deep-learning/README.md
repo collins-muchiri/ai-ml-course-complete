@@ -94,7 +94,7 @@ schedule, not a constant; Unit 20 uses warmup implicitly through `Trainer`.
 
 ## Lab walkthrough
 
-`notebook.ipynb` trains an MLP on sklearn's `digits` dataset (1,797 8x8
+`16-pytorch-deep-learning.ipynb` trains an MLP on sklearn's `digits` dataset (1,797 8x8
 images, shipped with scikit-learn — offline) in 5 stages, each guarded so the
 whole notebook degrades to skip messages without PyTorch:
 
@@ -149,7 +149,7 @@ and a 100-point rubric (pass >= 70) — see
 ## Files in this unit
 
 - [`README.md`](README.md) — this file
-- [`notebook.ipynb`](notebook.ipynb) — the PyTorch lab (offline data; guarded cells)
+- [`16-pytorch-deep-learning.ipynb`](16-pytorch-deep-learning.ipynb) — the PyTorch lab (offline data; guarded cells)
 - [`assessment.md`](assessment.md) — quiz, practical tasks, answer key, rubric
 - [`project/README.md`](project/README.md) — "From scratch to torch" project spec
 

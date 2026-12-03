@@ -80,7 +80,7 @@ datetime features using future knowledge; (4) feature selection on the full data
 
 ## Lab walkthrough
 
-`notebook.ipynb` (12 cells, ~25 min):
+`12-feature-engineering.ipynb` (12 cells, ~25 min):
 
 1. Build a messy 400-row DataFrame in-cell: numeric with NaNs, low-cardinality city,
    high-cardinality user id, daily dates, short review texts, and a learnable binary
@@ -137,7 +137,7 @@ Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric 
 ## Files in this unit
 
 - [README.md](README.md) — this overview and theory summary
-- [notebook.ipynb](notebook.ipynb) — the hands-on lab, run top to bottom
+- [12-feature-engineering.ipynb](12-feature-engineering.ipynb) — the hands-on lab, run top to bottom
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — "Feature foundry" project spec
 

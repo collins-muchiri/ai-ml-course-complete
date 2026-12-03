@@ -76,7 +76,7 @@ Always compare all models on the identical test window; quote one primary metric
 
 ## Lab walkthrough
 
-`notebook.ipynb` (12 cells, ~3 min):
+`14-time-series-forecasting.ipynb` (12 cells, ~3 min):
 
 1. Download AirPassengers CSV inside `try/except`; on any failure, generate a
    synthetic seasonal series with the same shape (trend x seasonal + noise) in-code.
@@ -135,7 +135,7 @@ Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric 
 ## Files in this unit
 
 - [README.md](README.md) — this overview and theory summary
-- [notebook.ipynb](notebook.ipynb) — the hands-on lab, run top to bottom
+- [14-time-series-forecasting.ipynb](14-time-series-forecasting.ipynb) — the hands-on lab, run top to bottom
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — "Forecast a real series" project spec
 

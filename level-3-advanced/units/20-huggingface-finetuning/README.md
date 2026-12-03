@@ -79,7 +79,7 @@ III formalizes the model card.
 
 ## Lab walkthrough
 
-`notebook.ipynb` has an offline half and a guarded online half:
+`20-huggingface-finetuning.ipynb` has an offline half and a guarded online half:
 
 1. **Offline (always runs):** an in-cell SST-2-style subset (300 examples,
    150 positive / 150 negative, deterministic) -> TF-IDF (1-2 grams) ->
@@ -134,7 +134,7 @@ and a 100-point rubric (pass >= 70) — see
 ## Files in this unit
 
 - [`README.md`](README.md) — this file
-- [`notebook.ipynb`](notebook.ipynb) — baseline + guarded fine-tune lab
+- [`20-huggingface-finetuning.ipynb`](20-huggingface-finetuning.ipynb) — baseline + guarded fine-tune lab
 - [`assessment.md`](assessment.md) — quiz, practical tasks, answer key, rubric
 - [`project/README.md`](project/README.md) — "Fine-tune and evaluate" project spec
 

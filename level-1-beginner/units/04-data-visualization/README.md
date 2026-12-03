@@ -77,7 +77,7 @@ Check your understanding with a 10-question knowledge quiz and three practical c
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — lab (internet needed on first run; writes one PNG)
+- [04-data-visualization.ipynb](04-data-visualization.ipynb) — lab (internet needed on first run; writes one PNG)
 - [assessment.md](assessment.md) — quiz, practicals, and grading rubric
 - [project/README.md](project/README.md) — Four-charts story specification
 

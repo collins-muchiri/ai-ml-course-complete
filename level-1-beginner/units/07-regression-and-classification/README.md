@@ -77,7 +77,7 @@ Check your understanding with a 10-question knowledge quiz and three practical c
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — lab (offline; sklearn bundled datasets)
+- [07-regression-and-classification.ipynb](07-regression-and-classification.ipynb) — lab (offline; sklearn bundled datasets)
 - [assessment.md](assessment.md) — quiz, practicals, and grading rubric
 - [project/README.md](project/README.md) — Two mini-models specification
 

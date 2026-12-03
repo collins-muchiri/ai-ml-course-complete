@@ -78,7 +78,7 @@ of the winner as the expected performance — selection bias is already inside i
 
 ## Lab walkthrough
 
-`notebook.ipynb` (12 cells, ~5 min of compute):
+`13-hyperparameter-tuning.ipynb` (12 cells, ~5 min of compute):
 
 1. Load digits; stratify 1000 samples into a tuning pool, keep 797 as an untouched
    test set (seed 42).
@@ -134,7 +134,7 @@ Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric 
 ## Files in this unit
 
 - [README.md](README.md) — this overview and theory summary
-- [notebook.ipynb](notebook.ipynb) — the hands-on lab, run top to bottom
+- [13-hyperparameter-tuning.ipynb](13-hyperparameter-tuning.ipynb) — the hands-on lab, run top to bottom
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — "Tune with discipline" project spec
 

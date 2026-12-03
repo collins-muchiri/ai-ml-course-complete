@@ -67,7 +67,7 @@ After this unit you can:
 
 ## Lab walkthrough
 
-Open `notebook.ipynb` and run it top to bottom (PyTorch, offline, well under a minute on CPU):
+Open `24-self-supervised-learning.ipynb` and run it top to bottom (PyTorch, offline, well under a minute on CPU):
 
 1. **Data (cell 4).** Load `sklearn.datasets.load_digits`, split with `random_state=42`; build the
    rotation pretext pool by adding 0/90/180/270-degree versions of every training image — 4x signal,
@@ -124,7 +124,7 @@ DINO, probes, failure modes), three practical tasks, the answer key, and the gra
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — rotation-prediction SSL lab with linear-probe evaluation
+- [24-self-supervised-learning.ipynb](24-self-supervised-learning.ipynb) — rotation-prediction SSL lab with linear-probe evaluation
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — Learn without labels project spec
 

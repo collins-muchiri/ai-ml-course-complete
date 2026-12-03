@@ -86,7 +86,7 @@ Check your understanding with a 10-question knowledge quiz and three practical c
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — lab (first run needs internet for seaborn datasets)
+- [03-pandas-data-wrangling.ipynb](03-pandas-data-wrangling.ipynb) — lab (first run needs internet for seaborn datasets)
 - [assessment.md](assessment.md) — quiz, practicals, and grading rubric
 - [project/README.md](project/README.md) — Dataset dissection specification
 

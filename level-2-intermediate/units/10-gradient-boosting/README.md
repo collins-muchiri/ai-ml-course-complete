@@ -69,7 +69,7 @@ data picks — the single most useful GBM trick.
 
 ## Lab walkthrough
 
-`notebook.ipynb` (12 cells, ~20 min):
+`10-gradient-boosting.ipynb` (12 cells, ~20 min):
 
 1. Create a 1D synthetic regression problem (trend + wave + noise, seed 42).
 2. Hand-roll boosting: 100 depth-2 trees on residuals, `lr=0.3`; print train/test
@@ -126,7 +126,7 @@ Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric 
 ## Files in this unit
 
 - [README.md](README.md) — this overview and theory summary
-- [notebook.ipynb](notebook.ipynb) — the hands-on lab, run top to bottom
+- [10-gradient-boosting.ipynb](10-gradient-boosting.ipynb) — the hands-on lab, run top to bottom
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — "Boosting bake-off" project spec
 
