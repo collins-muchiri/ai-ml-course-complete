@@ -1,5 +1,8 @@
 # AI & ML Course - Complete, Free, Four-Level Curriculum
 
+> **Interactive course website:** [Launch AI and Machine Learning Course ↗](https://collins-muchiri.github.io/ai-ml-course-complete/)
+
+
 [![CI](https://github.com/collins-muchiri/ai-ml-course-complete/actions/workflows/ci.yml/badge.svg)](https://github.com/collins-muchiri/ai-ml-course-complete/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
