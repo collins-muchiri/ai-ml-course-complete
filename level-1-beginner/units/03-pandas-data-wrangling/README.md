@@ -36,9 +36,12 @@ df["col"] = df.groupby("key")["col"].transform(lambda s: s.fillna(s.median()))
 groupby is split-apply-combine: `df.groupby("day")["tip"].agg(n="size", mean="mean")` splits rows by day, applies aggregations, and combines them into a table. Combining tables: `pd.merge(left, right, on="key", how="inner")` joins like SQL; `pd.concat` stacks frames. Dtypes and dates: `astype("category")` compresses repeated strings; `pd.to_datetime` plus the `.dt` accessor give months, weekdays, and more. `map` transforms a Series elementwise and `apply` runs functions over rows or columns — but prefer vectorized operations, and keep multi-step pipelines readable with method chaining:
 
 ```python
-result = (tips.assign(pct=lambda d: d["tip"] / d["total_bill"])
-              .query("total_bill > 10")
-              .groupby("day")["pct"].mean())
+result = (
+    tips.assign(pct=lambda d: d["tip"] / d["total_bill"])
+    .query("total_bill > 10")
+    .groupby("day")["pct"]
+    .mean()
+)
 ```
 
 ## Lab walkthrough
