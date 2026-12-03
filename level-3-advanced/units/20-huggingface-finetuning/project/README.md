@@ -1,4 +1,4 @@
-# Unit 20 Project — Fine-tune and evaluate
+# Unit 20 Project , Fine-tune and evaluate
 
 ## Goal
 
@@ -12,10 +12,10 @@ you to publish on a model card.
 
 Pick ONE (all free):
 
-- **SST-2** via `load_dataset("glue", "sst2")` — the lab's default; take a
+- **SST-2** via `load_dataset("glue", "sst2")` , the lab's default; take a
   1,000-example train subset and the first 300 validation examples to keep
   runs tiny.
-- **AG News** via `load_dataset("ag_news")` — 4-class topic classification;
+- **AG News** via `load_dataset("ag_news")` , 4-class topic classification;
   1,000 train / 300 test subset.
 - Your own labeled text dataset (>= 500 examples) if you have one.
 
@@ -43,15 +43,15 @@ sklearn).
 
 ## Deliverables
 
-1. `baseline.py` — TF-IDF + LogisticRegression, prints metrics.
-2. `finetune.py` — the Trainer fine-tuning run, prints metrics + runtime.
-3. `EVAL_REPORT.md` — must include:
+1. `baseline.py` , TF-IDF + LogisticRegression, prints metrics.
+2. `finetune.py` , the Trainer fine-tuning run, prints metrics + runtime.
+3. `EVAL_REPORT.md` , must include:
    - dataset choice and exact subset sizes,
    - results table: baseline vs fine-tuned (accuracy, F1, runtime, device),
    - the best-epoch metrics and a one-line overfit/underfit verdict,
    - fairness paragraph (above),
    - model-card draft: intended use, data, metrics, limitations, bias
-     (5 bullet points minimum) — reused in Capstone III.
+     (5 bullet points minimum) , reused in Capstone III.
 
 ## Rubric
 
