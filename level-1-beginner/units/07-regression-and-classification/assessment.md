@@ -1,4 +1,4 @@
-# Unit 07 — Assessment
+# Unit 07 , Assessment
 
 ## Knowledge quiz
 
@@ -64,24 +64,24 @@
 
 ## Practical tasks
 
-**Task 1 — regression report.** Fit LinearRegression and Ridge(alpha=10) on the diabetes dataset (test_size 0.25, seed 42) inside scaled Pipelines. Expected output: two lines with test R2 and RMSE for each model, and test R2 noticeably below train R2 (generalization gap).
+**Task 1 , regression report.** Fit LinearRegression and Ridge(alpha=10) on the diabetes dataset (test_size 0.25, seed 42) inside scaled Pipelines. Expected output: two lines with test R2 and RMSE for each model, and test R2 noticeably below train R2 (generalization gap).
 
-**Task 2 — threshold trade-off.** Fit LogisticRegression on breast cancer (malignant = positive) and print precision and recall at thresholds 0.2, 0.5, 0.8. Expected output: recall decreases and precision generally increases as the threshold rises.
+**Task 2 , threshold trade-off.** Fit LogisticRegression on breast cancer (malignant = positive) and print precision and recall at thresholds 0.2, 0.5, 0.8. Expected output: recall decreases and precision generally increases as the threshold rises.
 
-**Task 3 — kNN sanity check.** Run k-NN with k = 1, 5, 15 in a scaled Pipeline on breast cancer. Expected output: three accuracies in the 0.90-0.97 range, with small k fitting harder than large k.
+**Task 3 , kNN sanity check.** Run k-NN with k = 1, 5, 15 in a scaled Pipeline on breast cancer. Expected output: three accuracies in the 0.90-0.97 range, with small k fitting harder than large k.
 
 ## Answer key
 
-1. B — Supervised learning learns a mapping from X to given labels y.
-2. C — OLS is exactly the minimizer of mean squared error.
-3. A — The sigmoid's range is (0, 1), making outputs readable as probabilities.
-4. D — The proper loss for logistic regression is log-loss / cross-entropy.
-5. B — Ridge penalizes the L2 norm, shrinking coefficients smoothly.
-6. B — The L1 penalty has corners at zero, so Lasso produces exact zeros.
-7. B — Euclidean distance is dominated by features with large scales.
-8. A — Held-out data gives an unbiased view of generalization.
-9. A — Scaler statistics computed on all data leak test information into training.
-10. A — One-vs-Rest trains one binary classifier per class against the rest.
+1. B , Supervised learning learns a mapping from X to given labels y.
+2. C , OLS is exactly the minimizer of mean squared error.
+3. A , The sigmoid's range is (0, 1), making outputs readable as probabilities.
+4. D , The proper loss for logistic regression is log-loss / cross-entropy.
+5. B , Ridge penalizes the L2 norm, shrinking coefficients smoothly.
+6. B , The L1 penalty has corners at zero, so Lasso produces exact zeros.
+7. B , Euclidean distance is dominated by features with large scales.
+8. A , Held-out data gives an unbiased view of generalization.
+9. A , Scaler statistics computed on all data leak test information into training.
+10. A , One-vs-Rest trains one binary classifier per class against the rest.
 
 ## Grading rubric
 

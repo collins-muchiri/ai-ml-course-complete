@@ -1,11 +1,11 @@
-# Unit 09 — Decision Trees & Random Forests
+# Unit 09 , Decision Trees & Random Forests
 
 **Level 2 · Unit 09 · Est. 8 h · Prerequisites: Unit 08**
 
 ## Overview
 
 Unit 08 taught you to evaluate linear models honestly. This unit adds the most
-interpretable nonlinear model family — decision trees — and then the ensemble trick
+interpretable nonlinear model family , decision trees , and then the ensemble trick
 that turns weak, overfitting trees into one of the strongest off-the-shelf classifiers
 in machine learning: the random forest. You will train deliberately overfit trees,
 watch bagging and feature subsampling fix them, read out-of-bag scores for free
@@ -41,13 +41,13 @@ Example: a node with classes (9, 1) has Gini `1 - 0.81 - 0.01 = 0.18`; a pure no
 Gini 0. Splitting stops at `max_depth`, `min_samples_leaf`, or when no split improves
 impurity. For regression, CART minimizes variance: split cost is the sum of within-node
 variances of the target, and each leaf predicts the mean of its rows. One tree is a
-piecewise-constant function: interpretable, fast, but high variance — fit it on two
+piecewise-constant function: interpretable, fast, but high variance , fit it on two
 resamples of the data and you often get two different trees.
 
 **Bagging.** Fit `B` trees, each on a bootstrap sample (n rows drawn with replacement).
 A bootstrap sample misses ~37% of rows (the out-of-bag set) and duplicates others;
 averaging `B` noisy-but-diverse predictors cuts variance roughly like `1/B` when the
-members are independent — the catch is that trees on resampled data are still highly
+members are independent , the catch is that trees on resampled data are still highly
 correlated, so plain bagging helps less than it should.
 
 **Random forests.** Fix the correlation problem: at *every split*, consider only
@@ -57,7 +57,7 @@ enough trees a forest rarely overfits more as `B` grows; bias stays, variance dr
 
 **Out-of-bag score.** Each tree predicts its own ~37% left-out rows; aggregating those
 predictions over all trees gives an honest generalization estimate computed *during
-training* — free cross-validation, useful when data is small.
+training* , free cross-validation, useful when data is small.
 
 **Feature importance.** Impurity importance sums each feature's impurity decreases
 over the forest; it is cheap but biased toward high-cardinality/continuous features.
@@ -73,7 +73,7 @@ hundred), `max_depth` / `min_samples_leaf` (cap tree complexity), `max_features`
 (no scaling or one-hot needed, robust to outliers, handle missing-ish patterns).
 Linear models win when the signal is (close to) linear, data is tiny and high
 dimensional, or you need calibrated probabilities and interpretable coefficients.
-Neither dominates — hence the Unit 09 project compares them under the same CV protocol.
+Neither dominates , hence the Unit 09 project compares them under the same CV protocol.
 
 ## Lab walkthrough
 
@@ -106,19 +106,19 @@ Neither dominates — hence the Unit 09 project compares them under the same CV 
 | Decision and classification trees | StatQuest | https://www.youtube.com/watch?v=_L39rN6gz7Y |
 | Random forests | StatQuest | https://www.youtube.com/watch?v=J4Wdy0Wc_xQ |
 | Bias and variance (why ensembles work) | StatQuest | https://www.youtube.com/watch?v=EuBBz3bI-aA |
-| Pruning & depth intuition (optional) | Channel: StatQuest — search: "Decision Tree Pruning clearly explained" | search on YouTube |
+| Pruning & depth intuition (optional) | Channel: StatQuest , search: "Decision Tree Pruning clearly explained" | search on YouTube |
 
 ## Exercises
 
-1. **Leaf budget ladder** — Retrain the breast cancer `DecisionTreeClassifier` with `max_depth=None` and `min_samples_leaf` in {1, 5, 20, 50}, recording train accuracy, test accuracy, and leaf count for each value. Explain the trend in bias-variance terms and identify which setting behaves most like the depth-3 tree from the lab.
-2. **OOB vs cross-validation** — Fit a 500-tree `RandomForestClassifier` with `oob_score=True` on the same stratified split and compare its OOB score against a 5-fold `cross_val_score` run on the training pool. Repeat with `max_features` set to 1, 10, and 30 and describe how the OOB-test gap moves as trees become more or less correlated.
-3. **Importance cross-check** — In the Friedman-1 regression setup from the lab's final cell, fit a `RandomForestRegressor` and report impurity-based `feature_importances_` next to `permutation_importance` computed on held-out rows. Write two sentences on where the rankings disagree and which measure you would put in the project's when-to-use note, and why.
+1. **Leaf budget ladder** , Retrain the breast cancer `DecisionTreeClassifier` with `max_depth=None` and `min_samples_leaf` in {1, 5, 20, 50}, recording train accuracy, test accuracy, and leaf count for each value. Explain the trend in bias-variance terms and identify which setting behaves most like the depth-3 tree from the lab.
+2. **OOB vs cross-validation** , Fit a 500-tree `RandomForestClassifier` with `oob_score=True` on the same stratified split and compare its OOB score against a 5-fold `cross_val_score` run on the training pool. Repeat with `max_features` set to 1, 10, and 30 and describe how the OOB-test gap moves as trees become more or less correlated.
+3. **Importance cross-check** , In the Friedman-1 regression setup from the lab's final cell, fit a `RandomForestRegressor` and report impurity-based `feature_importances_` next to `permutation_importance` computed on held-out rows. Write two sentences on where the rankings disagree and which measure you would put in the project's when-to-use note, and why.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise , its answer key shows the reasoning pattern expected.
 
 ## Project
 
-Mini project: **Forest vs the rest** — spec in [`project/README.md`](project/README.md).
+Mini project: **Forest vs the rest** , spec in [`project/README.md`](project/README.md).
 You will tune a random forest and a logistic regression on the breast cancer dataset
 under an identical cross-validation protocol, report permutation importances, and
 write a short when-to-use-each note backed by your measured numbers.
@@ -131,13 +131,13 @@ Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric 
 
 ## Files in this unit
 
-- [README.md](README.md) — this overview and theory summary
-- [notebook.ipynb](notebook.ipynb) — the hands-on lab, run top to bottom
-- [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
-- [project/README.md](project/README.md) — "Forest vs the rest" project spec
+- [README.md](README.md) , this overview and theory summary
+- [notebook.ipynb](notebook.ipynb) , the hands-on lab, run top to bottom
+- [assessment.md](assessment.md) , quiz, practicals, answer key, rubric
+- [project/README.md](project/README.md) , "Forest vs the rest" project spec
 
 ## Further reading
 
-- scikit-learn user guide — ensembles and tree chapters: https://scikit-learn.org/stable/user_guide.html
-- Channel: StatQuest — search: "Random Forests Part 2 - Missing data and clustering" (optional depth)
-- Channel: StatQuest — search: "Machine Learning Fundamentals: Bias and Variance" (refresh Unit 08 ideas)
+- scikit-learn user guide , ensembles and tree chapters: https://scikit-learn.org/stable/user_guide.html
+- Channel: StatQuest , search: "Random Forests Part 2 - Missing data and clustering" (optional depth)
+- Channel: StatQuest , search: "Machine Learning Fundamentals: Bias and Variance" (refresh Unit 08 ideas)

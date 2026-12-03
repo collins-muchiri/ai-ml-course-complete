@@ -1,13 +1,13 @@
-# Unit 07 Project — Two Mini-Models
+# Unit 07 Project , Two Mini-Models
 
 ## Goal
 
-Take two classic problems — predicting house prices and diagnosing tumors — from data to honest model reports. For each, you will build a scikit-learn Pipeline, compare against a trivial baseline, and report train vs test performance without cherry-picking. The deliverable is not a high score; it is a defensible comparison.
+Take two classic problems , predicting house prices and diagnosing tumors , from data to honest model reports. For each, you will build a scikit-learn Pipeline, compare against a trivial baseline, and report train vs test performance without cherry-picking. The deliverable is not a high score; it is a defensible comparison.
 
 ## Dataset
 
-1. California Housing via `sklearn.datasets.fetch_california_housing()` — ~20k census-block rows, 8 numeric features, target = median house value. **Note: this downloads the dataset on first use (~1-2 MB) and caches it**; afterwards it works offline.
-2. Breast cancer via `load_breast_cancer()` — bundled with scikit-learn, no download.
+1. California Housing via `sklearn.datasets.fetch_california_housing()` , ~20k census-block rows, 8 numeric features, target = median house value. **Note: this downloads the dataset on first use (~1-2 MB) and caches it**; afterwards it works offline.
+2. Breast cancer via `load_breast_cancer()` , bundled with scikit-learn, no download.
 
 ## Requirements
 
@@ -22,7 +22,7 @@ Take two classic problems — predicting house prices and diagnosing tumors — 
 
 ## Deliverables
 
-- `two_models.ipynb` — both tasks end to end with the baseline comparisons
+- `two_models.ipynb` , both tasks end to end with the baseline comparisons
 - A results table: task, model, train score, test score
 - The two short written conclusions
 
