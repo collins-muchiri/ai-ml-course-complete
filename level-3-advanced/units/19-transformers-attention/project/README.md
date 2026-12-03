@@ -1,4 +1,4 @@
-# Unit 19 Project — Attention explorer
+# Unit 19 Project - Attention explorer
 
 ## Goal
 
@@ -37,17 +37,17 @@ No external data. You generate:
   on the same inputs and assert agreement within 1e-5.
 - [ ] README with a **worked numeric example**: take a 2x3 d_k=2 example,
   write out Q, K, V by hand, compute scores, the sqrt(d_k) scaling, softmax
-  weights, and the output vector — all numbers yours, computed manually
+  weights, and the output vector - all numbers yours, computed manually
   (calculator fine, LLM not).
 - [ ] Include an ASCII diagram of the multi-head data flow with shapes on
   every arrow.
 
 ## Deliverables
 
-1. `attention.py` — the two functions/classes.
-2. `test_attention.py` — the test suite (pytest-compatible, plus the
+1. `attention.py` - the two functions/classes.
+2. `test_attention.py` - the test suite (pytest-compatible, plus the
    fallback runner pattern from Unit 22 if you wish).
-3. `README.md` — worked numeric example, ASCII shape diagram, and a short
+3. `README.md` - worked numeric example, ASCII shape diagram, and a short
    section: three things that surprised you while implementing (e.g., where
    -inf interacts with softmax, why contiguous() is needed, head shape
    order).

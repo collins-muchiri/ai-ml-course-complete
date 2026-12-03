@@ -1,4 +1,4 @@
-# Unit 17 Project — Digit detector
+# Unit 17 Project - Digit detector
 
 ## Goal
 
@@ -19,10 +19,10 @@ with receptive-field reasoning. Everything runs offline on CPU.
 - [ ] Train the flat MLP baseline first (seeded, `random_state=42`,
       `torch.manual_seed(42)`); record its test accuracy and parameter count.
 - [ ] Build a CNN (2+ conv layers, at least one pool) whose test accuracy is
-      **higher** than the MLP baseline on the same split and epochs — tune
+      **higher** than the MLP baseline on the same split and epochs - tune
       until it is; if digits saturates for both, widen the gap via
       augmentation (next point).
-- [ ] Augmentation ablation: train the CNN three times — (1) no augmentation,
+- [ ] Augmentation ablation: train the CNN three times - (1) no augmentation,
       (2) small random translations/rotations (implement with torch ops or
       scipy, no torchvision required offline), (3) augmentation + one extra
       regularizer (dropout or weight decay). Report a 3-row table of test
@@ -39,9 +39,9 @@ with receptive-field reasoning. Everything runs offline on CPU.
 
 ## Deliverables
 
-1. `train_mlp_baseline.py` — the flat baseline with printed metrics.
-2. `train_cnn.py` — your CNN with augmentation ablation flags.
-3. `REPORT.md` — must include: the 3-row ablation table, MLP-vs-CNN table
+1. `train_mlp_baseline.py` - the flat baseline with printed metrics.
+2. `train_cnn.py` - your CNN with augmentation ablation flags.
+3. `REPORT.md` - must include: the 3-row ablation table, MLP-vs-CNN table
    (accuracy + params), receptive-field section, and a 5-sentence conclusion
    on when the CNN's inductive bias pays off at this input size.
 4. (Optional) `train_cnn_augment.py` if you keep augmentation separate.

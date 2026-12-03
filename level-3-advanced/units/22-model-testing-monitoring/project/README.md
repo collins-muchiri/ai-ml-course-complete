@@ -1,4 +1,4 @@
-# Unit 22 Project — Drift alarm
+# Unit 22 Project - Drift alarm
 
 ## Goal
 
@@ -8,7 +8,7 @@ team would follow when the alarm fires at 3 a.m.
 
 ## Dataset
 
-Synthetic streams you generate in code (numpy/pandas). No downloads — the
+Synthetic streams you generate in code (numpy/pandas). No downloads - the
 deliverable is the module, the tests, and the runbook.
 
 ## Requirements

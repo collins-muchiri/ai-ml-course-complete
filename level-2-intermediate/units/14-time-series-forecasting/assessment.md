@@ -1,4 +1,4 @@
-# Unit 14 — Assessment
+# Unit 14 - Assessment
 
 ## Knowledge quiz
 
@@ -98,7 +98,7 @@ Quiz: 1-B, 2-B, 3-B, 4-B, 5-B, 6-B, 7-B, 8-B, 9-B, 10-B.
 - 4-B: I(d) is the differencing order.
 - 5-B: slowly decaying autocorrelation signals trending/non-stationary structure.
 - 6-B: expanding-window retraining per test step mimics deployment.
-- 7-B: an unshifted rolling mean includes y_t itself — the answer leaks into the feature.
+- 7-B: an unshifted rolling mean includes y_t itself - the answer leaks into the feature.
 - 8-B: sMAPE normalizes by the average magnitude of y and yhat.
 - 9-B: without seasonal terms the model cannot repeat the 12-month pattern.
 - 10-B: features may only use information available before time t.
@@ -107,9 +107,9 @@ Practical answers: P1 on AirPassengers, drift usually wins the tail window becau
 the series trends strongly upward; seasonal-naive is best on flatter seasonal series.
 P2 all three non-seasonal orders typically trail seasonal-naive (their MAEs land in
 the same band as the lab's ~69 MAE); the signal lives in the seasonal component.
-P3 bugs: (1) unshifted rolling mean includes y_t — use `.shift(1)` after rolling;
-(2) random `sample` shuffles time — split on position (e.g., last 20% as test tail);
-(3) the model is fitted on all rows before splitting — fit only on the training
+P3 bugs: (1) unshifted rolling mean includes y_t - use `.shift(1)` after rolling;
+(2) random `sample` shuffles time - split on position (e.g., last 20% as test tail);
+(3) the model is fitted on all rows before splitting - fit only on the training
 window (and refit during walk-forward).
 
 ## Grading rubric
@@ -117,8 +117,8 @@ window (and refit during walk-forward).
 | Component | Points | What earns full marks |
 |---|---|---|
 | Knowledge quiz | 40 | 8+ correct with verified reasoning |
-| Practical 1 — baseline tournament | 15 | 4 baselines, 3 metrics, justified winner |
-| Practical 2 — ARIMA order probe | 15 | 3 orders fit, MAE compared, correct conclusion |
-| Practical 3 — leakage hunt | 15 | all three bugs found with fixes |
+| Practical 1 - baseline tournament | 15 | 4 baselines, 3 metrics, justified winner |
+| Practical 2 - ARIMA order probe | 15 | 3 orders fit, MAE compared, correct conclusion |
+| Practical 3 - leakage hunt | 15 | all three bugs found with fixes |
 | Code quality | 15 | no leakage, seed 42, runs top-to-bottom, honest metrics |
 | **Total** | **100** | **pass >= 70** |

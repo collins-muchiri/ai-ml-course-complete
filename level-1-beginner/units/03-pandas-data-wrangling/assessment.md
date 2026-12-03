@@ -1,4 +1,4 @@
-# Unit 03 — Assessment
+# Unit 03 - Assessment
 
 ## Knowledge quiz
 
@@ -64,9 +64,9 @@
 
 ## Practical tasks
 
-**Task 1 — missing-value audit.** Load the penguins dataset and produce a per-column missing-value table sorted descending. Expected output: a table where `sex` has the most missing values and the four numeric measurement columns each have the same small number of gaps; state how many rows `dropna()` would remove.
+**Task 1 - missing-value audit.** Load the penguins dataset and produce a per-column missing-value table sorted descending. Expected output: a table where `sex` has the most missing values and the four numeric measurement columns each have the same small number of gaps; state how many rows `dropna()` would remove.
 
-**Task 2 — tiny groupby.** Given `df = pd.DataFrame({"k": ["a", "a", "b", "b", "b"], "v": [1, 3, 2, 4, 6]})`, compute the mean of `v` per `k`. Expected output:
+**Task 2 - tiny groupby.** Given `df = pd.DataFrame({"k": ["a", "a", "b", "b", "b"], "v": [1, 3, 2, 4, 6]})`, compute the mean of `v` per `k`. Expected output:
 
 ```
 k
@@ -75,20 +75,20 @@ b    4.0
 Name: v, dtype: float64
 ```
 
-**Task 3 — merge and fill.** Given `orders = pd.DataFrame({"item": ["pen", "ink", "pen"], "qty": [2, 1, 5]})` and `prices = pd.DataFrame({"item": ["pen", "ink"], "price": [1.5, 3.0]})`, merge them and add a `total` column. Expected output: three rows where totals are `[3.0, 3.0, 7.5]`.
+**Task 3 - merge and fill.** Given `orders = pd.DataFrame({"item": ["pen", "ink", "pen"], "qty": [2, 1, 5]})` and `prices = pd.DataFrame({"item": ["pen", "ink"], "price": [1.5, 3.0]})`, merge them and add a `total` column. Expected output: three rows where totals are `[3.0, 3.0, 7.5]`.
 
 ## Answer key
 
-1. A — `iloc` slices by integer position, exclusive of the stop index.
-2. B — `loc` accepts a boolean mask built from label-based column access.
-3. A — By default a row is dropped if any of its values is null.
-4. C — groupby splits rows into groups, applies an aggregation, combines results.
-5. C — Inner joins keep only keys present in both tables.
-6. B — `astype` changes the dtype (values are unchanged, storage becomes category codes).
-7. B — It parses date-like strings into datetime64 values.
-8. A — `Series.map` is elementwise; `apply` is the more general alternative.
-9. B — The median is computed per group, so imputation respects group structure.
-10. A — Chaining removes intermediates and reads top-to-bottom like a recipe.
+1. A - `iloc` slices by integer position, exclusive of the stop index.
+2. B - `loc` accepts a boolean mask built from label-based column access.
+3. A - By default a row is dropped if any of its values is null.
+4. C - groupby splits rows into groups, applies an aggregation, combines results.
+5. C - Inner joins keep only keys present in both tables.
+6. B - `astype` changes the dtype (values are unchanged, storage becomes category codes).
+7. B - It parses date-like strings into datetime64 values.
+8. A - `Series.map` is elementwise; `apply` is the more general alternative.
+9. B - The median is computed per group, so imputation respects group structure.
+10. A - Chaining removes intermediates and reads top-to-bottom like a recipe.
 
 ## Grading rubric
 

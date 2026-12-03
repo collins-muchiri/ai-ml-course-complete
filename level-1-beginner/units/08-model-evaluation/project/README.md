@@ -1,4 +1,4 @@
-# Unit 08 Project — Evaluation Audit
+# Unit 08 Project - Evaluation Audit
 
 ## Goal
 
@@ -22,7 +22,7 @@ The same datasets as Unit 07: `fetch_california_housing` (downloads on first use
 ## Deliverables
 
 - `audit.ipynb` implementing the audit end to end
-- `REPORT.md` (or a final markdown cell) — the one-page metrics report
+- `REPORT.md` (or a final markdown cell) - the one-page metrics report
 - The `metrics_report` function definition included in the notebook
 
 ## Rubric

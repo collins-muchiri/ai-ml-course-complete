@@ -1,17 +1,17 @@
-# Unit 21 Project — Trained, tracked, reproducible
+# Unit 21 Project - Trained, tracked, reproducible
 
 ## Goal
 
 Take any tabular model you built during Level 2 and retrofit full MLOps
 discipline: one-command training, MLflow tracking for every run, and a
 reproducibility report a stranger could follow. This is the smallest unit of
-"ML engineering" — the same shape as a production retraining job.
+"ML engineering" - the same shape as a production retraining job.
 
 ## Dataset
 
 Any free tabular dataset you already used in Level 2 (e.g., California
 Housing via `sklearn.datasets.fetch_california_housing`, or seaborn's
-`penguins`). No new data hunting needed — the project is about process, not
+`penguins`). No new data hunting needed - the project is about process, not
 novel data.
 
 ## Requirements

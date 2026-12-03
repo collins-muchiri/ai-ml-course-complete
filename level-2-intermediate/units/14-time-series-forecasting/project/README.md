@@ -1,4 +1,4 @@
-# Unit 14 Project — Forecast a real series
+# Unit 14 Project - Forecast a real series
 
 ## Goal
 
@@ -11,9 +11,9 @@ write a backtesting report that would survive review by a skeptical data scienti
 Pick ONE primary series:
 
 - **Sunspots** via `statsmodels.datasets.sunspots.load_pandas()` (yearly, 1749-2008,
-  ~11-year cycle; fully offline — recommended).
+  ~11-year cycle; fully offline - recommended).
 - **The synthetic seasonal series from the Unit 14 notebook fallback** (monthly,
-  trend x seasonality + noise) — regenerate it with the same code and document the
+  trend x seasonality + noise) - regenerate it with the same code and document the
   generator.
 - Optional stretch: any second series from statsmodels' bundled datasets.
 
@@ -25,17 +25,17 @@ Pick ONE primary series:
       the series), walk-forward expanding window, and your primary metric (MAE,
       RMSE, or sMAPE) with a one-line justification.
 - [ ] Implement at least three baselines: naive, seasonal-naive (use the dominant
-      cycle — 11 years for sunspots), and rolling mean; score them on the test window.
+      cycle - 11 years for sunspots), and rolling mean; score them on the test window.
 - [ ] Build one ML forecaster with lag/rolling/date features built from past values
       only (shifts >= 1); train with the same walk-forward loop
       (`random_state=42`).
 - [ ] Print one metric table covering every model on the identical window, and
       explicitly state whether the ML model beat the best baseline.
 - [ ] Run one leakage check: re-run the ML model with an unshifted rolling feature
-      and report how much the score "improves" — then label that number as invalid.
+      and report how much the score "improves" - then label that number as invalid.
 - [ ] Write the forecast report (8-12 sentences): data description, protocol,
       results table interpretation, what the model got wrong (which windows), and
-      what you would deploy — with reasons.
+      what you would deploy - with reasons.
 - [ ] All cells run top-to-bottom, seeds pinned, no fabricated URLs or external
       downloads.
 

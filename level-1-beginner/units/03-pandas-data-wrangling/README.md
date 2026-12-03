@@ -1,4 +1,4 @@
-# Unit 03 — pandas Data Wrangling
+# Unit 03 - pandas Data Wrangling
 
 **Level 1 · Unit 03 · Est. 8 h · Prerequisites: Unit 02**
 
@@ -27,13 +27,13 @@ df = pd.read_csv("tips.csv")
 
 Inspect with `head`/`tail`, `info()` (dtypes plus memory), `describe()` (numeric summaries), and `value_counts()` (category frequencies). Selection: `df.loc[rows, cols]` is label-based, `df.iloc[i, j]` is positional, boolean masks combine with `&` / `|` (parentheses required), and `df.query("a > 2 and b == 'x'")` is a compact alternative.
 
-Missing data: audit first with `isnull().sum()`, then choose per column — `dropna(how="any")` when gaps are few and random, otherwise fill with a statistic; a group-aware median beats a global one:
+Missing data: audit first with `isnull().sum()`, then choose per column - `dropna(how="any")` when gaps are few and random, otherwise fill with a statistic; a group-aware median beats a global one:
 
 ```python
 df["col"] = df.groupby("key")["col"].transform(lambda s: s.fillna(s.median()))
 ```
 
-groupby is split-apply-combine: `df.groupby("day")["tip"].agg(n="size", mean="mean")` splits rows by day, applies aggregations, and combines them into a table. Combining tables: `pd.merge(left, right, on="key", how="inner")` joins like SQL; `pd.concat` stacks frames. Dtypes and dates: `astype("category")` compresses repeated strings; `pd.to_datetime` plus the `.dt` accessor give months, weekdays, and more. `map` transforms a Series elementwise and `apply` runs functions over rows or columns — but prefer vectorized operations, and keep multi-step pipelines readable with method chaining:
+groupby is split-apply-combine: `df.groupby("day")["tip"].agg(n="size", mean="mean")` splits rows by day, applies aggregations, and combines them into a table. Combining tables: `pd.merge(left, right, on="key", how="inner")` joins like SQL; `pd.concat` stacks frames. Dtypes and dates: `astype("category")` compresses repeated strings; `pd.to_datetime` plus the `.dt` accessor give months, weekdays, and more. `map` transforms a Series elementwise and `apply` runs functions over rows or columns - but prefer vectorized operations, and keep multi-step pipelines readable with method chaining:
 
 ```python
 result = (tips.assign(pct=lambda d: d["tip"] / d["total_bill"])
@@ -43,12 +43,12 @@ result = (tips.assign(pct=lambda d: d["tip"] / d["total_bill"])
 
 ## Lab walkthrough
 
-1. **Load and inspect** — pull tips and penguins via seaborn (small CSV downloads, cached), check shapes, dtypes, head, describe, and value_counts.
-2. **Selection** — label-based loc with isin, positional iloc, combined boolean masks, and the query string syntax.
-3. **Missing data** — audit penguins nulls, compare dropna vs a species-level median fill via groupby + transform.
-4. **Groupby** — mean tip by day, named aggregations by day and smoker, and a day-by-time pivot via unstack.
-5. **Combine and transform** — merge a weekend lookup table, concat two slices, astype to category, to_datetime with .dt features, map for elementwise buckets, and a chained pipeline.
-6. **Wrap-up** — recap tying each step back to the theory.
+1. **Load and inspect** - pull tips and penguins via seaborn (small CSV downloads, cached), check shapes, dtypes, head, describe, and value_counts.
+2. **Selection** - label-based loc with isin, positional iloc, combined boolean masks, and the query string syntax.
+3. **Missing data** - audit penguins nulls, compare dropna vs a species-level median fill via groupby + transform.
+4. **Groupby** - mean tip by day, named aggregations by day and smoker, and a day-by-time pivot via unstack.
+5. **Combine and transform** - merge a weekend lookup table, concat two slices, astype to category, to_datetime with .dt features, map for elementwise buckets, and a chained pipeline.
+6. **Wrap-up** - recap tying each step back to the theory.
 
 ## Tools
 
@@ -65,15 +65,15 @@ result = (tips.assign(pct=lambda d: d["tip"] / d["total_bill"])
 | --- | --- | --- |
 | Pandas series | Corey Schafer | https://www.youtube.com/playlist?list=PL-osiE80TeTsWmV9i9c58mdDCSskI_YdQ |
 | Data Analysis with Python - Full Course | freeCodeCamp | https://www.youtube.com/watch?v=r-uOLxNrNk8 |
-| Complete Python pandas tutorial | Keith Galli | Channel: Keith Galli — search: "Complete Python pandas tutorial" |
+| Complete Python pandas tutorial | Keith Galli | Channel: Keith Galli - search: "Complete Python pandas tutorial" |
 
 ## Exercises
 
-1. **Deeper tips aggregation** — Using the lab's tips data, build a chained pipeline that adds a tip-percentage column with `assign`, filters with `query`, and produces a named aggregation by `smoker` and `time` (count, mean total_bill, mean tip percentage). Pivot the day x time mean tip percentage with `unstack` and state in one sentence which combination tips most generously.
-2. **Group-aware repair, quantified** — Audit the penguins nulls, then repair `bill_length_mm` two ways: the global median and the species-level median via `groupby` + `transform`, exactly as in the lab. Report how many rows each strategy touches and how far the two fills diverge per species, and argue which one you would defend in the dataset-dissection project.
-3. **Weekend lookup and dtype polish** — Build your own two-column lookup mapping day to a weekend flag, merge it into tips with `how="left"`, convert `day`, `smoker`, and the new flag to category dtype, and compare `info()` memory usage before and after. Finish by querying weekend dinners whose tip percentage exceeds the 75th percentile.
+1. **Deeper tips aggregation** - Using the lab's tips data, build a chained pipeline that adds a tip-percentage column with `assign`, filters with `query`, and produces a named aggregation by `smoker` and `time` (count, mean total_bill, mean tip percentage). Pivot the day x time mean tip percentage with `unstack` and state in one sentence which combination tips most generously.
+2. **Group-aware repair, quantified** - Audit the penguins nulls, then repair `bill_length_mm` two ways: the global median and the species-level median via `groupby` + `transform`, exactly as in the lab. Report how many rows each strategy touches and how far the two fills diverge per species, and argue which one you would defend in the dataset-dissection project.
+3. **Weekend lookup and dtype polish** - Build your own two-column lookup mapping day to a weekend flag, merge it into tips with `how="left"`, convert `day`, `smoker`, and the new flag to category dtype, and compare `info()` memory usage before and after. Finish by querying weekend dinners whose tip percentage exceeds the 75th percentile.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise - its answer key shows the reasoning pattern expected.
 
 ## Project
 
@@ -85,10 +85,10 @@ Check your understanding with a 10-question knowledge quiz and three practical c
 
 ## Files in this unit
 
-- [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — lab (first run needs internet for seaborn datasets)
-- [assessment.md](assessment.md) — quiz, practicals, and grading rubric
-- [project/README.md](project/README.md) — Dataset dissection specification
+- [README.md](README.md) - this file
+- [notebook.ipynb](notebook.ipynb) - lab (first run needs internet for seaborn datasets)
+- [assessment.md](assessment.md) - quiz, practicals, and grading rubric
+- [project/README.md](project/README.md) - Dataset dissection specification
 
 ## Further reading
 

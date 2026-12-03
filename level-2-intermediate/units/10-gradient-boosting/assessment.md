@@ -1,4 +1,4 @@
-# Unit 10 — Assessment
+# Unit 10 - Assessment
 
 ## Knowledge quiz
 
@@ -92,7 +92,7 @@ Quiz: 1-B, 2-B, 3-B, 4-B, 5-B, 6-B, 7-B, 8-A, 9-B, 10-B.
 - 1-B: boosting is sequential error correction; bagging fits independent resamples.
 - 2-B: AdaBoost multiplies misclassified row weights by e^alpha.
 - 3-B: for squared error the negative gradient is the plain residual.
-- 4-B: shrinkage trades learning speed for stages — halve lr, double trees, roughly.
+- 4-B: shrinkage trades learning speed for stages - halve lr, double trees, roughly.
 - 5-B: early stopping watches internal validation loss with a patience counter.
 - 6-B: histogram binning replaces exact split scans with bucket counts.
 - 7-B: XGBoost's gain uses gradient + Hessian with L1/L2 regularization.
@@ -114,8 +114,8 @@ but overfit less; depth-2/lr=0.3 reduces bias faster.
 | Component | Points | What earns full marks |
 |---|---|---|
 | Knowledge quiz | 40 | 8+ correct with verified reasoning |
-| Practical 1 — lr x leaves grid | 15 | 6-cell table, correct seed, sensible winner analysis |
-| Practical 2 — early-stopping forensics | 15 | trees used + accuracy for both, clear trade-off note |
-| Practical 3 — hand-rolled variant | 15 | correct modification, bias-vs-overfit explanation |
+| Practical 1 - lr x leaves grid | 15 | 6-cell table, correct seed, sensible winner analysis |
+| Practical 2 - early-stopping forensics | 15 | trees used + accuracy for both, clear trade-off note |
+| Practical 3 - hand-rolled variant | 15 | correct modification, bias-vs-overfit explanation |
 | Code quality | 15 | seed 42, comments, runs top-to-bottom, no leakage |
 | **Total** | **100** | **pass >= 70** |

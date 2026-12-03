@@ -1,4 +1,4 @@
-# Unit 27 Project — Research Proposal
+# Unit 27 Project - Research Proposal
 
 ## Goal
 
@@ -9,7 +9,7 @@ proposal may (but need not) become the Capstone IV reproduction.
 
 ## Dataset
 
-No required dataset — your proposal names one. It must be free and small enough to run on Colab or
+No required dataset - your proposal names one. It must be free and small enough to run on Colab or
 Kaggle (MNIST, sklearn datasets, a tiny slice of CIFAR-10, or a public text dataset). State its
 availability and license.
 
@@ -26,9 +26,9 @@ availability and license.
 
 ## Deliverables
 
-- `proposal.md` — the 2-page proposal
-- `references.md` — the 5+ free sources with links and annotations
-- `budget.md` — compute estimate and free-tier plan
+- `proposal.md` - the 2-page proposal
+- `references.md` - the 5+ free sources with links and annotations
+- `budget.md` - compute estimate and free-tier plan
 
 ## Rubric
 

@@ -1,4 +1,4 @@
-# Unit 18 — Assessment
+# Unit 18 - Assessment
 
 ## Knowledge quiz
 
@@ -80,16 +80,16 @@
 
 ## Answer key
 
-1. C — BoW keeps counts but throws away order and syntax.
-2. B — df = N makes the log ratio 1, so idf = log(1) = 0.
-3. B — the classic tf * idf criterion for informative terms.
-4. C — angle 0 gives cosine 1 regardless of magnitude.
-5. C — sub-word pieces survive misspellings and inflections.
-6. B — meaning is inferred from the company a word keeps.
-7. B — normalizing to unit length makes dot product equal cosine.
-8. B — bigrams restore minimal word-order information.
-9. B — embeddings place paraphrases nearby despite no shared tokens.
-10. B — lexical retrieval is cheap, auditable, and great for exact terms.
+1. C - BoW keeps counts but throws away order and syntax.
+2. B - df = N makes the log ratio 1, so idf = log(1) = 0.
+3. B - the classic tf * idf criterion for informative terms.
+4. C - angle 0 gives cosine 1 regardless of magnitude.
+5. C - sub-word pieces survive misspellings and inflections.
+6. B - meaning is inferred from the company a word keeps.
+7. B - normalizing to unit length makes dot product equal cosine.
+8. B - bigrams restore minimal word-order information.
+9. B - embeddings place paraphrases nearby despite no shared tokens.
+10. B - lexical retrieval is cheap, auditable, and great for exact terms.
 
 ## Grading rubric
 

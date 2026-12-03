@@ -1,4 +1,4 @@
-# Capstone II — Ship a Complete ML Product
+# Capstone II - Ship a Complete ML Product
 
 **Level 2 capstone · Est. 25 h · Prerequisites: Units 09-14**
 
@@ -7,30 +7,30 @@
 Train a strong tabular model, then wrap it in a real product: a FastAPI service, a
 Streamlit UI that talks to it, and tracked experiments. Units 09-14 gave you the
 modeling toolkit (ensembles, boosting, feature engineering, tuning discipline); this
-capstone forces the practitioner's leap — a model nobody can call is not a product.
+capstone forces the practitioner's leap - a model nobody can call is not a product.
 By the end you will have a repository that trains, serves, tests, and (optionally)
 deploys a complete ML feature, the same shape as a first week on an ML team.
 
 ## What you will build
 
-1. **Choose a dataset** — pick one and commit to it:
+1. **Choose a dataset** - pick one and commit to it:
    - Titanic: https://www.kaggle.com/competitions/titanic (free account required)
    - MovieLens 100k: https://grouplens.org/datasets/movielens/100k/
    - Or your own tabular dataset of at least a few thousand rows with mixed types.
-2. **Model with a pipeline** — feature engineering (Unit 12) into an ensemble
+2. **Model with a pipeline** - feature engineering (Unit 12) into an ensemble
    (Units 09-10), tuned with your Unit 13 discipline; serialize the fitted pipeline
    with `joblib`.
-3. **FastAPI app** — `/predict` endpoint accepting one or many rows via pydantic
+3. **FastAPI app** - `/predict` endpoint accepting one or many rows via pydantic
    request/response models (fields, types, bounds), `/health` endpoint returning
    model metadata; the app loads the joblib artifact at startup and validates every
    input before it touches the model.
-4. **Streamlit UI** — a small form for feature input that calls the running API and
+4. **Streamlit UI** - a small form for feature input that calls the running API and
    displays the prediction plus the model's metadata; handle API errors gracefully.
-5. **MLflow tracking** (optional but recommended) — log each training run's params,
+5. **MLflow tracking** (optional but recommended) - log each training run's params,
    metrics, and the saved artifact so any reported score can be traced to a run.
-6. **pytest tests for the API** — happy-path prediction, validation error (bad input
+6. **pytest tests for the API** - happy-path prediction, validation error (bad input
    returns 422, not 500), and health check; tests must run without the training data.
-7. **Optional free deployment** — Streamlit Community Cloud or Hugging Face Spaces;
+7. **Optional free deployment** - Streamlit Community Cloud or Hugging Face Spaces;
    a public URL is a bonus, not a requirement.
 
 ## Repository layout you should produce

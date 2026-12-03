@@ -1,12 +1,12 @@
-# Unit 15 — Neural Networks from Scratch
+# Unit 15 - Neural Networks from Scratch
 
 **Level 3 · Unit 15 · Est. 12 h · Prerequisites: Unit 08**
 
 ## Overview
 
 You already know how to train models with scikit-learn. Now you open the box:
-in this unit you build a neural network — forward pass, loss, backpropagation,
-gradient descent — in pure NumPy, with no framework to hide behind. This is
+in this unit you build a neural network - forward pass, loss, backpropagation,
+gradient descent - in pure NumPy, with no framework to hide behind. This is
 the unit where "deep learning" stops being a black box. Everything later in
 Level 3 (PyTorch, CNNs, transformers) is a variation on the machinery you
 build here, which is why this lab is deliberately small enough to run in
@@ -46,19 +46,19 @@ between layers is the entire source of expressive power.
 
 **Activations.** ReLU `max(0, x)` is the default: cheap, non-saturating for
 positive inputs, and its derivative is an indicator function. Sigmoid squashes
-to (0, 1) but saturates — gradients vanish at both tails — and is now mostly
+to (0, 1) but saturates - gradients vanish at both tails - and is now mostly
 used for binary outputs. Tanh squashes to (-1, 1) and is zero-centered but also
 saturates. Softmax converts a vector of logits into a probability distribution
 and is used at classification outputs.
 
 **Forward pass as matrix math.** For a batch `X (N, d_in)`: `Z1 = X @ W1 + b1`,
 `A1 = relu(Z1)`, `Z2 = A1 @ W2 + b2`, `P = softmax(Z2)`. Every "layer" is an
-affine map plus an elementwise nonlinearity. Batching is just stacking rows —
+affine map plus an elementwise nonlinearity. Batching is just stacking rows -
 the same code trains on one sample or one million.
 
 **Losses.** MSE regresses toward the mean of targets and pairs poorly with
 softmax outputs (vanishing gradients at the extremes). Cross-entropy with
-softmax collapses during differentiation to `dL/dZ = (P - onehot(y)) / N` —
+softmax collapses during differentiation to `dL/dZ = (P - onehot(y)) / N` -
 clean, strong gradients, which is why it is the classification default.
 
 **Backprop as chain rule.** Backpropagation is the chain rule organized
@@ -80,22 +80,22 @@ a bug. This is the deepest debugging habit in the craft.
 **Why frameworks exist.** Autograd (PyTorch, JAX, micrograd) records the graph
 of operations at runtime and applies the chain rule automatically. After
 hand-deriving backprop once, you understand exactly what `.backward()` is
-doing — and you can debug it when it lies.
+doing - and you can debug it when it lies.
 
 ## Lab walkthrough
 
 The notebook `notebook.ipynb` is a **smoke lab**: pure NumPy, no plots, no
 downloads, executed automatically in CI, running in under a minute.
 
-1. **Setup** — imports, seed 42, timer.
-2. **Network + forward pass** — He initialization, batched forward with a
+1. **Setup** - imports, seed 42, timer.
+2. **Network + forward pass** - He initialization, batched forward with a
    numerically stable softmax, cross-entropy loss.
-3. **Backprop by hand** — the chain-rule derivation in comments, then the
+3. **Backprop by hand** - the chain-rule derivation in comments, then the
    ~20-line `backward()` implementation.
-4. **Numerical gradient check** — central differences over every parameter of
+4. **Numerical gradient check** - central differences over every parameter of
    a tiny network; prints `max |analytic - numeric|` (~1e-11) and asserts it
    is tiny.
-5. **Training** — XOR (the sanity problem) and the two-spiral dataset (the
+5. **Training** - XOR (the sanity problem) and the two-spiral dataset (the
    non-linear boundary problem), full-batch gradient descent, accuracy printed
    every 100 epochs, final spiral accuracy asserted > 95%.
 
@@ -117,37 +117,37 @@ downloads, executed automatically in CI, running in under a minute.
 
 ## Exercises
 
-1. **Tanh backward + gradient check** — Swap ReLU for tanh in the lab's NumPy network, re-derive the backward pass by hand (the hidden-gradient term becomes `1 - A1²`), and re-run the stage-4 numerical gradient check. Confirm the analytic and numeric gradients still agree to ~1e-11, and add a comment where the dead-ReLU indicator `1[Z1 > 0]` logic changed.
-2. **Learning-rate stress test** — Retrain the two-spiral network with full-batch gradient descent at learning rates {0.01, 0.1, 1.0, 10.0}, printing final loss and spiral accuracy for each. Identify which rate diverges and which crawls, then justify in one sentence the default you would keep.
-3. **Smallest network that clears 95%** — Run a width/depth ablation on the two-spiral problem (hidden widths 4, 8, 16, 32 across one vs two hidden layers) and find the smallest architecture that still passes the lab's >95% accuracy assertion. Explain the result using the Theory section: why stacked linear layers collapse into one linear map, and why the nonlinearity carries the expressive power.
+1. **Tanh backward + gradient check** - Swap ReLU for tanh in the lab's NumPy network, re-derive the backward pass by hand (the hidden-gradient term becomes `1 - A1²`), and re-run the stage-4 numerical gradient check. Confirm the analytic and numeric gradients still agree to ~1e-11, and add a comment where the dead-ReLU indicator `1[Z1 > 0]` logic changed.
+2. **Learning-rate stress test** - Retrain the two-spiral network with full-batch gradient descent at learning rates {0.01, 0.1, 1.0, 10.0}, printing final loss and spiral accuracy for each. Identify which rate diverges and which crawls, then justify in one sentence the default you would keep.
+3. **Smallest network that clears 95%** - Run a width/depth ablation on the two-spiral problem (hidden widths 4, 8, 16, 32 across one vs two hidden layers) and find the smallest architecture that still passes the lab's >95% accuracy assertion. Explain the result using the Theory section: why stacked linear layers collapse into one linear map, and why the nonlinearity carries the expressive power.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise - its answer key shows the reasoning pattern expected.
 
 ## Project
 
-**Deep micrograd** — build a scalar autograd engine in pure Python: a `Value`
+**Deep micrograd** - build a scalar autograd engine in pure Python: a `Value`
 class that records every operation into a graph, supports `+`, `*`, `tanh`,
 and `relu`, and computes gradients for the whole graph with one `backward()`
 call. Then train a tiny 2-layer network on XOR using only your engine. The
-project README walks through the value/backward graph in detail — see
+project README walks through the value/backward graph in detail - see
 [`project/README.md`](project/README.md).
 
 ## Assessment
 
 Ten multiple-choice questions plus three practical tasks, with an answer key
-and a 100-point rubric (pass >= 70) — see
+and a 100-point rubric (pass >= 70) - see
 [`assessment.md`](assessment.md).
 
 ## Files in this unit
 
-- [`README.md`](README.md) — this file
-- [`notebook.ipynb`](notebook.ipynb) — the NumPy smoke lab (offline, CI-executed)
-- [`assessment.md`](assessment.md) — quiz, practical tasks, answer key, rubric
-- [`project/README.md`](project/README.md) — "Deep micrograd" project spec
+- [`README.md`](README.md) - this file
+- [`notebook.ipynb`](notebook.ipynb) - the NumPy smoke lab (offline, CI-executed)
+- [`assessment.md`](assessment.md) - quiz, practical tasks, answer key, rubric
+- [`project/README.md`](project/README.md) - "Deep micrograd" project spec
 
 ## Further reading
 
-- Andrej Karpathy, micrograd — the ~100-line autograd engine this unit's
+- Andrej Karpathy, micrograd - the ~100-line autograd engine this unit's
   project is modeled on: https://github.com/karpathy/micrograd
 - Michael Nielsen, *Neural Networks and Deep Learning* (free online book; the
   best slow-motion treatment of backprop ever written):

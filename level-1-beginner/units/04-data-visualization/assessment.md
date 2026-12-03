@@ -1,4 +1,4 @@
-# Unit 04 — Assessment
+# Unit 04 - Assessment
 
 ## Knowledge quiz
 
@@ -64,24 +64,24 @@
 
 ## Practical tasks
 
-**Task 1 — distribution chart.** Plot a 20-bin histogram of tip percent from the tips dataset. Expected result: a right-skewed histogram with the tallest bars just below 0.2, axis labels with units, and a title stating the takeaway.
+**Task 1 - distribution chart.** Plot a 20-bin histogram of tip percent from the tips dataset. Expected result: a right-skewed histogram with the tallest bars just below 0.2, axis labels with units, and a title stating the takeaway.
 
-**Task 2 — group comparison.** Plot mean tip by day as a bar chart with SEM error bars. Expected result: four bars (Thur, Fri, Sat, Sun) with visible error caps, y-axis labeled "tip", and a one-sentence caption stating which day wins.
+**Task 2 - group comparison.** Plot mean tip by day as a bar chart with SEM error bars. Expected result: four bars (Thur, Fri, Sat, Sun) with visible error caps, y-axis labeled "tip", and a one-sentence caption stating which day wins.
 
-**Task 3 — fix the bad chart.** Convert a rainbow pie chart of group means into a sorted horizontal bar chart with one accent color and value labels. Expected result: bars sorted ascending or descending, each labeled with its value, no pie, and a title stating the takeaway.
+**Task 3 - fix the bad chart.** Convert a rainbow pie chart of group means into a sorted horizontal bar chart with one accent color and value labels. Expected result: bars sorted ascending or descending, each labeled with its value, no pie, and a title stating the takeaway.
 
 ## Answer key
 
-1. B — `plt.subplots` returns the Figure and its Axes for object-oriented plotting.
-2. B — Histograms bin a single numeric variable to show its distribution.
-3. A — Boxplots show median, IQR, whiskers, and outlier points.
-4. D — `hue` maps a categorical variable to color, splitting the data visually.
-5. B — Bars let readers compare magnitudes honestly; pies distort area judgments.
-6. B — Chart junk is decoration that carries no information.
-7. A — dpi is dots per inch in the saved file.
-8. C — With several Axes, only `ax.set_title` targets the intended panel.
-9. B — One accent draws the eye; muted tones keep the rest readable.
-10. A — Lines encode ordered, connected trends such as time series.
+1. B - `plt.subplots` returns the Figure and its Axes for object-oriented plotting.
+2. B - Histograms bin a single numeric variable to show its distribution.
+3. A - Boxplots show median, IQR, whiskers, and outlier points.
+4. D - `hue` maps a categorical variable to color, splitting the data visually.
+5. B - Bars let readers compare magnitudes honestly; pies distort area judgments.
+6. B - Chart junk is decoration that carries no information.
+7. A - dpi is dots per inch in the saved file.
+8. C - With several Axes, only `ax.set_title` targets the intended panel.
+9. B - One accent draws the eye; muted tones keep the rest readable.
+10. A - Lines encode ordered, connected trends such as time series.
 
 ## Grading rubric
 

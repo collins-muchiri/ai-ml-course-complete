@@ -1,4 +1,4 @@
-# Unit 23 — Assessment
+# Unit 23 - Assessment
 
 ## Knowledge quiz
 
@@ -70,8 +70,8 @@ Answer from the unit README and notebook. One correct option per question.
    (claim | where stated | metric | expected direction | tolerance). Mark at least one claim
    "not testable" with a one-line reason.
 
-2. **Mini reproduction.** Rerun the Unit 23 notebook end to end, then change exactly one control —
-   the SGD learning rate to 0.05 — rerun, and add a dated log entry documenting the deviation and
+2. **Mini reproduction.** Rerun the Unit 23 notebook end to end, then change exactly one control -
+   the SGD learning rate to 0.05 - rerun, and add a dated log entry documenting the deviation and
    its effect on the C1–C3 claims check.
 
 3. **Feasibility memo.** Write a 10-line memo estimating the GPU-hours needed to reproduce the
@@ -80,24 +80,24 @@ Answer from the unit README and notebook. One correct option per question.
 
 ## Answer key
 
-1. B — Pass 1 is a fast relevance filter built on title, abstract, figures, and conclusion.
-2. C — Without a named metric, dataset, and comparison there is nothing to measure.
-3. B — Tier 2 confirms direction/shape of trends rather than exact numbers.
-4. B — Honest down-tiering with a stated tier keeps the work valid; C and D involve misleading claims.
-5. B — Separate seeds keep randomness sources independent and changes attributable.
-6. B — Sharing init and batch order is what makes runs comparable and the later t-test paired.
-7. B — Ablations isolate the contribution of a single component by removing it.
-8. C — Documented deviations and causes are the scientific record; hiding results is misconduct.
-9. A — Released, pinned code is a positive signal, not a red flag.
-10. B — Hypothesis -> setup -> result -> deviation is the log format used in this unit and Capstone IV.
+1. B - Pass 1 is a fast relevance filter built on title, abstract, figures, and conclusion.
+2. C - Without a named metric, dataset, and comparison there is nothing to measure.
+3. B - Tier 2 confirms direction/shape of trends rather than exact numbers.
+4. B - Honest down-tiering with a stated tier keeps the work valid; C and D involve misleading claims.
+5. B - Separate seeds keep randomness sources independent and changes attributable.
+6. B - Sharing init and batch order is what makes runs comparable and the later t-test paired.
+7. B - Ablations isolate the contribution of a single component by removing it.
+8. C - Documented deviations and causes are the scientific record; hiding results is misconduct.
+9. A - Released, pinned code is a positive signal, not a red flag.
+10. B - Hypothesis -> setup -> result -> deviation is the log format used in this unit and Capstone IV.
 
 ## Grading rubric
 
 | Component | Points | Notes |
 |---|---|---|
 | Knowledge quiz (10 questions) | 40 | 4 points per correct answer |
-| Practical 1 — claims table | 15 | All 5 claims present with metric + tolerance; "not testable" justified |
-| Practical 2 — rerun + deviation log entry | 15 | Exactly one variable changed; dated entry explains the effect |
-| Practical 3 — feasibility memo | 15 | Both tiers estimated with dataset, metric, and named blocker |
+| Practical 1 - claims table | 15 | All 5 claims present with metric + tolerance; "not testable" justified |
+| Practical 2 - rerun + deviation log entry | 15 | Exactly one variable changed; dated entry explains the effect |
+| Practical 3 - feasibility memo | 15 | Both tiers estimated with dataset, metric, and named blocker |
 | Code quality | 15 | Notebook reruns top to bottom; seeds fixed; changes documented in comments/log |
 | **Total** | **100** | **Pass at 70** |

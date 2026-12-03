@@ -1,4 +1,4 @@
-# Unit 26 — Assessment
+# Unit 26 - Assessment
 
 ## Knowledge quiz
 
@@ -78,24 +78,24 @@ Answer from the unit README and notebook. One correct option per question.
 
 ## Answer key
 
-1. B — APIs bill and models attend per token, not per word.
-2. B — In-context learning: examples sit in the prompt, no weight updates.
-3. B — chunk -> embed -> retrieve -> augment -> generate is the pipeline order.
-4. B — Heading chunks are semantic units, so retrieved passages read coherently.
-5. B — FAISS indexes embeddings for fast approximate nearest neighbor search.
-6. B — An eval set needs expected sources/elements to score hits against.
-7. B — Groundedness = claims backed by real citations from retrieved evidence.
-8. C — Prompt first, add RAG for private knowledge, fine-tune for persistent behavior.
-9. B — Retrieved documents are untrusted input; instructions can hide in them.
-10. B — Retrieval quality dominates; bigger models cost more for marginal gains.
+1. B - APIs bill and models attend per token, not per word.
+2. B - In-context learning: examples sit in the prompt, no weight updates.
+3. B - chunk -> embed -> retrieve -> augment -> generate is the pipeline order.
+4. B - Heading chunks are semantic units, so retrieved passages read coherently.
+5. B - FAISS indexes embeddings for fast approximate nearest neighbor search.
+6. B - An eval set needs expected sources/elements to score hits against.
+7. B - Groundedness = claims backed by real citations from retrieved evidence.
+8. C - Prompt first, add RAG for private knowledge, fine-tune for persistent behavior.
+9. B - Retrieved documents are untrusted input; instructions can hide in them.
+10. B - Retrieval quality dominates; bigger models cost more for marginal gains.
 
 ## Grading rubric
 
 | Component | Points | Notes |
 |---|---|---|
 | Knowledge quiz (10 questions) | 40 | 4 points per correct answer |
-| Practical 1 — TF-IDF failure cases | 15 | Two queries, hit@3 recorded, failure explained |
-| Practical 2 — chunking ablation | 15 | Both chunkers run through the same harness; table present |
-| Practical 3 — prompt hardening | 15 | Injection instruction + abstention threshold demonstrated |
+| Practical 1 - TF-IDF failure cases | 15 | Two queries, hit@3 recorded, failure explained |
+| Practical 2 - chunking ablation | 15 | Both chunkers run through the same harness; table present |
+| Practical 3 - prompt hardening | 15 | Injection instruction + abstention threshold demonstrated |
 | Code quality | 15 | Reruns top to bottom; offline path intact; guarded cells untouched |
 | **Total** | **100** | **Pass at 70** |

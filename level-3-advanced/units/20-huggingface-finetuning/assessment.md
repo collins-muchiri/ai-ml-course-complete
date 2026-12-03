@@ -1,4 +1,4 @@
-# Unit 20 — Assessment
+# Unit 20 - Assessment
 
 ## Knowledge quiz
 
@@ -82,16 +82,16 @@
 
 ## Answer key
 
-1. B — Trainer wraps the loop, device placement, checkpointing, and logging.
-2. A — ones mark real tokens; attention is allowed everywhere in the sequence.
-3. C — WordPiece decomposes unknown words into known subword units.
-4. C — 5e-5 is the standard encoder fine-tuning rate.
-5. B — LoRA freezes the base and trains rank-r adapter matrices.
-6. B — EvalPrediction (logits, labels) in, metrics dict out.
-7. B — a neural model that cannot beat the cheap baseline is not justified.
-8. B — production constraints (latency, cost, versioning) drive fine-tuning.
-9. B — those five sections are the minimum honest model card.
-10. B — datasets returns arrow-backed DatasetDict splits.
+1. B - Trainer wraps the loop, device placement, checkpointing, and logging.
+2. A - ones mark real tokens; attention is allowed everywhere in the sequence.
+3. C - WordPiece decomposes unknown words into known subword units.
+4. C - 5e-5 is the standard encoder fine-tuning rate.
+5. B - LoRA freezes the base and trains rank-r adapter matrices.
+6. B - EvalPrediction (logits, labels) in, metrics dict out.
+7. B - a neural model that cannot beat the cheap baseline is not justified.
+8. B - production constraints (latency, cost, versioning) drive fine-tuning.
+9. B - those five sections are the minimum honest model card.
+10. B - datasets returns arrow-backed DatasetDict splits.
 
 ## Grading rubric
 

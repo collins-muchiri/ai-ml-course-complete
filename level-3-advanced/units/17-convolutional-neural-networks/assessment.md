@@ -1,4 +1,4 @@
-# Unit 17 — Assessment
+# Unit 17 - Assessment
 
 ## Knowledge quiz
 
@@ -50,7 +50,7 @@
    - A) The entire backbone
    - B) Only the new classification head
    - C) Only the first conv layer
-   - D) Zero — no training happens
+   - D) Zero - no training happens
 
 9. For tabular business data with 50 numeric features, the better choice is:
    - A) A CNN over reshaped rows
@@ -83,16 +83,16 @@
 
 ## Answer key
 
-1. B — padding 1 preserves spatial size for 3x3 stride-1 convolutions.
-2. C — stride 2 halves each dimension (with floor rounding).
-3. B — one filter's weights are reused at all positions, giving translation robustness.
-4. B — the pool doubles conv1's 3x3 view to 5x5 before conv2's own 3x3 taps.
-5. A — batch statistics during training; frozen running statistics at inference.
-6. A — y = F(x) + x lets gradients bypass layers and fixes degradation at depth.
-7. B — flipping a 6 makes a 9; digit classes are not left-right symmetric.
-8. B — frozen backbone, freshly initialized and trained head only.
-9. B — tabular features have no spatial locality or translation structure; trees win.
-10. B — dilation inserts gaps between taps, widening view at no parameter cost.
+1. B - padding 1 preserves spatial size for 3x3 stride-1 convolutions.
+2. C - stride 2 halves each dimension (with floor rounding).
+3. B - one filter's weights are reused at all positions, giving translation robustness.
+4. B - the pool doubles conv1's 3x3 view to 5x5 before conv2's own 3x3 taps.
+5. A - batch statistics during training; frozen running statistics at inference.
+6. A - y = F(x) + x lets gradients bypass layers and fixes degradation at depth.
+7. B - flipping a 6 makes a 9; digit classes are not left-right symmetric.
+8. B - frozen backbone, freshly initialized and trained head only.
+9. B - tabular features have no spatial locality or translation structure; trees win.
+10. B - dilation inserts gaps between taps, widening view at no parameter cost.
 
 ## Grading rubric
 

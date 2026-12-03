@@ -1,4 +1,4 @@
-# Unit 01 Project — Expense Tracker CLI
+# Unit 01 Project - Expense Tracker CLI
 
 ## Goal
 
@@ -6,7 +6,7 @@ Build a dependency-free command-line expense tracker that reads and writes a CSV
 
 ## Dataset
 
-You generate your own data — no internet, no downloads. Ship a committed `sample_expenses.csv` with at least 10 rows and columns `date,category,description,amount` (ISO dates, positive amounts). The tracker must also create an empty ledger with the header row if the file does not exist yet.
+You generate your own data - no internet, no downloads. Ship a committed `sample_expenses.csv` with at least 10 rows and columns `date,category,description,amount` (ISO dates, positive amounts). The tracker must also create an empty ledger with the header row if the file does not exist yet.
 
 ## Requirements
 
@@ -21,8 +21,8 @@ You generate your own data — no internet, no downloads. Ship a committed `samp
 
 ## Deliverables
 
-- `expense_tracker.py` — the CLI and its pure functions
-- `sample_expenses.csv` — at least 10 rows of sample data
+- `expense_tracker.py` - the CLI and its pure functions
+- `sample_expenses.csv` - at least 10 rows of sample data
 - A short usage note (README section or module-level comment) with three example invocations and their expected output
 
 ## Rubric

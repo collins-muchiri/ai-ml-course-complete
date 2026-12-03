@@ -1,4 +1,4 @@
-# Unit 25 — Generative Models
+# Unit 25 - Generative Models
 
 **Level 4 · Unit 25 · Est. 15 h · Prerequisites: Unit 24**
 
@@ -6,7 +6,7 @@
 
 Discriminative models draw decision boundaries; generative models learn the *distribution* behind
 the data and can draw new samples from it. This unit covers the three families that define modern
-generative modeling — GANs, VAEs, and diffusion — plus how to evaluate generative models honestly
+generative modeling - GANs, VAEs, and diffusion - plus how to evaluate generative models honestly
 and the ethics of deploying them. The lab trains a torch VAE on 2-D make_moons data (ELBO,
 reparameterization trick, prior sampling, latent grid), then builds a 2-level toy diffusion model
 with epsilon-prediction and a reverse sampling loop, printing losses and sample statistics instead
@@ -30,11 +30,11 @@ After this unit you can:
 
 - **Generative vs discriminative.** A discriminative model learns P(y|x); a generative model
   learns P(x) (or P(x,y)) well enough to sample. Sampling is the superpower; it is also why
-  evaluation is harder — there is no single "accuracy" of a sample.
+  evaluation is harder - there is no single "accuracy" of a sample.
 - **GANs.** A generator G maps noise z to fake samples; a discriminator D scores real vs fake.
   Training solves the minimax game `min_G max_D E[log D(x)] + E[log(1 - D(G(z)))]`. At equilibrium
   the generator's distribution matches the data distribution.
-- **Mode collapse.** In practice G often covers only a few data modes — it wins the game locally by
+- **Mode collapse.** In practice G often covers only a few data modes - it wins the game locally by
   producing one convincing cluster. Remedies span from minibatch diversity features to Wasserstein
   losses; the failure mode remains the family's signature weakness.
 - **DCGAN ideas.** Convolutional generator and discriminator, strided convolutions instead of
@@ -46,7 +46,7 @@ After this unit you can:
 - **Reparameterization trick.** Write `z = mu + sigma * eps` with `eps ~ N(0, I)` so the sampling
   noise lives outside the computation graph and gradients flow to mu and sigma.
 - **Posterior collapse.** With a powerful decoder, the KL term can be driven toward zero and the
-  latent ignored — the model becomes an unconditional generator of the decoder. Watch for it when
+  latent ignored - the model becomes an unconditional generator of the decoder. Watch for it when
   decoders are strong relative to data.
 - **Diffusion forward process.** q slowly corrupts data with Gaussian noise across T steps; at any
   step t you can sample `x_t` from `x_0` in closed form using the cumulative alpha-bar. With
@@ -83,7 +83,7 @@ Open `notebook.ipynb` and run it top to bottom (PyTorch, offline, ~20 seconds on
    message; in Colab it trains a small generator/discriminator pair on MNIST for 128 steps.
 
 Typical outcome: diffusion samples match the data spread noticeably better than VAE samples even
-at 2 levels, while both shrink relative to the data — the printed statistics make the "VAE blur,
+at 2 levels, while both shrink relative to the data - the printed statistics make the "VAE blur,
 GAN mode collapse, diffusion coarseness" discussion concrete.
 
 ## Tools
@@ -97,21 +97,21 @@ GAN mode collapse, diffusion coarseness" discussion concrete.
 
 | Lesson | Channel | Link / how to find |
 |---|---|---|
-| Denoising Diffusion Probabilistic Models paper review — forward/reverse process and epsilon-prediction explained | Channel: Yannic Kilcher — search: "Denoising Diffusion Probabilistic Models paper review" | search phrase |
-| GAN paper review (optional, the original adversarial idea) | Channel: Yannic Kilcher — search: "Generative Adversarial Networks paper review" | search phrase |
-| Stanford CS25: Transformers United — talks on transformer-based generative models | Stanford | https://web.stanford.edu/class/cs25/ |
+| Denoising Diffusion Probabilistic Models paper review - forward/reverse process and epsilon-prediction explained | Channel: Yannic Kilcher - search: "Denoising Diffusion Probabilistic Models paper review" | search phrase |
+| GAN paper review (optional, the original adversarial idea) | Channel: Yannic Kilcher - search: "Generative Adversarial Networks paper review" | search phrase |
+| Stanford CS25: Transformers United - talks on transformer-based generative models | Stanford | https://web.stanford.edu/class/cs25/ |
 
 ## Exercises
 
-1. **Five-level diffusion** — Extend the toy diffusion model from 2 noise levels (`abar = [0.9, 0.5]`) to 5 (e.g., `[0.95, 0.85, 0.7, 0.5, 0.25]`), keeping the level-conditioned MLP, MSE epsilon-prediction, and reverse loop structure from the lab. Compare the final sample mean/std against both the 2-level model and the printed data reference statistics, and state whether a finer schedule closes the spread gap.
-2. **Latent-dimension ablation** — Retrain the VAE twice with the latent dimension changed to 1 and to 4, holding everything else fixed. Report reconstruction loss, KL term, and prior-sample statistics for all three latent sizes, and explain the trade-off you observe between reconstruction fidelity and sample spread.
-3. **Honest evaluation drill** — Add a distributional check on top of the printed means and stds: run `scipy.stats.ks_2samp` per dimension between each model's 500 prior samples and the 300 test points, for the VAE and the toy diffusion model. Write three sentences judging which family is closest to the data under your protocol — and name one classic failure mode (blur, mode collapse, coarseness) that a per-dimension KS statistic cannot see.
+1. **Five-level diffusion** - Extend the toy diffusion model from 2 noise levels (`abar = [0.9, 0.5]`) to 5 (e.g., `[0.95, 0.85, 0.7, 0.5, 0.25]`), keeping the level-conditioned MLP, MSE epsilon-prediction, and reverse loop structure from the lab. Compare the final sample mean/std against both the 2-level model and the printed data reference statistics, and state whether a finer schedule closes the spread gap.
+2. **Latent-dimension ablation** - Retrain the VAE twice with the latent dimension changed to 1 and to 4, holding everything else fixed. Report reconstruction loss, KL term, and prior-sample statistics for all three latent sizes, and explain the trade-off you observe between reconstruction fidelity and sample spread.
+3. **Honest evaluation drill** - Add a distributional check on top of the printed means and stds: run `scipy.stats.ks_2samp` per dimension between each model's 500 prior samples and the 300 test points, for the VAE and the toy diffusion model. Write three sentences judging which family is closest to the data under your protocol - and name one classic failure mode (blur, mode collapse, coarseness) that a per-dimension KS statistic cannot see.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise - its answer key shows the reasoning pattern expected.
 
 ## Project
 
-Complete `project/README.md` — **Toy generative lab**. Ship the VAE and diffusion demos as clean
+Complete `project/README.md` - **Toy generative lab**. Ship the VAE and diffusion demos as clean
 scripts, add a written comparison of what each model learns on moons, and document the failure
 modes you actually observed in your logs.
 
@@ -123,16 +123,16 @@ grading rubric (quiz 40, practicals 45, code quality 15; pass at 70).
 
 ## Files in this unit
 
-- [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — VAE + toy diffusion lab with printed statistics
-- [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
-- [project/README.md](project/README.md) — Toy generative lab project spec
+- [README.md](README.md) - this file
+- [notebook.ipynb](notebook.ipynb) - VAE + toy diffusion lab with printed statistics
+- [assessment.md](assessment.md) - quiz, practicals, answer key, rubric
+- [project/README.md](project/README.md) - Toy generative lab project spec
 
 ## Further reading
 
-- GAN — Generative Adversarial Networks: https://arxiv.org/abs/1406.2661
-- VAE — Auto-Encoding Variational Bayes: https://arxiv.org/abs/1312.6114
-- DDPM — Denoising Diffusion Probabilistic Models: https://arxiv.org/abs/2006.11239
+- GAN - Generative Adversarial Networks: https://arxiv.org/abs/1406.2661
+- VAE - Auto-Encoding Variational Bayes: https://arxiv.org/abs/1312.6114
+- DDPM - Denoising Diffusion Probabilistic Models: https://arxiv.org/abs/2006.11239
 - Adam (the optimizer used by every model in this lab): https://arxiv.org/abs/1412.6980
 - PyTorch documentation: https://pytorch.org/docs/stable/
 - Hugging Face Transformers documentation (diffusion models in practice):

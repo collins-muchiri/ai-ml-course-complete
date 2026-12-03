@@ -1,4 +1,4 @@
-# Unit 21 — Assessment
+# Unit 21 - Assessment
 
 ## Knowledge quiz
 
@@ -64,34 +64,34 @@
 
 ## Practical tasks
 
-1. **Run tracker** — Train any sklearn model on any built-in dataset; log ≥ 3
+1. **Run tracker** - Train any sklearn model on any built-in dataset; log ≥ 3
    params, ≥ 2 metrics, and 1 artifact to MLflow. Paste the run ID.
-2. **Run comparison** — Create two runs differing in exactly one
+2. **Run comparison** - Create two runs differing in exactly one
    hyperparameter; use `MlflowClient` to print both metrics sorted best-first.
-3. **Gate design** — Write (as text) the CI gates you would add for an ML repo
+3. **Gate design** - Write (as text) the CI gates you would add for an ML repo
    beyond lint and smoke tests, with one sentence of justification each.
 
 ## Answer key
 
-1. C — artifacts are files; params are A, metrics B.
-2. B — that is DVC's core purpose.
-3. D — hardware size is not reproducibility hygiene.
-4. B — pointers reference cache/remote content.
-5. B — idempotency enables safe retries and caching.
-6. B — silent notebook rot is the classic failure; smoke tests catch it.
-7. B — `mlruns/` under the working directory.
-8. B — a lock file is the machine-readable source of truth.
-9. A — production data drifts and behaves differently; monitoring exists for exactly this.
-10. B — that attribution is the entire value proposition of tracking.
+1. C - artifacts are files; params are A, metrics B.
+2. B - that is DVC's core purpose.
+3. D - hardware size is not reproducibility hygiene.
+4. B - pointers reference cache/remote content.
+5. B - idempotency enables safe retries and caching.
+6. B - silent notebook rot is the classic failure; smoke tests catch it.
+7. B - `mlruns/` under the working directory.
+8. B - a lock file is the machine-readable source of truth.
+9. A - production data drifts and behaves differently; monitoring exists for exactly this.
+10. B - that attribution is the entire value proposition of tracking.
 
 ## Grading rubric
 
 | Criterion | Points |
 |---|---|
 | Quiz (10 × 4) | 40 |
-| Practical 1 — complete run with artifact | 15 |
-| Practical 2 — correct comparison query | 15 |
-| Practical 3 — gates plausible and justified | 15 |
+| Practical 1 - complete run with artifact | 15 |
+| Practical 2 - correct comparison query | 15 |
+| Practical 3 - gates plausible and justified | 15 |
 | Code quality (seeds, structure, no dead code) | 15 |
 
 **Pass: 70 / 100.**

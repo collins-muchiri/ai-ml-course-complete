@@ -1,4 +1,4 @@
-# Unit 21 — MLOps Pipelines
+# Unit 21 - MLOps Pipelines
 
 **Level 3 · Unit 21 · Est. 14 h · Prerequisites: Unit 20**
 
@@ -6,7 +6,7 @@
 
 Models in notebooks are science; models in production are engineering. This
 unit installs the operational discipline that separates the two: experiment
-tracking with MLflow (params, metrics, artifacts — locally, free), data and
+tracking with MLflow (params, metrics, artifacts - locally, free), data and
 model versioning concepts with DVC, reproducibility hygiene (seeds, pinned
 environments, data snapshots), and the pipeline view of ML: data → training →
 evaluation → serving → monitoring, looping. You will also study the CI that
@@ -33,7 +33,7 @@ that must be attributable or the loop is unmanageable.
 **Experiment tracking.** An MLflow *run* records parameters (what you set),
 metrics (what you measured), and artifacts (what you produced: plots, model
 files, confusion matrices). With a local file store (`mlruns/`) everything
-stays on disk — no server, no account. The discipline it enforces is the
+stays on disk - no server, no account. The discipline it enforces is the
 point: if a result is not in a run, it did not happen.
 
 **Versioning.** Git versions code well but chokes on data and model binaries.
@@ -60,15 +60,15 @@ cheapest way to catch rot before it ships.
 
 The notebook takes ~15 minutes on CPU:
 
-1. **Track a real experiment** — train two Ridge variants on California
+1. **Track a real experiment** - train two Ridge variants on California
    Housing; log hyperparameters, RMSE, and a residual-plot artifact with
    `mlflow` (guarded: if MLflow is missing, the cell prints setup instructions).
-2. **Query runs** — use `MlflowClient` to list runs and pick the best by metric.
-3. **Reproducibility drill** — set seeds, run twice, confirm identical metrics.
-4. **DVC walkthrough (text)** — step-by-step commands for `dvc init`, `dvc add`,
+2. **Query runs** - use `MlflowClient` to list runs and pick the best by metric.
+3. **Reproducibility drill** - set seeds, run twice, confirm identical metrics.
+4. **DVC walkthrough (text)** - step-by-step commands for `dvc init`, `dvc add`,
    and what the generated pointer files mean. Not executed; DVC needs no
    remote to demonstrate.
-5. **This repo's CI** — read `.github/workflows/ci.yml` and
+5. **This repo's CI** - read `.github/workflows/ci.yml` and
    `.ci/notebook-smoke.txt` and explain each gate in a markdown cell.
 
 ## Tools
@@ -86,15 +86,15 @@ The notebook takes ~15 minutes on CPU:
 |---|---|---|
 | MLOps Zoomcamp (free course, 9 modules) | DataTalks.Club | https://github.com/DataTalksClub/mlops-zoomcamp (playlist linked in the repo) |
 | Full Stack Deep Learning lectures | FSDL | https://fullstackdeeplearning.com/course/ |
-| MLflow deep dive | Channel: DataTalks.Club — search: "MLflow crash course" | search phrase |
+| MLflow deep dive | Channel: DataTalks.Club - search: "MLflow crash course" | search phrase |
 
 ## Exercises
 
-1. **Third run, ranked** — Log a third Ridge run (a new alpha) to the lab's California Housing experiment with a tag such as `variant=alpha-10`, then use `MlflowClient` to list all runs, sort by RMSE, and print the best run's params, metrics, and artifact URI. Confirm the programmatic ranking matches a manual read of the logged metrics.
-2. **Sabotage the reproducibility drill** — Rerun the stage-3 drill with one seed deliberately removed (for example `random_state` on the train/test split), run twice, and show the RMSEs diverge. Restore the full checklist — seeds, pinned requirements, relative paths — assert identical metrics across two runs, and record the one-line lesson in a markdown cell.
-3. **One-command pipeline** — Wrap the lab's train, log, and query steps into a single script that runs end to end with one command and a fixed seed, writing to the local `mlruns/` store. Map each step to a lifecycle stage (data -> train -> evaluate -> monitor) and say which stage you would re-trigger on a data change in production.
+1. **Third run, ranked** - Log a third Ridge run (a new alpha) to the lab's California Housing experiment with a tag such as `variant=alpha-10`, then use `MlflowClient` to list all runs, sort by RMSE, and print the best run's params, metrics, and artifact URI. Confirm the programmatic ranking matches a manual read of the logged metrics.
+2. **Sabotage the reproducibility drill** - Rerun the stage-3 drill with one seed deliberately removed (for example `random_state` on the train/test split), run twice, and show the RMSEs diverge. Restore the full checklist - seeds, pinned requirements, relative paths - assert identical metrics across two runs, and record the one-line lesson in a markdown cell.
+3. **One-command pipeline** - Wrap the lab's train, log, and query steps into a single script that runs end to end with one command and a fixed seed, writing to the local `mlruns/` store. Map each step to a lifecycle stage (data -> train -> evaluate -> monitor) and say which stage you would re-trigger on a data change in production.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise - its answer key shows the reasoning pattern expected.
 
 ## Project
 

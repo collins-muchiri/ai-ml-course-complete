@@ -1,4 +1,4 @@
-# Unit 27 — Assessment
+# Unit 27 - Assessment
 
 ## Knowledge quiz
 
@@ -48,7 +48,7 @@ Answer from the unit README and notebook. One correct option per question.
 
 8. Abstract-first writing means:
    - A) Writing the abstract last, like everyone else
-   - B) The abstract contains question, method, key numbers, and caveat — and everything else supports it
+   - B) The abstract contains question, method, key numbers, and caveat - and everything else supports it
    - C) Publishing only the abstract
    - D) Removing all numbers from the abstract
 
@@ -79,24 +79,24 @@ Answer from the unit README and notebook. One correct option per question.
 
 ## Answer key
 
-1. B — Falsifiability and scope make a question answerable.
-2. B — Connected Papers builds a graph of related work around a seed paper.
-3. B — Pre-registration of hypotheses and analysis prevents post-hoc bias.
-4. B — Shared init/order per seed pairs the observations across methods.
-5. C — Bonferroni splits alpha across the family: 0.05/3.
-6. B — Effect sizes convey magnitude; p-values only detect presence.
-7. B — Low power makes non-significance uninformative about equality.
-8. B — The abstract carries the whole claim chain; the paper supports it.
-9. B — Seeds, environment, protocol, one-command rerun.
-10. B — Test-set tuning invalidates the reported metric and is unethical.
+1. B - Falsifiability and scope make a question answerable.
+2. B - Connected Papers builds a graph of related work around a seed paper.
+3. B - Pre-registration of hypotheses and analysis prevents post-hoc bias.
+4. B - Shared init/order per seed pairs the observations across methods.
+5. C - Bonferroni splits alpha across the family: 0.05/3.
+6. B - Effect sizes convey magnitude; p-values only detect presence.
+7. B - Low power makes non-significance uninformative about equality.
+8. B - The abstract carries the whole claim chain; the paper supports it.
+9. B - Seeds, environment, protocol, one-command rerun.
+10. B - Test-set tuning invalidates the reported metric and is unethical.
 
 ## Grading rubric
 
 | Component | Points | Notes |
 |---|---|---|
 | Knowledge quiz (10 questions) | 40 | 4 points per correct answer |
-| Practical 1 — 5-seed power study | 15 | Statistics rerun; 3-vs-5-seed comparison stated |
-| Practical 2 — peer review | 15 | All 10 lines present; specific and actionable |
-| Practical 3 — threats section | 15 | Four threats each paired with a mitigation |
+| Practical 1 - 5-seed power study | 15 | Statistics rerun; 3-vs-5-seed comparison stated |
+| Practical 2 - peer review | 15 | All 10 lines present; specific and actionable |
+| Practical 3 - threats section | 15 | Four threats each paired with a mitigation |
 | Code quality | 15 | Notebook reruns top to bottom; seeds fixed; stats code correct |
 | **Total** | **100** | **Pass at 70** |

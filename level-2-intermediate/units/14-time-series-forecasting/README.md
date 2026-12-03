@@ -1,4 +1,4 @@
-# Unit 14 — Time Series Forecasting
+# Unit 14 - Time Series Forecasting
 
 **Level 2 · Unit 14 · Est. 10 h · Prerequisites: Unit 13**
 
@@ -6,9 +6,9 @@
 
 Rows in a time series are not independent, so everything you know about validation
 changes: you must predict the future from the past, never shuffle, and score against
-time-ordered held-out windows. This unit builds the complete starter toolkit —
+time-ordered held-out windows. This unit builds the complete starter toolkit -
 decomposition, naive baselines, classical ARIMA, and lag-feature machine learning
-models — and drills the single most important habit: walk-forward validation. The lab
+models - and drills the single most important habit: walk-forward validation. The lab
 runs the full pipeline on the monthly AirPassengers series (with an offline synthetic
 fallback) and repeats a compact version on sunspots, printing one honest metric table.
 
@@ -26,13 +26,13 @@ fallback) and repeats a compact version on sunspots, printing one honest metric 
 
 **Components.** A series is often described as trend + seasonality + residual
 (additive) or trend x seasonality x residual (multiplicative, when seasonal swings
-grow with the level — like AirPassengers). `seasonal_decompose` estimates each part
+grow with the level - like AirPassengers). `seasonal_decompose` estimates each part
 with moving averages; inspecting them tells you what a model must capture.
 
 **Stationarity and differencing.** A stationary series has constant mean/variance
 over time; most classical models assume (approximate) stationarity. First
 differencing `y_t - y_{t-1}` removes a linear trend; seasonal differencing
-`y_t - y_{t-s}` removes a repeating pattern. Over-differencing adds variance —
+`y_t - y_{t-s}` removes a repeating pattern. Over-differencing adds variance -
 difference only as much as needed (check with ACF decay and, formally, tests).
 
 **Baselines first.** On a held-out tail, before any model:
@@ -43,7 +43,7 @@ difference only as much as needed (check with ACF decay and, formally, tests).
 - drift: extend the line through the first and last training points.
 
 If your model cannot beat these, it is not adding value. In the lab, the
-non-seasonal ARIMA(2,1,2) loses to seasonal-naive on AirPassengers — a memorable
+non-seasonal ARIMA(2,1,2) loses to seasonal-naive on AirPassengers - a memorable
 lesson about matching the model to the signal.
 
 **ACF/PACF intuition.** ACF at lag k correlates `y_t` with `y_{t-k}`; PACF is that
@@ -54,12 +54,12 @@ structure. Formally picking p/d/q uses these plots plus information criteria (AI
 **ARIMA(p, d, q).** AR(p): regress the (differenced) series on its own last p values.
 I(d): difference d times for stationarity. MA(q): regress on the last q forecast
 errors. ARIMA(2,1,2) in the lab: two autoregressive terms, one difference, two moving
-average terms — with no seasonal part, which is exactly why it misses the yearly
+average terms - with no seasonal part, which is exactly why it misses the yearly
 cycle; SARIMA adds seasonal AR/MA/periodic-difference terms on top.
 
 **Feature-based ML forecasting.** Turn forecasting into tabular regression: features
-from the past only — lags (1, 2, 3, 12), rolling means shifted by one, month
-sin/cos, flags — then fit RandomForest/boosting. These models capture nonlinear and
+from the past only - lags (1, 2, 3, 12), rolling means shifted by one, month
+sin/cos, flags - then fit RandomForest/boosting. These models capture nonlinear and
 holiday-adjacent effects ARIMA cannot, at the cost of losing the clean statistical
 guarantees and needing careful feature hygiene.
 
@@ -69,9 +69,9 @@ Forbidden: random shuffling, fitting scalers/encoders on the whole series before
 split, using lag-0 information, or forecasting a multi-step horizon with features
 built from future actuals. Every learned statistic must be past-only.
 
-**Metrics.** MAE `mean(|y - yhat|)` — robust, in target units; RMSE
-`sqrt(mean((y - yhat)^2))` — punishes large misses; sMAPE
-`100 * mean(|y - yhat| / ((|y| + |yhat|)/2))` — scale-free, comparable across series.
+**Metrics.** MAE `mean(|y - yhat|)` - robust, in target units; RMSE
+`sqrt(mean((y - yhat)^2))` - punishes large misses; sMAPE
+`100 * mean(|y - yhat| / ((|y| + |yhat|)/2))` - scale-free, comparable across series.
 Always compare all models on the identical test window; quote one primary metric.
 
 ## Lab walkthrough
@@ -82,7 +82,7 @@ Always compare all models on the identical test window; quote one primary metric
    synthetic seasonal series with the same shape (trend x seasonal + noise) in-code.
 2. `seasonal_decompose` (multiplicative if all values positive, else additive) and
    plot the four panels.
-3. Baselines on the last 24 months: naive, seasonal-naive, rolling mean, drift —
+3. Baselines on the last 24 months: naive, seasonal-naive, rolling mean, drift -
    MAE/RMSE/sMAPE table.
 4. ARIMA(2,1,2) on the training tail, 24-month forecast, scored into the same table;
    note that it must beat seasonal-naive to matter.
@@ -108,20 +108,20 @@ Always compare all models on the identical test window; quote one primary metric
 |---|---|---|
 | Forecasting: Principles and Practice (free book + videos) | Rob Hyndman | https://otexts.com/fpp3/ |
 | Kaggle Time Series course (free) | Kaggle Learn | https://www.kaggle.com/learn/time-series |
-| Time series overview | Channel: StatQuest — search: "time series forecasting" | search on YouTube |
-| ACF/PACF intuition (optional) | Channel: StatQuest — search: "Autocorrelation function clearly explained" | search on YouTube |
+| Time series overview | Channel: StatQuest - search: "time series forecasting" | search on YouTube |
+| ACF/PACF intuition (optional) | Channel: StatQuest - search: "Autocorrelation function clearly explained" | search on YouTube |
 
 ## Exercises
 
-1. **Baseline upgrades** — Add a 24-month rolling-mean baseline and a seasonal-drift baseline (seasonal-naive plus a fitted trend on the seasonal gaps) to the AirPassengers table on the same last-24-month window. Rank every baseline plus ARIMA and the lag-feature forest by sMAPE and confirm the lab's claim that seasonal-naive is hard to beat.
-2. **Give ARIMA its seasons** — Fit `SARIMAX(order=(2, 1, 2), seasonal_order=(1, 1, 1, 12))` on the training tail, forecast 24 months, and add it to the metric table. In two sentences explain why it should beat the non-seasonal ARIMA(2,1,2), then check honestly whether it also beats seasonal-naive.
-3. **Feature ablation walk-forward** — Retrain the lag-feature `RandomForestRegressor` with lags 1-3 only (drop lag 12, the rolling means, and month sin/cos) under the same expanding-window walk-forward protocol, scoring MAE, RMSE, and sMAPE on the identical window. Report what the seasonal features were worth and whether the simplified model still beats seasonal-naive.
+1. **Baseline upgrades** - Add a 24-month rolling-mean baseline and a seasonal-drift baseline (seasonal-naive plus a fitted trend on the seasonal gaps) to the AirPassengers table on the same last-24-month window. Rank every baseline plus ARIMA and the lag-feature forest by sMAPE and confirm the lab's claim that seasonal-naive is hard to beat.
+2. **Give ARIMA its seasons** - Fit `SARIMAX(order=(2, 1, 2), seasonal_order=(1, 1, 1, 12))` on the training tail, forecast 24 months, and add it to the metric table. In two sentences explain why it should beat the non-seasonal ARIMA(2,1,2), then check honestly whether it also beats seasonal-naive.
+3. **Feature ablation walk-forward** - Retrain the lag-feature `RandomForestRegressor` with lags 1-3 only (drop lag 12, the rolling means, and month sin/cos) under the same expanding-window walk-forward protocol, scoring MAE, RMSE, and sMAPE on the identical window. Report what the seasonal features were worth and whether the simplified model still beats seasonal-naive.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise - its answer key shows the reasoning pattern expected.
 
 ## Project
 
-Mini project: **Forecast a real series** — spec in [`project/README.md`](project/README.md).
+Mini project: **Forecast a real series** - spec in [`project/README.md`](project/README.md).
 You will pick sunspots or the synthetic seasonal series, build a baseline plus one ML
 model with walk-forward validation, and write a forecast report with honest
 backtesting.
@@ -134,10 +134,10 @@ Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric 
 
 ## Files in this unit
 
-- [README.md](README.md) — this overview and theory summary
-- [notebook.ipynb](notebook.ipynb) — the hands-on lab, run top to bottom
-- [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
-- [project/README.md](project/README.md) — "Forecast a real series" project spec
+- [README.md](README.md) - this overview and theory summary
+- [notebook.ipynb](notebook.ipynb) - the hands-on lab, run top to bottom
+- [assessment.md](assessment.md) - quiz, practicals, answer key, rubric
+- [project/README.md](project/README.md) - "Forecast a real series" project spec
 
 ## Further reading
 

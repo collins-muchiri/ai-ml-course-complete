@@ -1,4 +1,4 @@
-# Unit 19 — Assessment
+# Unit 19 - Assessment
 
 ## Knowledge quiz
 
@@ -82,16 +82,16 @@
 
 ## Answer key
 
-1. B — the encoder summarized everything into a single vector the decoder consumed.
-2. B — unscaled dot products grow with dimension and drive softmax into saturation.
-3. B — values are the content mixed into the output, weighted by attention.
-4. B — decoding must not peek at the future; the mask is lower-triangular.
-5. B — d_model/h = 64/8 = 8.
-6. B — attention itself is order-blind, so position must be injected explicitly.
-7. B — BERT predicts masked tokens using full bidirectional context.
-8. B — subwords bound the vocabulary while covering any new word.
-9. B — pre-LN normalizes inputs to each sublayer, training more stably.
-10. B — the MLP is applied per token position after mixing via attention.
+1. B - the encoder summarized everything into a single vector the decoder consumed.
+2. B - unscaled dot products grow with dimension and drive softmax into saturation.
+3. B - values are the content mixed into the output, weighted by attention.
+4. B - decoding must not peek at the future; the mask is lower-triangular.
+5. B - d_model/h = 64/8 = 8.
+6. B - attention itself is order-blind, so position must be injected explicitly.
+7. B - BERT predicts masked tokens using full bidirectional context.
+8. B - subwords bound the vocabulary while covering any new word.
+9. B - pre-LN normalizes inputs to each sublayer, training more stably.
+10. B - the MLP is applied per token position after mixing via attention.
 
 ## Grading rubric
 

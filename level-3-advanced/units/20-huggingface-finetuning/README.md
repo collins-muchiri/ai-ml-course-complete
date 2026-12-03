@@ -1,15 +1,15 @@
-# Unit 20 — Hugging Face Fine-tuning
+# Unit 20 - Hugging Face Fine-tuning
 
 **Level 3 · Unit 20 · Est. 12 h · Prerequisites: Unit 19**
 
 ## Overview
 
 You built attention from scratch; now you use the ecosystem that turns it
-into products. The Hugging Face stack — `transformers`, `datasets`,
-tokenizers, `Trainer` — is how practitioners adapt pretrained models to
+into products. The Hugging Face stack - `transformers`, `datasets`,
+tokenizers, `Trainer` - is how practitioners adapt pretrained models to
 their tasks in hours instead of weeks. This unit fine-tunes
 `distilbert-base-uncased` on a tiny SST-2 sentiment subset (300 examples, 1
-epoch — CPU-feasible), always compared against an offline TF-IDF +
+epoch - CPU-feasible), always compared against an offline TF-IDF +
 LogisticRegression baseline that runs even without internet. You will also
 meet PEFT/LoRA, the technique that makes adaptation cheap.
 
@@ -41,7 +41,7 @@ than write loop code.
 **Tokenization in practice.** DistilBERT's WordPiece tokenizer splits text
 into subword ids plus an attention mask (1 = real token, 0 = padding).
 Subword tokenization means no out-of-vocabulary tokens: rare words decompose
-into common pieces — the learned cousin of the character n-grams from Unit
+into common pieces - the learned cousin of the character n-grams from Unit
 18. Truncation/padding to `max_length` fixes tensor shapes for batching.
 
 **Fine-tuning loop.** Load a checkpointed encoder with a fresh classification
@@ -54,7 +54,7 @@ auto-detected. The learning-rate intuition from Unit 16 compresses to
 **Metrics and evaluation.** Accuracy for balanced tasks; F1 (macro for
 multi-class, binary for sentiment) when classes skew. Report on a held-out
 slice the model never trained on, at minimum; ideally a proper test split.
-The lab uses 300 train / 100 validation SST-2 examples — a teaching subset,
+The lab uses 300 train / 100 validation SST-2 examples - a teaching subset,
 not a benchmark run.
 
 **PEFT/LoRA.** Full fine-tuning updates every weight (DistilBERT: 66M
@@ -68,7 +68,7 @@ for larger models.
 **Fine-tune vs prompt.** Prompt a large model first when the task is close
 to its pretraining distribution, latency/cost is flexible, and data is
 scarce. Fine-tune a small model when you need stable latency and cost,
-consistent output format, or domain specialization — and when you must
+consistent output format, or domain specialization - and when you must
 version and audit the model. The baseline discipline stays the same either
 way.
 
@@ -99,7 +99,7 @@ III formalizes the model card.
 ## Tools
 
 - Python 3.10+, scikit-learn (baseline), and for the online half:
-  `transformers`, `datasets`, `torch`, optional `peft` —
+  `transformers`, `datasets`, `torch`, optional `peft` -
   `setup/setup_env.sh --full` installs them, or use Colab.
 - CPU works; free Colab GPU recommended for the fine-tune cell.
 
@@ -112,31 +112,31 @@ III formalizes the model card.
 
 ## Exercises
 
-1. **Tokenizer forensics** — In the guarded tokenizer cell, run encode/decode round trips on a contraction ("don't"), a misspelling ("beatuful"), a rare word, and a sentence longer than `max_length`. Print ids, tokens, and the attention mask, and explain how WordPiece handles each case, connecting the robustness to Unit 18's character n-grams.
-2. **Fine-tune hyperparameter probe** — Re-run the guarded distilbert-base-uncased fine-tune on the 300-example SST-2 subset at learning rates {2e-5, 5e-5, 1e-4}, keeping 1 epoch and batch 16 fixed. Report accuracy and F1 for each next to the offline TF-IDF + LogisticRegression floor, and recommend a default learning rate in one sentence.
-3. **LoRA budget explorer** — Extend the optional LoRA cell: sweep rank r in {4, 8, 16} and add the output projection alongside `q_lin`/`v_lin` as target modules, printing the trainable-parameter count and ratio for each configuration. State the memory-and-checkpoint trade-off for a 66M-parameter encoder, and when you would still choose full fine-tuning.
+1. **Tokenizer forensics** - In the guarded tokenizer cell, run encode/decode round trips on a contraction ("don't"), a misspelling ("beatuful"), a rare word, and a sentence longer than `max_length`. Print ids, tokens, and the attention mask, and explain how WordPiece handles each case, connecting the robustness to Unit 18's character n-grams.
+2. **Fine-tune hyperparameter probe** - Re-run the guarded distilbert-base-uncased fine-tune on the 300-example SST-2 subset at learning rates {2e-5, 5e-5, 1e-4}, keeping 1 epoch and batch 16 fixed. Report accuracy and F1 for each next to the offline TF-IDF + LogisticRegression floor, and recommend a default learning rate in one sentence.
+3. **LoRA budget explorer** - Extend the optional LoRA cell: sweep rank r in {4, 8, 16} and add the output projection alongside `q_lin`/`v_lin` as target modules, printing the trainable-parameter count and ratio for each configuration. State the memory-and-checkpoint trade-off for a 66M-parameter encoder, and when you would still choose full fine-tuning.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise - its answer key shows the reasoning pattern expected.
 
 ## Project
 
-**Fine-tune and evaluate** — fine-tune a small model on a text
+**Fine-tune and evaluate** - fine-tune a small model on a text
 classification subset, produce an eval report that includes the TF-IDF
-baseline, and document GPU/CPU runtime — see
+baseline, and document GPU/CPU runtime - see
 [`project/README.md`](project/README.md).
 
 ## Assessment
 
 Ten multiple-choice questions plus three practical tasks, with an answer key
-and a 100-point rubric (pass >= 70) — see
+and a 100-point rubric (pass >= 70) - see
 [`assessment.md`](assessment.md).
 
 ## Files in this unit
 
-- [`README.md`](README.md) — this file
-- [`notebook.ipynb`](notebook.ipynb) — baseline + guarded fine-tune lab
-- [`assessment.md`](assessment.md) — quiz, practical tasks, answer key, rubric
-- [`project/README.md`](project/README.md) — "Fine-tune and evaluate" project spec
+- [`README.md`](README.md) - this file
+- [`notebook.ipynb`](notebook.ipynb) - baseline + guarded fine-tune lab
+- [`assessment.md`](assessment.md) - quiz, practical tasks, answer key, rubric
+- [`project/README.md`](project/README.md) - "Fine-tune and evaluate" project spec
 
 ## Further reading
 

@@ -1,4 +1,4 @@
-# Capstone IV — Grading Rubric
+# Capstone IV - Grading Rubric
 
 Total: 100 points. Pass at 70. The ablation/extension bonus can carry a borderline reproduction to
 a pass, but cannot compensate for missing deliverables (log, code, results, report).

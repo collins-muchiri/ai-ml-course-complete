@@ -1,10 +1,10 @@
-# Unit 26 Project — Course Copilot
+# Unit 26 Project - Course Copilot
 
 ## Goal
 
 Ship the mini-RAG as a real, reusable artifact: a clean Python module + CLI that answers questions
 about this course from its own markdown files, backed by the retrieval eval harness, plus a written
-analysis of three failure cases with the fixes you tried. No LLM API is required — the offline
+analysis of three failure cases with the fixes you tried. No LLM API is required - the offline
 extractive generator is a first-class citizen, with a documented hook where an API call would plug
 in.
 
@@ -29,9 +29,9 @@ repo.
 ## Deliverables
 
 - `copilot/` module + `__main__.py` CLI
-- `eval/` — the eval set definition and harness output sample
-- `failure_analysis.md` — the three failure cases with fixes
-- `README.md` — usage, design decisions, cost/latency notes (top-k, chunk size), and the LLM hook
+- `eval/` - the eval set definition and harness output sample
+- `failure_analysis.md` - the three failure cases with fixes
+- `README.md` - usage, design decisions, cost/latency notes (top-k, chunk size), and the LLM hook
 
 ## Rubric
 

@@ -1,10 +1,10 @@
-# Unit 13 Project — Tune with discipline
+# Unit 13 Project - Tune with discipline
 
 ## Goal
 
 Tune ONE model properly end to end: define a justified search space, run an Optuna
 study, wrap the whole procedure in nested cross-validation, and publish one unbiased
-score alongside the (optimistic) flat CV score — clearly labeled. The point is the
+score alongside the (optimistic) flat CV score - clearly labeled. The point is the
 discipline, not squeezing out 0.1% more accuracy.
 
 ## Dataset
