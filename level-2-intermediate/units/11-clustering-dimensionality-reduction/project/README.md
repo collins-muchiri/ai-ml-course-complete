@@ -1,4 +1,4 @@
-# Unit 11 Project — Structure without labels
+# Unit 11 Project , Structure without labels
 
 ## Goal
 
@@ -9,8 +9,8 @@ methods break.
 
 ## Dataset
 
-- **wine** — `load_wine` (178 rows, 13 features, 3 cultivars as a hidden check).
-- **digits** — `load_digits` (1797 rows, 64 features, 10 digit labels as a hidden check).
+- **wine** , `load_wine` (178 rows, 13 features, 3 cultivars as a hidden check).
+- **digits** , `load_digits` (1797 rows, 64 features, 10 digit labels as a hidden check).
 - Optional stretch: `make_blobs` with unequal cluster sizes to demonstrate k-means bias.
 
 ## Requirements
@@ -27,7 +27,7 @@ methods break.
 - [ ] Add one DBSCAN run on either dataset (standardized), report clusters + noise
       count, and comment on whether density clustering suits that data.
 - [ ] Write a "when clustering fails" note (6-10 sentences) covering: scale errors,
-      wrong k, non-convex shapes, varying density, and 2D-plot over-interpretation —
+      wrong k, non-convex shapes, varying density, and 2D-plot over-interpretation ,
       reference at least two numbers from your own runs.
 - [ ] All cells run top-to-bottom with `np.random.seed(42)` / `random_state=42`;
       ground-truth labels are used ONLY for evaluation, never for fitting.
