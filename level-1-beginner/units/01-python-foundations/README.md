@@ -21,12 +21,12 @@ Python is the working language of machine learning, and every later unit in this
 Python is dynamically typed: a name is a label bound to an object, and the type lives on the object.
 
 ```python
-x = 41                # int
-x = x / 2             # float: 20.5
-name = "Ada"          # str, immutable sequence
-grades = [90, 84.5]   # list - ordered, mutable
-point = (3, 4)        # tuple - immutable
-tags = {"ml", "py"}   # set - unique members
+x = 41  # int
+x = x / 2  # float: 20.5
+name = "Ada"  # str, immutable sequence
+grades = [90, 84.5]  # list - ordered, mutable
+point = (3, 4)  # tuple - immutable
+tags = {"ml", "py"}  # set - unique members
 scores = {"ada": 90}  # dict - key -> value
 ```
 
@@ -35,9 +35,9 @@ Strings are built with f-strings: `f"{name} scored {score:.1f}"` formats numbers
 Control flow uses `if / elif / else`, `for item in iterable`, and `while`, plus `range(n)` for indexed loops. Functions (`def`) take positional, keyword, and default arguments, plus `*args` / `**kwargs`; names resolve through the LEGB rule (Local, Enclosing, Global, Builtins). Beware the mutable-default trap: `def add(x, items=[])` shares one list across all calls.
 
 ```python
-squares = [n * n for n in range(5)]            # list comprehension
-lengths = {w: len(w) for w in ["ml", "ai"]}    # dict comprehension
-evens = (n for n in range(10) if n % 2 == 0)   # generator expression, lazy
+squares = [n * n for n in range(5)]  # list comprehension
+lengths = {w: len(w) for w in ["ml", "ai"]}  # dict comprehension
+evens = (n for n in range(10) if n % 2 == 0)  # generator expression, lazy
 ```
 
 Modules: `import math` or `from collections import Counter`; your own `.py` files are importable modules. Errors are values you control: `raise ValueError("bad input")` fails loudly, and `try / except / else / finally` handles expected failures — `else` runs only when nothing failed, `finally` always runs. File I/O prefers `with open(path, newline="") as f:`; the `csv` module gives `DictReader`/`DictWriter` (rows keyed by the header) and `json.dumps`/`json.loads` convert between Python objects and JSON strings. Classes bundle state and behavior: `__init__` sets instance attributes, class attributes are shared by all instances, methods receive `self`. Finally, always work inside a virtual environment (`python -m venv .venv`) and let `ruff check` and `ruff format` enforce PEP 8 so reviews focus on logic, not style.
