@@ -91,3 +91,26 @@ Record:
 - A short model/system card describing intended use, limits, data and model licences, privacy and failure modes.
 
 A successful connection to a model endpoint is not sufficient evidence of a reliable RAG system. The answer-level evaluation and safety tests are mandatory for this extension.
+
+
+## Local Ollama implementation
+
+The repository includes `generation_adapter.py` with:
+- `FakeTextGenerator` for deterministic offline demonstrations and tests.
+- `OllamaGenerator` for an optional local Ollama service using its non-streaming generate endpoint.
+
+Example from this unit directory:
+
+```bash
+python -m pip install pytest
+python -m pytest -q tests/test_generation_adapter.py
+```
+
+For local generation, install and start Ollama separately, download a model suitable for your hardware, then configure:
+
+```bash
+OLLAMA_HOST=http://localhost:11434
+OLLAMA_MODEL=llama3.2:3b
+```
+
+The adapter uses these environment variables and Python's standard library. No API key is required. Model memory, licence and output quality depend on the selected local model. The Ollama tests run with mocked HTTP responses and do not download a model or require a running local service. The required RAG notebook remains offline and unchanged.
