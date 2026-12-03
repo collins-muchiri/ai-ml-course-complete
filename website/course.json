@@ -1,0 +1,288 @@
+{
+  "owner": "collins-muchiri",
+  "repo": "ai-ml-course-complete",
+  "repoUrl": "https://github.com/collins-muchiri/ai-ml-course-complete",
+  "title": "AI & Machine Learning Course",
+  "shortTitle": "AI & ML",
+  "eyebrow": "PYTHON · MACHINE LEARNING · DEEP LEARNING · LLM ENGINEERING",
+  "heroTitle": "Progress from Python foundations to rigorous AI engineering and research.",
+  "description": "A four-level, Python-first curriculum that connects theory with notebooks, assessments, mini-projects and capstones. Build classical machine learning skills, neural networks, NLP, transformers, LLM applications and production-minded MLOps practices.",
+  "panelTitle": "Concepts, experiments and deployable evidence",
+  "panelNote": "Work through the theory, run the notebook, complete the assessment, build the mini-project and record your evidence before advancing.",
+  "duration": "4 levels · approximately 350 focused hours",
+  "license": "MIT",
+  "learningModel": "Use the course as a sequence of experiments. Record baselines, data splits, metrics, seeds, assumptions and limitations. Use free local, Colab or Kaggle compute appropriate to the task.",
+  "stats": [
+    {
+      "value": "27",
+      "label": "hands-on units"
+    },
+    {
+      "value": "4",
+      "label": "progressive levels"
+    },
+    {
+      "value": "4",
+      "label": "portfolio capstones"
+    },
+    {
+      "value": "Free",
+      "label": "open-source toolchain"
+    }
+  ],
+  "tracks": [
+    {
+      "mark": "01",
+      "title": "Beginner",
+      "description": "Python, data and classical ML foundations"
+    },
+    {
+      "mark": "02",
+      "title": "Intermediate",
+      "description": "Ensembles, features and forecasting"
+    },
+    {
+      "mark": "03",
+      "title": "Advanced",
+      "description": "Deep learning, NLP and MLOps"
+    },
+    {
+      "mark": "04",
+      "title": "Research level",
+      "description": "Generative AI, LLMs and reproducibility"
+    }
+  ],
+  "stages": [
+    {
+      "id": "level1",
+      "title": "Level 1 · Beginner",
+      "period": "Units 01–08",
+      "summary": "Build the Python, numerical, statistical and modelling foundations required for machine learning.",
+      "modules": [
+        {
+          "number": "01",
+          "title": "Python foundations",
+          "path": "level-1-beginner/units/01-python-foundations/README.md",
+          "summary": "Learn Python syntax, data structures, control flow and reusable functions."
+        },
+        {
+          "number": "02",
+          "title": "NumPy numerical computing",
+          "path": "level-1-beginner/units/02-numpy-numerical-computing/README.md",
+          "summary": "Work with arrays, vectorisation and numerical computation."
+        },
+        {
+          "number": "03",
+          "title": "pandas data wrangling",
+          "path": "level-1-beginner/units/03-pandas-data-wrangling/README.md",
+          "summary": "Load, clean, reshape, join and validate tabular data."
+        },
+        {
+          "number": "04",
+          "title": "Data visualisation",
+          "path": "level-1-beginner/units/04-data-visualization/README.md",
+          "summary": "Communicate patterns with charts and visual analysis."
+        },
+        {
+          "number": "05",
+          "title": "Linear algebra for machine learning",
+          "path": "level-1-beginner/units/05-linear-algebra/README.md",
+          "summary": "Understand vectors, matrices, transformations and their role in ML."
+        },
+        {
+          "number": "06",
+          "title": "Probability and statistics",
+          "path": "level-1-beginner/units/06-probability-statistics/README.md",
+          "summary": "Build statistical foundations for model reasoning."
+        },
+        {
+          "number": "07",
+          "title": "Regression and classification",
+          "path": "level-1-beginner/units/07-regression-and-classification/README.md",
+          "summary": "Train foundational supervised learning models."
+        },
+        {
+          "number": "08",
+          "title": "Model evaluation",
+          "path": "level-1-beginner/units/08-model-evaluation/README.md",
+          "summary": "Evaluate generalisation, metrics, baselines and model limitations."
+        }
+      ]
+    },
+    {
+      "id": "level2",
+      "title": "Level 2 · Intermediate",
+      "period": "Units 09–14",
+      "summary": "Improve model quality with tree ensembles, feature design, tuning, clustering and forecasting.",
+      "modules": [
+        {
+          "number": "09",
+          "title": "Decision trees and random forests",
+          "path": "level-2-intermediate/units/09-decision-trees-random-forests/README.md",
+          "summary": "Train tree models and ensemble methods."
+        },
+        {
+          "number": "10",
+          "title": "Gradient boosting",
+          "path": "level-2-intermediate/units/10-gradient-boosting/README.md",
+          "summary": "Understand boosting and build competitive tabular models."
+        },
+        {
+          "number": "11",
+          "title": "Clustering and dimensionality reduction",
+          "path": "level-2-intermediate/units/11-clustering-dimensionality-reduction/README.md",
+          "summary": "Discover structure and reduce feature dimensionality."
+        },
+        {
+          "number": "12",
+          "title": "Feature engineering",
+          "path": "level-2-intermediate/units/12-feature-engineering/README.md",
+          "summary": "Design leakage-aware features and preprocessing pipelines."
+        },
+        {
+          "number": "13",
+          "title": "Hyperparameter tuning",
+          "path": "level-2-intermediate/units/13-hyperparameter-tuning/README.md",
+          "summary": "Tune models systematically with sound validation."
+        },
+        {
+          "number": "14",
+          "title": "Time series forecasting",
+          "path": "level-2-intermediate/units/14-time-series-forecasting/README.md",
+          "summary": "Model temporal structure and forecast future observations."
+        }
+      ]
+    },
+    {
+      "id": "level3",
+      "title": "Level 3 · Advanced",
+      "period": "Units 15–22",
+      "summary": "Develop deep learning, computer vision, NLP, transformers, fine-tuning and production workflows.",
+      "modules": [
+        {
+          "number": "15",
+          "title": "Neural networks from scratch",
+          "path": "level-3-advanced/units/15-neural-networks-from-scratch/README.md",
+          "summary": "Implement forward passes, loss functions and gradient-based learning."
+        },
+        {
+          "number": "16",
+          "title": "PyTorch deep learning",
+          "path": "level-3-advanced/units/16-pytorch-deep-learning/README.md",
+          "summary": "Build neural network training workflows in PyTorch."
+        },
+        {
+          "number": "17",
+          "title": "Convolutional neural networks",
+          "path": "level-3-advanced/units/17-convolutional-neural-networks/README.md",
+          "summary": "Apply convolutional architectures to image data."
+        },
+        {
+          "number": "18",
+          "title": "NLP and embeddings",
+          "path": "level-3-advanced/units/18-nlp-embeddings/README.md",
+          "summary": "Represent text and build natural-language processing workflows."
+        },
+        {
+          "number": "19",
+          "title": "Transformers and attention",
+          "path": "level-3-advanced/units/19-transformers-attention/README.md",
+          "summary": "Understand attention, transformer blocks and sequence modelling."
+        },
+        {
+          "number": "20",
+          "title": "Hugging Face fine-tuning",
+          "path": "level-3-advanced/units/20-huggingface-finetuning/README.md",
+          "summary": "Adapt pretrained models with disciplined fine-tuning."
+        },
+        {
+          "number": "21",
+          "title": "MLOps pipelines",
+          "path": "level-3-advanced/units/21-mlops-pipelines/README.md",
+          "summary": "Package, track and automate machine-learning workflows."
+        },
+        {
+          "number": "22",
+          "title": "Model testing and monitoring",
+          "path": "level-3-advanced/units/22-model-testing-monitoring/README.md",
+          "summary": "Test models and monitor performance, drift and operational quality."
+        }
+      ]
+    },
+    {
+      "id": "level4",
+      "title": "Level 4 · Research",
+      "period": "Units 23–27",
+      "summary": "Develop research-grade practice in reproduction, self-supervision, generative models and LLM engineering.",
+      "modules": [
+        {
+          "number": "23",
+          "title": "Paper reproduction craft",
+          "path": "level-4-phd/units/23-paper-reproduction/README.md",
+          "summary": "Reproduce a published ML result with traceable methods and evidence."
+        },
+        {
+          "number": "24",
+          "title": "Self-supervised learning",
+          "path": "level-4-phd/units/24-self-supervised-learning/README.md",
+          "summary": "Explore representation learning without conventional labels."
+        },
+        {
+          "number": "25",
+          "title": "Generative models",
+          "path": "level-4-phd/units/25-generative-models/README.md",
+          "summary": "Study generative modelling approaches and their evaluation."
+        },
+        {
+          "number": "26",
+          "title": "LLM engineering",
+          "path": "level-4-phd/units/26-llm-engineering/README.md",
+          "summary": "Build reliable LLM applications, evaluations and retrieval workflows."
+        },
+        {
+          "number": "27",
+          "title": "Research methodology",
+          "path": "level-4-phd/units/27-research-methodology/README.md",
+          "summary": "Design rigorous experiments and communicate research findings."
+        }
+      ]
+    }
+  ],
+  "featured": {
+    "title": "Four capstones, one evidence-based portfolio",
+    "description": "Complete a house-price regression project, ship an ML product with an API and UI, deploy a deep-learning application, and reproduce a published research result. Keep notebooks, tests, model cards and clear technical explanations in your own portfolio.",
+    "path": "progress/PROGRESS_TRACKER.md"
+  },
+  "resources": [
+    {
+      "title": "Course README and quick start",
+      "path": "README.md",
+      "description": "Review the full curriculum and set up a learning environment."
+    },
+    {
+      "title": "Progress tracker",
+      "path": "progress/PROGRESS_TRACKER.md",
+      "description": "Record unit and capstone completion in your own fork."
+    },
+    {
+      "title": "Free datasets",
+      "path": "resources/DATASETS.md",
+      "description": "Find data used in practical examples and projects."
+    },
+    {
+      "title": "Free tools",
+      "path": "resources/TOOLS.md",
+      "description": "Choose local and hosted tools for your compute budget."
+    },
+    {
+      "title": "Video lesson library",
+      "path": "resources/YOUTUBE_LIBRARY.md",
+      "description": "Use topic-matched videos as optional reinforcement."
+    },
+    {
+      "title": "Research papers",
+      "path": "resources/RESEARCH_PAPERS.md",
+      "description": "Follow the papers that underpin advanced units."
+    }
+  ]
+}
