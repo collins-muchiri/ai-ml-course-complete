@@ -30,8 +30,10 @@ def require(condition: bool, message: str) -> None:
 for level, expected_count in LEVELS.items():
     unit_root = ROOT / level / "units"
     units = sorted(p for p in unit_root.iterdir() if p.is_dir()) if unit_root.exists() else []
-    require(len(units) == expected_count,
-            f"{level}: expected {expected_count} unit directories, found {len(units)}")
+    require(
+        len(units) == expected_count,
+        f"{level}: expected {expected_count} unit directories, found {len(units)}",
+    )
     for unit in units:
         for relative in ("README.md", "notebook.ipynb", "assessment.md", "project/README.md"):
             require((unit / relative).is_file(), f"{unit.relative_to(ROOT)} missing {relative}")
@@ -40,8 +42,10 @@ for level, expected_count in LEVELS.items():
             try:
                 data = json.loads(notebook.read_text(encoding="utf-8"))
                 require(data.get("nbformat") == 4, f"{notebook.relative_to(ROOT)}: expected nbformat 4")
-                require(isinstance(data.get("cells"), list) and bool(data["cells"]),
-                        f"{notebook.relative_to(ROOT)}: missing cells")
+                require(
+                    isinstance(data.get("cells"), list) and bool(data["cells"]),
+                    f"{notebook.relative_to(ROOT)}: missing cells",
+                )
                 for index, cell in enumerate(data.get("cells", [])):
                     require(cell.get("cell_type") in {"markdown", "code", "raw"},
                             f"{notebook.relative_to(ROOT)}: invalid cell type at {index}")
