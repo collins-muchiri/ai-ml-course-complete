@@ -1,10 +1,10 @@
-# Unit 01 — Python Foundations
+# Unit 01 , Python Foundations
 
 **Level 1 · Unit 01 · Est. 8 h · Prerequisites: none**
 
 ## Overview
 
-Python is the working language of machine learning, and every later unit in this curriculum assumes you can read and write idiomatic Python. This unit builds that foundation: core types and control flow, functions and scope, comprehensions, modules, exceptions, file I/O with CSV and JSON, and the basics of object-oriented programming. You will also build the habits that keep code healthy — virtual environments and linting with ruff — before any data library is introduced. Everything here uses only the standard library, so nothing can break while you learn.
+Python is the working language of machine learning, and every later unit in this curriculum assumes you can read and write idiomatic Python. This unit builds that foundation: core types and control flow, functions and scope, comprehensions, modules, exceptions, file I/O with CSV and JSON, and the basics of object-oriented programming. You will also build the habits that keep code healthy , virtual environments and linting with ruff , before any data library is introduced. Everything here uses only the standard library, so nothing can break while you learn.
 
 ## Learning objectives
 
@@ -40,17 +40,17 @@ lengths = {w: len(w) for w in ["ml", "ai"]}    # dict comprehension
 evens = (n for n in range(10) if n % 2 == 0)   # generator expression, lazy
 ```
 
-Modules: `import math` or `from collections import Counter`; your own `.py` files are importable modules. Errors are values you control: `raise ValueError("bad input")` fails loudly, and `try / except / else / finally` handles expected failures — `else` runs only when nothing failed, `finally` always runs. File I/O prefers `with open(path, newline="") as f:`; the `csv` module gives `DictReader`/`DictWriter` (rows keyed by the header) and `json.dumps`/`json.loads` convert between Python objects and JSON strings. Classes bundle state and behavior: `__init__` sets instance attributes, class attributes are shared by all instances, methods receive `self`. Finally, always work inside a virtual environment (`python -m venv .venv`) and let `ruff check` and `ruff format` enforce PEP 8 so reviews focus on logic, not style.
+Modules: `import math` or `from collections import Counter`; your own `.py` files are importable modules. Errors are values you control: `raise ValueError("bad input")` fails loudly, and `try / except / else / finally` handles expected failures , `else` runs only when nothing failed, `finally` always runs. File I/O prefers `with open(path, newline="") as f:`; the `csv` module gives `DictReader`/`DictWriter` (rows keyed by the header) and `json.dumps`/`json.loads` convert between Python objects and JSON strings. Classes bundle state and behavior: `__init__` sets instance attributes, class attributes are shared by all instances, methods receive `self`. Finally, always work inside a virtual environment (`python -m venv .venv`) and let `ruff check` and `ruff format` enforce PEP 8 so reviews focus on logic, not style.
 
 ## Lab walkthrough
 
-1. **Setup** — run the imports cell: standard-library modules plus the course-wide seeds (`np.random.seed(42)` and `random.seed(42)`).
-2. **String statistics** — `Counter` plus comprehensions compute character and word stats; observe f-string formatting and `most_common`.
-3. **Student class** — build a class with score validation, method chaining, `__repr__`, and sort a leaderboard by average.
-4. **CSV parsing** — `csv.DictReader` over an in-memory `io.StringIO` buffer (CI-safe stand-in for a real file); compute totals per item.
-5. **JSON round-trip** — serialize the student data with `json.dumps`, parse it back with `json.loads`, and assert equality.
-6. **Error handling** — `try / except / else / finally` across three divide cases, plus a `ValueError` raised by the `Student` validator.
-7. **Wrap-up** — the final cell ties each exercise back to the theory above.
+1. **Setup** , run the imports cell: standard-library modules plus the course-wide seeds (`np.random.seed(42)` and `random.seed(42)`).
+2. **String statistics** , `Counter` plus comprehensions compute character and word stats; observe f-string formatting and `most_common`.
+3. **Student class** , build a class with score validation, method chaining, `__repr__`, and sort a leaderboard by average.
+4. **CSV parsing** , `csv.DictReader` over an in-memory `io.StringIO` buffer (CI-safe stand-in for a real file); compute totals per item.
+5. **JSON round-trip** , serialize the student data with `json.dumps`, parse it back with `json.loads`, and assert equality.
+6. **Error handling** , `try / except / else / finally` across three divide cases, plus a `ValueError` raised by the `Student` validator.
+7. **Wrap-up** , the final cell ties each exercise back to the theory above.
 
 ## Tools
 
@@ -67,15 +67,15 @@ Modules: `import math` or `from collections import Counter`; your own `.py` file
 | --- | --- | --- |
 | Python for Beginners - Full Course | freeCodeCamp | https://www.youtube.com/watch?v=eWRfhZUzrAc |
 | Python OOP series | Corey Schafer | https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU |
-| Python tutorial for beginners | Corey Schafer | Channel: Corey Schafer — search: "Python tutorial for beginners" |
+| Python tutorial for beginners | Corey Schafer | Channel: Corey Schafer , search: "Python tutorial for beginners" |
 
 ## Exercises
 
-1. **Word-frequency report** — Take a paragraph of English text, lowercase it, strip punctuation, and use `Counter` to print the five most frequent words in an f-string table with aligned counts. Recompute the same table with a plain dict loop and assert the two results are equal.
-2. **Extend the Student class** — Add a `letter_grade` method driven by a class-level grade-boundaries dict, tighten the score validator to also reject values above 100, and re-sort the lab's leaderboard to confirm the top student's `__repr__`. Verify the JSON round-trip from the lab still passes its equality assert.
-3. **Ledger round-trip** — Write a small expense ledger to an in-memory CSV with `csv.DictWriter` over `io.StringIO`, read it back with `DictReader`, total the amounts per category, and serialize the summary with `json.dumps`. Wrap the parsing in try / except so a row with a non-numeric amount is skipped with a printed warning — the same pure-function/IO split the expense tracker project demands.
+1. **Word-frequency report** , Take a paragraph of English text, lowercase it, strip punctuation, and use `Counter` to print the five most frequent words in an f-string table with aligned counts. Recompute the same table with a plain dict loop and assert the two results are equal.
+2. **Extend the Student class** , Add a `letter_grade` method driven by a class-level grade-boundaries dict, tighten the score validator to also reject values above 100, and re-sort the lab's leaderboard to confirm the top student's `__repr__`. Verify the JSON round-trip from the lab still passes its equality assert.
+3. **Ledger round-trip** , Write a small expense ledger to an in-memory CSV with `csv.DictWriter` over `io.StringIO`, read it back with `DictReader`, total the amounts per category, and serialize the summary with `json.dumps`. Wrap the parsing in try / except so a row with a non-numeric amount is skipped with a printed warning , the same pure-function/IO split the expense tracker project demands.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise , its answer key shows the reasoning pattern expected.
 
 ## Project
 
@@ -87,10 +87,10 @@ Check your understanding with a 10-question knowledge quiz and three practical c
 
 ## Files in this unit
 
-- [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — offline smoke lab (no plots, no downloads, no file I/O)
-- [assessment.md](assessment.md) — quiz, practicals, and grading rubric
-- [project/README.md](project/README.md) — Expense tracker CLI specification
+- [README.md](README.md) , this file
+- [notebook.ipynb](notebook.ipynb) , offline smoke lab (no plots, no downloads, no file I/O)
+- [assessment.md](assessment.md) , quiz, practicals, and grading rubric
+- [project/README.md](project/README.md) , Expense tracker CLI specification
 
 ## Further reading
 

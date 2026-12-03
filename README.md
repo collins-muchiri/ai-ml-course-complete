@@ -1,11 +1,11 @@
-# AI & ML Course — Complete, Free, Four-Level Curriculum
+# AI & ML Course , Complete, Free, Four-Level Curriculum
 
 [![CI](https://github.com/collins-muchiri/ai-ml-course-complete/actions/workflows/ci.yml/badge.svg)](https://github.com/collins-muchiri/ai-ml-course-complete/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**From zero Python to research-grade AI. 27 units, 4 levels, 4 capstone projects — 100% free and open.**
+**From zero Python to research-grade AI. 27 units, 4 levels, 4 capstone projects , 100% free and open.**
 
-This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **theory** with a hands-on **notebook lab**, a **mini project**, an **assessment**, and **free video lessons**. No paid tools are required anywhere in the course — all compute runs on your laptop, Google Colab, or Kaggle Notebooks (both free).
+This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **theory** with a hands-on **notebook lab**, a **mini project**, an **assessment**, and **free video lessons**. No paid tools are required anywhere in the course , all compute runs on your laptop, Google Colab, or Kaggle Notebooks (both free).
 
 ---
 
@@ -16,7 +16,7 @@ This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **t
 - Practitioners preparing for production MLOps work
 - Students and researchers who want to reproduce papers and run experiments properly
 
-**Prerequisites:** none for Level 1 beyond curiosity. Comfortable typing and a stable internet connection are enough. High-school math is revisited inside Units 5–6.
+**Prerequisites:** none for Level 1 beyond curiosity. Comfortable typing and a stable internet connection are enough. High-school math is revisited inside Units 5-6.
 
 ---
 
@@ -24,33 +24,33 @@ This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **t
 
 | Level | Folder | Units | Focus | Capstone |
 |---|---|---|---|---|
-| 1 — Beginner | [`level-1-beginner/`](level-1-beginner) | 01–08 | Python, NumPy, pandas, visualization, linear algebra, probability, core supervised learning, evaluation | House Prices regression |
-| 2 — Intermediate | [`level-2-intermediate/`](level-2-intermediate) | 09–14 | Tree ensembles, gradient boosting, clustering/DR, feature engineering, tuning, time series | Ship an ML product (API + UI) |
-| 3 — Advanced | [`level-3-advanced/`](level-3-advanced) | 15–22 | Neural nets from scratch, PyTorch, CNNs, NLP, transformers, fine-tuning, MLOps, testing/monitoring | Deploy a deep-learning app |
-| 4 — PhD level | [`level-4-phd/`](level-4-phd) | 23–27 | Paper reproduction, self-supervised learning, generative models, LLM engineering, research methodology | Reproduce a published paper |
+| 1 , Beginner | [`level-1-beginner/`](level-1-beginner) | 01-08 | Python, NumPy, pandas, visualization, linear algebra, probability, core supervised learning, evaluation | House Prices regression |
+| 2 , Intermediate | [`level-2-intermediate/`](level-2-intermediate) | 09-14 | Tree ensembles, gradient boosting, clustering/DR, feature engineering, tuning, time series | Ship an ML product (API + UI) |
+| 3 , Advanced | [`level-3-advanced/`](level-3-advanced) | 15-22 | Neural nets from scratch, PyTorch, CNNs, NLP, transformers, fine-tuning, MLOps, testing/monitoring | Deploy a deep-learning app |
+| 4 , PhD level | [`level-4-phd/`](level-4-phd) | 23-27 | Paper reproduction, self-supervised learning, generative models, LLM engineering, research methodology | Reproduce a published paper |
 
-Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4–6 weeks at 10 h/week.
+Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4-6 weeks at 10 h/week.
 
 ---
 
 ## Full unit index
 
-### Level 1 — Beginner
+### Level 1 , Beginner
 
 | # | Unit | Est. time |
 |---|---|---|
 | 01 | [Python Foundations](level-1-beginner/units/01-python-foundations) | 8 h |
-| 02 | [NumPy — Numerical Computing](level-1-beginner/units/02-numpy-numerical-computing) | 6 h |
-| 03 | [pandas — Data Wrangling](level-1-beginner/units/03-pandas-data-wrangling) | 8 h |
+| 02 | [NumPy , Numerical Computing](level-1-beginner/units/02-numpy-numerical-computing) | 6 h |
+| 03 | [pandas , Data Wrangling](level-1-beginner/units/03-pandas-data-wrangling) | 8 h |
 | 04 | [Data Visualization](level-1-beginner/units/04-data-visualization) | 6 h |
 | 05 | [Linear Algebra for ML](level-1-beginner/units/05-linear-algebra) | 8 h |
 | 06 | [Probability & Statistics](level-1-beginner/units/06-probability-statistics) | 8 h |
 | 07 | [Regression & Classification](level-1-beginner/units/07-regression-and-classification) | 10 h |
 | 08 | [Model Evaluation](level-1-beginner/units/08-model-evaluation) | 6 h |
 
-**Capstone I:** [House Prices — end-to-end regression](level-1-beginner/capstone-house-prices)
+**Capstone I:** [House Prices , end-to-end regression](level-1-beginner/capstone-house-prices)
 
-### Level 2 — Intermediate
+### Level 2 , Intermediate
 
 | # | Unit | Est. time |
 |---|---|---|
@@ -63,7 +63,7 @@ Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4–6 w
 
 **Capstone II:** [Build and ship a complete ML product](level-2-intermediate/capstone-ml-product)
 
-### Level 3 — Advanced
+### Level 3 , Advanced
 
 | # | Unit | Est. time |
 |---|---|---|
@@ -78,7 +78,7 @@ Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4–6 w
 
 **Capstone III:** [Deploy a deep-learning application](level-3-advanced/capstone-deploy-dl-app)
 
-### Level 4 — PhD level
+### Level 4 , PhD level
 
 | # | Unit | Est. time |
 |---|---|---|
@@ -130,7 +130,7 @@ cd ai-ml-course-complete
 bash setup/setup_env.sh              # Levels 1-2
 bash setup/setup_env.sh --full       # Levels 1-4 (adds PyTorch, transformers, MLOps tools)
 
-# Option B: zero install — open any notebook in Google Colab or Kaggle
+# Option B: zero install , open any notebook in Google Colab or Kaggle
 ```
 
 Verify everything:
@@ -152,11 +152,11 @@ Each unit folder contains exactly four things:
 | File | What it is |
 |---|---|
 | `README.md` | Overview, theory summary, lab walkthrough, tools, video lessons, project brief |
-| `notebook.ipynb` | The hands-on lab — run every cell top to bottom |
+| `notebook.ipynb` | The hands-on lab , run every cell top to bottom |
 | `assessment.md` | Quiz + practical tasks + answer key and rubric |
 | `project/README.md` | Mini-project spec you complete before moving on |
 
-**Recommended loop:** read the README, watch 1–2 videos, run and finish the notebook, complete the mini project, pass the assessment, then update [`progress/PROGRESS_TRACKER.md`](progress/PROGRESS_TRACKER.md).
+**Recommended loop:** read the README, watch 1-2 videos, run and finish the notebook, complete the mini project, pass the assessment, then update [`progress/PROGRESS_TRACKER.md`](progress/PROGRESS_TRACKER.md).
 
 ---
 
@@ -164,9 +164,9 @@ Each unit folder contains exactly four things:
 
 | Option | GPU | Limits | Best for |
 |---|---|---|---|
-| Google Colab (free tier) | Yes (T4, variable) | Sessions expire; ~12 h/day | Levels 3–4 training runs |
+| Google Colab (free tier) | Yes (T4, variable) | Sessions expire; ~12 h/day | Levels 3-4 training runs |
 | Kaggle Notebooks | Yes (T4/P100, 30 h/week) | 9 h per session | Same, plus dataset hosting |
-| Local laptop | No | — | Levels 1–2, all notebook labs |
+| Local laptop | No | , | Levels 1-2, all notebook labs |
 | HF Spaces (free tier) | No (CPU) | 2 vCPU | Hosting demo apps (Capstone III) |
 | Streamlit Community Cloud | No | Resource limits | Hosting demo UIs (Capstone II) |
 
@@ -180,10 +180,10 @@ Open [`progress/PROGRESS_TRACKER.md`](progress/PROGRESS_TRACKER.md), copy it int
 
 ## Resources
 
-- [`resources/DATASETS.md`](resources/DATASETS.md) — every dataset used in the course, all free
-- [`resources/TOOLS.md`](resources/TOOLS.md) — the complete free toolchain
-- [`resources/YOUTUBE_LIBRARY.md`](resources/YOUTUBE_LIBRARY.md) — curated video lessons per unit
-- [`resources/RESEARCH_PAPERS.md`](resources/RESEARCH_PAPERS.md) — arXiv papers referenced from Unit 15 onward
+- [`resources/DATASETS.md`](resources/DATASETS.md) , every dataset used in the course, all free
+- [`resources/TOOLS.md`](resources/TOOLS.md) , the complete free toolchain
+- [`resources/YOUTUBE_LIBRARY.md`](resources/YOUTUBE_LIBRARY.md) , curated video lessons per unit
+- [`resources/RESEARCH_PAPERS.md`](resources/RESEARCH_PAPERS.md) , arXiv papers referenced from Unit 15 onward
 
 ---
 
@@ -191,7 +191,7 @@ Open [`progress/PROGRESS_TRACKER.md`](progress/PROGRESS_TRACKER.md), copy it int
 
 **Is this really free?** Yes. Every library is open source, every dataset is free to download, every video is on YouTube, and free compute tiers cover the whole course.
 
-**Do I need a GPU?** Not for Levels 1–2. From Unit 15 onward, Colab/Kaggle free GPUs are recommended, but small models still train on CPU.
+**Do I need a GPU?** Not for Levels 1-2. From Unit 15 onward, Colab/Kaggle free GPUs are recommended, but small models still train on CPU.
 
 **Why no paid courses or certificates?** Because the goal is skill, not paperwork. Everything verifiable lives in this repo and in your own fork.
 
@@ -201,8 +201,8 @@ Open [`progress/PROGRESS_TRACKER.md`](progress/PROGRESS_TRACKER.md), copy it int
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md). Fixes to broken links, clearer explanations, and new unit proposals are all welcome — CI will lint and smoke-test your changes.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md). Fixes to broken links, clearer explanations, and new unit proposals are all welcome , CI will lint and smoke-test your changes.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT , see [`LICENSE`](LICENSE).
