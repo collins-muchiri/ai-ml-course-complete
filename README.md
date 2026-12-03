@@ -1,5 +1,7 @@
 # AI & ML Course — Complete, Free, Four-Level Curriculum
 
+**Repository description:** A comprehensive, four-level, Python-first AI and machine learning curriculum with 27 hands-on units and capstone projects covering classical ML, deep learning, neural networks, LLM engineering, MLOps, and research practice.
+
 [![CI](https://github.com/collins-muchiri/ai-ml-course-complete/actions/workflows/ci.yml/badge.svg)](https://github.com/collins-muchiri/ai-ml-course-complete/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
