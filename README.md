@@ -220,3 +220,6 @@ MIT - see [`LICENSE`](LICENSE).
 - **[Contribute](CONTRIBUTING.md):** propose lesson corrections, tests and learning improvements.
 
 The course separates static curriculum validation from notebook execution. The CI workflow checks the required structure of all 27 units and executes only the fast, offline notebooks listed in `.ci/notebook-smoke.txt`. Other notebooks remain subject to unit-specific or manual execution review, especially where downloads or GPU resources are required.
+
+- **[Choose your Kamama course](docs/COURSE_ECOSYSTEM.md):** compare the three curricula and select an entry pathway.
+- **[Portfolio evidence standard](docs/PORTFOLIO_EVIDENCE_STANDARD.md):** common expectations for provenance, implementation, reproducibility, evaluation and communication.
