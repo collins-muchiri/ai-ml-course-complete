@@ -77,7 +77,7 @@ Neither dominates — hence the Unit 09 project compares them under the same CV 
 
 ## Lab walkthrough
 
-`notebook.ipynb` (12 cells, ~20 min):
+`09-decision-trees-random-forests.ipynb` (12 cells, ~20 min):
 
 1. Load the breast cancer dataset with a stratified train/test split (seed 42).
 2. Train an unlimited tree vs a `max_depth=3` tree; compare train/test accuracy and
@@ -132,7 +132,7 @@ Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric 
 ## Files in this unit
 
 - [README.md](README.md) — this overview and theory summary
-- [notebook.ipynb](notebook.ipynb) — the hands-on lab, run top to bottom
+- [09-decision-trees-random-forests.ipynb](09-decision-trees-random-forests.ipynb) — the hands-on lab, run top to bottom
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — "Forest vs the rest" project spec
 

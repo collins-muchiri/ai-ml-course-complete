@@ -72,7 +72,7 @@ fitted on training rows only, inside a pipeline when it feeds a downstream model
 
 ## Lab walkthrough
 
-`notebook.ipynb` (12 cells, ~20 min):
+`11-clustering-dimensionality-reduction.ipynb` (12 cells, ~20 min):
 
 1. Load wine, standardize, and sweep k = 2..8: print inertia and silhouette per k,
    find the elbow at k = 3.
@@ -126,7 +126,7 @@ Knowledge quiz (10 MCQs), three practical tasks, answer key, and grading rubric 
 ## Files in this unit
 
 - [README.md](README.md) — this overview and theory summary
-- [notebook.ipynb](notebook.ipynb) — the hands-on lab, run top to bottom
+- [11-clustering-dimensionality-reduction.ipynb](11-clustering-dimensionality-reduction.ipynb) — the hands-on lab, run top to bottom
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — "Structure without labels" project spec
 
