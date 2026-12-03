@@ -66,7 +66,7 @@ After this unit you can:
 
 ## Lab walkthrough
 
-Open `notebook.ipynb` and run it top to bottom (PyTorch, offline, ~20 seconds on CPU):
+Open `25-generative-models.ipynb` and run it top to bottom (PyTorch, offline, ~20 seconds on CPU):
 
 1. **Data (cell 2).** make_moons with `random_state=42`, 1200 train / 300 test; data mean and std
    printed as the reference statistics every sample distribution is judged against.
@@ -124,7 +124,7 @@ grading rubric (quiz 40, practicals 45, code quality 15; pass at 70).
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — VAE + toy diffusion lab with printed statistics
+- [25-generative-models.ipynb](25-generative-models.ipynb) — VAE + toy diffusion lab with printed statistics
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — Toy generative lab project spec
 

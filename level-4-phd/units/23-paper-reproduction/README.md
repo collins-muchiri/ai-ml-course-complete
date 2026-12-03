@@ -59,7 +59,7 @@ After this unit you can:
 
 ## Lab walkthrough
 
-Open `notebook.ipynb` and run it top to bottom (pure NumPy, offline, ~10 seconds on a CPU):
+Open `23-paper-reproduction.ipynb` and run it top to bottom (pure NumPy, offline, ~10 seconds on a CPU):
 
 1. **Framing (cells 1–3).** The lab restates the Adam paper's central claim as three falsifiable
    claims C1–C3, each with a metric and a tolerance stated before looking at results.
@@ -119,7 +119,7 @@ ablations, negative results), three practical tasks, the answer key, and the gra
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — the offline reproduction lab (pure NumPy)
+- [23-paper-reproduction.ipynb](23-paper-reproduction.ipynb) — the offline reproduction lab (pure NumPy)
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — Paper dissection project spec
 

@@ -66,7 +66,7 @@ After this unit you can:
 
 ## Lab walkthrough
 
-Open `notebook.ipynb` and run it top to bottom (NumPy + SciPy, offline, ~30 seconds on CPU):
+Open `27-research-methodology.ipynb` and run it top to bottom (NumPy + SciPy, offline, ~30 seconds on CPU):
 
 1. **Design (cells 1–3).** The research question and two hypotheses (H1: Adam converges faster;
    H2: final accuracies indistinguishable) are stated before any run, with the 3x3 factor plan.
@@ -126,7 +126,7 @@ and the grading rubric (quiz 40, practicals 45, code quality 15; pass at 70).
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — the 3x3 mini study with statistics and mini paper
+- [27-research-methodology.ipynb](27-research-methodology.ipynb) — the 3x3 mini study with statistics and mini paper
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — Research proposal project spec
 

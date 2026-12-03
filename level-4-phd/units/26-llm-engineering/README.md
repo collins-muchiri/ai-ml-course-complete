@@ -71,7 +71,7 @@ After this unit you can:
 
 ## Lab walkthrough
 
-Open `notebook.ipynb` and run it top to bottom (scikit-learn only, fully offline):
+Open `26-llm-engineering.ipynb` and run it top to bottom (scikit-learn only, fully offline):
 
 1. **Root detection (cell 2).** `Path.cwd()` + parents + fallback paths locate the repo root from
    a notebook or script; it degrades to a built-in fallback corpus if run outside the repo.
@@ -129,7 +129,7 @@ cost, decision table, safety), three practical tasks, the answer key, and the gr
 ## Files in this unit
 
 - [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — mini-RAG lab over the course repo's own markdown
+- [26-llm-engineering.ipynb](26-llm-engineering.ipynb) — mini-RAG lab over the course repo's own markdown
 - [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
 - [project/README.md](project/README.md) — Course copilot project spec
 

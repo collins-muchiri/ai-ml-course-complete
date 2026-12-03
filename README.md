@@ -41,7 +41,7 @@ Estimated total: **~350 focused hours**. Most learners finish Level 1 in 4–6 w
 
 ## Navigation
 
-Use the [course navigation index](NAVIGATION.md) for a compact stage-by-stage route through lessons, capstones, environment setup and progress tracking. The notebooks are named after their lesson folders, making the file path identify the topic without relying on a generic `notebook.ipynb` name.
+Use the [course navigation index](NAVIGATION.md) for a compact stage-by-stage route through lessons, capstones, environment setup and progress tracking. The notebooks are named after their lesson folders, making the file path identify the topic without relying on a generic `lesson-named notebook` name.
 
 ## Full unit index
 
@@ -164,7 +164,7 @@ Each unit folder contains exactly four things:
 | File | What it is |
 |---|---|
 | `README.md` | Overview, theory summary, lab walkthrough, tools, video lessons, project brief |
-| `notebook.ipynb` | The hands-on lab — run every cell top to bottom |
+| `lesson-named notebook` | The hands-on lab — run every cell top to bottom |
 | `assessment.md` | Quiz + practical tasks + answer key and rubric |
 | `project/README.md` | Mini-project spec you complete before moving on |
 
