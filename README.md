@@ -215,6 +215,7 @@ MIT - see [`LICENSE`](LICENSE).
 - **[Learning experience standard](docs/LEARNING_EXPERIENCE_STANDARD.md):** the expected sequence and quality criteria for every unit.
 
 - **[Accessibility guide](docs/ACCESSIBILITY.md):** text alternatives, notebook access, compute constraints and manual review.
+- **[Learner pilot protocol](docs/LEARNER_PILOT.md):** proposed learner testing, evidence collection and release criteria.
 - **[Learner support](SUPPORT.md):** how to ask reproducible questions and participate in peer review.
 - **[Contribute](CONTRIBUTING.md):** propose lesson corrections, tests and learning improvements.
 
