@@ -1,7 +1,7 @@
-# Capstone II — Grading Rubric
+# Capstone II , Grading Rubric
 
 Total: 100 points. Pass mark: 70. The deployment row is bonus credit and can push a
-score above 100 conceptually — cap the recorded total at 100.
+score above 100 conceptually , cap the recorded total at 100.
 
 | # | Criterion | Points | What earns full marks | What loses marks |
 |---|---|---|---|---|

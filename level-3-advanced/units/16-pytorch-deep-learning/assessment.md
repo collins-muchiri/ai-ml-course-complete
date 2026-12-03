@@ -1,4 +1,4 @@
-# Unit 16 — Assessment
+# Unit 16 , Assessment
 
 ## Knowledge quiz
 
@@ -21,7 +21,7 @@
    - D) `train` and `eval`
 
 4. `model.eval()` affects which layers?
-   - A) None — it is only a flag for logging
+   - A) None , it is only a flag for logging
    - B) Linear layers only
    - C) Layers with train/inference behavior like Dropout and BatchNorm
    - D) Only the loss function
@@ -60,7 +60,7 @@
    - A) Once at construction
    - B) Every epoch (each full iteration)
    - C) Every epoch only if seeded
-   - D) Never — shuffle happens in Dataset
+   - D) Never , shuffle happens in Dataset
 
 ## Practical tasks
 
@@ -80,16 +80,16 @@
 
 ## Answer key
 
-1. B — PyTorch accumulates into `.grad`; zeroing prevents summing across steps.
-2. B — autograd replays the recorded operations in reverse, applying the chain rule.
-3. B — `__len__` and `__getitem__` are the only Dataset requirements.
-4. C — Dropout randomness and BatchNorm statistics differ between modes.
-5. B — mixing devices raises a runtime error; tensors must share the device.
-6. B — Adam estimates first/second gradient moments per parameter (Kingma & Ba, 2014).
-7. B — a dict of tensors is robust to refactors, portable, and device-mappable.
-8. C — if one batch cannot be memorized, the loop/model/optimizer is buggy.
-9. A — no graph is built during inference, saving memory and compute.
-10. B — each iteration over the DataLoader applies a fresh permutation.
+1. B , PyTorch accumulates into `.grad`; zeroing prevents summing across steps.
+2. B , autograd replays the recorded operations in reverse, applying the chain rule.
+3. B , `__len__` and `__getitem__` are the only Dataset requirements.
+4. C , Dropout randomness and BatchNorm statistics differ between modes.
+5. B , mixing devices raises a runtime error; tensors must share the device.
+6. B , Adam estimates first/second gradient moments per parameter (Kingma & Ba, 2014).
+7. B , a dict of tensors is robust to refactors, portable, and device-mappable.
+8. C , if one batch cannot be memorized, the loop/model/optimizer is buggy.
+9. A , no graph is built during inference, saving memory and compute.
+10. B , each iteration over the DataLoader applies a fresh permutation.
 
 ## Grading rubric
 

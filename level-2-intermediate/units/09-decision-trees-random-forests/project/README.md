@@ -1,10 +1,10 @@
-# Unit 09 Project — Forest vs the rest
+# Unit 09 Project , Forest vs the rest
 
 ## Goal
 
 Settle the classic question with data instead of folklore: on one dataset, under one
 honest protocol, how much does a tuned random forest actually beat plain logistic
-regression — and where does it lose? You will produce a small, reproducible
+regression , and where does it lose? You will produce a small, reproducible
 comparison notebook plus a short written verdict that another learner could check.
 
 ## Dataset
@@ -18,7 +18,7 @@ comparison notebook plus a short written verdict that another learner could chec
 
 - [ ] Use one fixed split protocol: either a stratified hold-out test set
       (`test_size=0.25, stratify=y, random_state=42`) with 5-fold CV on train, **or**
-      nested-free repeated CV — but apply the identical protocol to both models.
+      nested-free repeated CV , but apply the identical protocol to both models.
 - [ ] Tune the random forest over a small grid (at least `n_estimators`,
       `max_depth`, `max_features`) with `GridSearchCV` or `RandomizedSearchCV`
       (`random_state=42`) and report its best CV score and params.

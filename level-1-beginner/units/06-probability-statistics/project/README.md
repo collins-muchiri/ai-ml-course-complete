@@ -1,12 +1,12 @@
-# Unit 06 Project — Simulate to Understand
+# Unit 06 Project , Simulate to Understand
 
 ## Goal
 
-Use simulation — not formulas — to answer two questions that every working data scientist eventually faces: how large must a sample be before the Central Limit Theorem makes sample means look normal, and how often does a batch of hypothesis tests produce false alarms? You will design the experiments, run them with a seeded generator, and defend your conclusions in writing.
+Use simulation , not formulas , to answer two questions that every working data scientist eventually faces: how large must a sample be before the Central Limit Theorem makes sample means look normal, and how often does a batch of hypothesis tests produce false alarms? You will design the experiments, run them with a seeded generator, and defend your conclusions in writing.
 
 ## Dataset
 
-Self-generated simulation data with `np.random.default_rng(42)` — skewed and uniform source populations, plus synthetic H0-true test statistics. No downloads, fully offline.
+Self-generated simulation data with `np.random.default_rng(42)` , skewed and uniform source populations, plus synthetic H0-true test statistics. No downloads, fully offline.
 
 ## Requirements
 

@@ -1,16 +1,16 @@
-# Unit 16 Project — From scratch to torch
+# Unit 16 Project , From scratch to torch
 
 ## Goal
 
 Port the Unit 15 NumPy 2-layer MLP to PyTorch on the **same two-spiral
 dataset**, train both under identical conditions, and write a short
-migration-notes README. The deliverable is not the model — it is the
+migration-notes README. The deliverable is not the model , it is the
 demonstration that you understand exactly what the framework replaced.
 
 ## Dataset
 
 The two-spiral synthetic dataset from Unit 15 (200 points, 2 classes, noise
-0.15), generated in-code with `np.random.seed(42)` — identical function, so
+0.15), generated in-code with `np.random.seed(42)` , identical function, so
 both implementations see literally the same data.
 
 ## Requirements
@@ -19,7 +19,7 @@ both implementations see literally the same data.
 - [ ] NumPy baseline: your Unit 15 implementation (init, forward, backward,
       GD), full-batch, fixed epochs (e.g., 2500), lr 0.5.
 - [ ] PyTorch port: `nn.Module` with the same 2 -> 32 -> 2 shape and ReLU,
-      trained with SGD (not Adam) at the same lr for the same epochs — you
+      trained with SGD (not Adam) at the same lr for the same epochs , you
       are comparing implementations, not optimizers.
 - [ ] Same seed discipline: `torch.manual_seed(42)` and matching init
       philosophy (Kaiming for the torch version).
@@ -27,7 +27,7 @@ both implementations see literally the same data.
       side-by-side table at epochs 100, 500, 1000, 1500, 2000, 2500 with
       loss and accuracy columns.
 - [ ] Report final accuracies and note any gap; if they differ by more than
-      a few points, investigate (init scale? lr semantics? normalization?) —
+      a few points, investigate (init scale? lr semantics? normalization?) ,
       document what you found, even if unresolved.
 - [ ] Wrap torch usage so the script prints a clear message when torch is
       missing (mirror the lab's guarded-import pattern).
@@ -36,10 +36,10 @@ both implementations see literally the same data.
 
 ## Deliverables
 
-1. `spirals_numpy.py` — the NumPy reference implementation (from Unit 15).
-2. `spirals_torch.py` — the PyTorch port.
-3. `compare.py` — runs both, prints the side-by-side table.
-4. `MIGRATION_NOTES.md` — must include:
+1. `spirals_numpy.py` , the NumPy reference implementation (from Unit 15).
+2. `spirals_torch.py` , the PyTorch port.
+3. `compare.py` , runs both, prints the side-by-side table.
+4. `MIGRATION_NOTES.md` , must include:
    - a mapping table (e.g., `params dict -> nn.Parameter`,
      `hand-derived backward -> loss.backward()`,
      `manual softmax+CE -> nn.CrossEntropyLoss`),

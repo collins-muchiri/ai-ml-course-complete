@@ -1,4 +1,4 @@
-# Unit 13 — Assessment
+# Unit 13 , Assessment
 
 ## Knowledge quiz
 
@@ -37,7 +37,7 @@ sampled:**
 
 **Q6. `study.best_value` is:**
 - A. An unbiased estimate of generalization performance
-- B. The best cross-validated score among tried configurations — optimistic due to selection
+- B. The best cross-validated score among tried configurations , optimistic due to selection
 - C. The test-set score
 - D. The average of all trial scores
 
@@ -75,7 +75,7 @@ helps parameters that span orders of magnitude.
 
 **P2. Optuna with a categorical axis (15 points).** Add one new parameter to the
 study's objective: `max_iter` via
-`trial.suggest_categorical('max_iter', [60, 100])` — and rerun a 20-trial study
+`trial.suggest_categorical('max_iter', [60, 100])` , and rerun a 20-trial study
 (`TPESampler(seed=42)`). Report best value/params and the importance ranking if
 computable. Did adding the axis change the winner meaningfully?
 
@@ -102,19 +102,19 @@ Quiz: 1-B, 2-B, 3-B, 4-B, 5-B, 6-B, 7-B, 8-B, 9-B, 10-B.
 Practical answers: P1 the raw-uniform run wastes most samples near the top of the
 range; best CV typically comes out a few tenths of a percent lower than log-sampled.
 P2 with both `max_iter` values decent, TPE usually keeps the same leaf/regularization
-winner; importance now splits across the extra axis — the point is the importance
+winner; importance now splits across the extra axis , the point is the importance
 table, not the exact winner. P3 optimism ranking, most to least: `search.best_score_`
 and `study.best_value` (selection-biased, roughly tied), then nested CV mean (almost
 unbiased for the procedure), then the untouched test score of one pre-declared winner
-(no selection on test — but only valid because it was chosen without looking at test).
+(no selection on test , but only valid because it was chosen without looking at test).
 
 ## Grading rubric
 
 | Component | Points | What earns full marks |
 |---|---|---|
 | Knowledge quiz | 40 | 8+ correct with verified reasoning |
-| Practical 1 — space redesign | 15 | both runs reported, correct log-scale reasoning |
-| Practical 2 — extra Optuna axis | 15 | 20 trials, seed 42, importance attempted |
-| Practical 3 — honest report card | 15 | four rows, correct claims per row, correct optimism order |
+| Practical 1 , space redesign | 15 | both runs reported, correct log-scale reasoning |
+| Practical 2 , extra Optuna axis | 15 | 20 trials, seed 42, importance attempted |
+| Practical 3 , honest report card | 15 | four rows, correct claims per row, correct optimism order |
 | Code quality | 15 | seed 42, guarded importance call, runs top-to-bottom |
 | **Total** | **100** | **pass >= 70** |

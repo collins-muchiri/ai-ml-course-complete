@@ -1,4 +1,4 @@
-# Unit 04 Project — Tell a Story with 4 Charts
+# Unit 04 Project , Tell a Story with 4 Charts
 
 ## Goal
 
@@ -21,7 +21,7 @@ Any single dataset loadable with `sns.load_dataset` (tips, mpg, penguins, taxis,
 ## Deliverables
 
 - `story.ipynb` (or script + markdown) with the four questions, four charts, and the narrative
-- `chart1.png` through `chart4.png` — the saved figures
+- `chart1.png` through `chart4.png` , the saved figures
 - A two-line README note stating which dataset you chose and why
 
 ## Rubric

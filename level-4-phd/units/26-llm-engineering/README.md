@@ -1,4 +1,4 @@
-# Unit 26 — LLM Engineering
+# Unit 26 , LLM Engineering
 
 **Level 4 · Unit 26 · Est. 15 h · Prerequisites: Unit 25**
 
@@ -9,9 +9,9 @@ of LLMs at the level engineers need, the prompting patterns that actually change
 architecture that dominates applied work: retrieval-augmented generation (RAG). You will also learn
 to evaluate LLM systems with rubrics and your own eval sets, to engineer for cost and latency, to
 choose between prompting, fine-tuning, and RAG, and to defend against prompt injection and PII
-leakage. The lab builds a working mini-RAG over this course repository's own markdown files —
+leakage. The lab builds a working mini-RAG over this course repository's own markdown files ,
 chunking by heading, TF-IDF retrieval that runs offline everywhere, an assembled augmented prompt
-with citations, and a 10-query eval set scoring retrieval hit rate — with guarded optional cells
+with citations, and a 10-query eval set scoring retrieval hit rate , with guarded optional cells
 upgrading the retriever to sentence-transformers + FAISS.
 
 ## Learning objectives
@@ -50,7 +50,7 @@ After this unit you can:
 - **Chunking.** By heading (semantic units, coherent retrieved passages) vs fixed-size windows
   (predictable budgets, but can cut arguments in half). Heading chunking is the lab default.
 - **Vector search.** Embeddings map text to vectors where closeness means semantic similarity.
-  Exact search is O(N); FAISS indexes approximate nearest neighbors in sublinear time — the
+  Exact search is O(N); FAISS indexes approximate nearest neighbors in sublinear time , the
   standard open-source tool (https://github.com/facebookresearch/faiss).
 - **Evaluating LLM systems.** Build your own eval set: queries with expected sources (retrieval
   hit@k) and expected answer elements. Score generated answers with rubrics: faithfulness (does it
@@ -66,7 +66,7 @@ After this unit you can:
   (search, calculator, API), observes results, and iterates. Powerful, and it inherits every safety
   risk multiplied by actions.
 - **Safety.** Prompt injection: untrusted text in retrieved documents or user input can hijack
-  instructions — treat retrieved content as data, never as commands. PII: redact or gate what enters
+  instructions , treat retrieved content as data, never as commands. PII: redact or gate what enters
   the context. Abuse: rate-limit, log, and constrain outputs to your product's intent.
 
 ## Lab walkthrough
@@ -75,16 +75,16 @@ Open `notebook.ipynb` and run it top to bottom (scikit-learn only, fully offline
 
 1. **Root detection (cell 2).** `Path.cwd()` + parents + fallback paths locate the repo root from
    a notebook or script; it degrades to a built-in fallback corpus if run outside the repo.
-2. **Corpus + chunking (cells 3–4).** Globs collect the top-level README, resources, progress
+2. **Corpus + chunking (cells 3-4).** Globs collect the top-level README, resources, progress
    tracker, unit READMEs, project specs, and capstone READMEs; documents split at `##` headings
    into chunks (the text before the first heading is kept too).
-3. **TF-IDF retrieval (cells 5–6).** `TfidfVectorizer` (L2-normalized, so dot product = cosine) and
+3. **TF-IDF retrieval (cells 5-6).** `TfidfVectorizer` (L2-normalized, so dot product = cosine) and
    a `retrieve(query, k)` function; two demo queries print scored top chunks with source + heading.
-4. **Eval set (cells 7–8).** Ten queries, each with the file it should retrieve; hit@1 and hit@3
+4. **Eval set (cells 7-8).** Ten queries, each with the file it should retrieve; hit@1 and hit@3
    printed with skip logic for expected files absent from the current checkout.
-5. **Augmentation (cells 9–10).** `build_rag_prompt` assembles a grounded, citation-forcing prompt;
+5. **Augmentation (cells 9-10).** `build_rag_prompt` assembles a grounded, citation-forcing prompt;
    an extractive placeholder stands in for the LLM call offline.
-6. **Semantic upgrade (cells 11–12).** Optional and guarded: sentence-transformers + FAISS if both
+6. **Semantic upgrade (cells 11-12).** Optional and guarded: sentence-transformers + FAISS if both
    are installed (model download, Colab-friendly), FAISS over SVD-projected TF-IDF if only FAISS is
    present, otherwise printed pip/Colab instructions.
 
@@ -93,9 +93,9 @@ the demo prompt shows clean `[1]`/`[2]` citations pointing at real source files.
 
 ## Tools
 
-- scikit-learn (TF-IDF, cosine, TruncatedSVD) — the offline baseline, always available.
+- scikit-learn (TF-IDF, cosine, TruncatedSVD) , the offline baseline, always available.
 - faiss-cpu (https://github.com/facebookresearch/faiss) and sentence-transformers
-  (https://www.sbert.net/) — optional guarded semantic layer.
+  (https://www.sbert.net/) , optional guarded semantic layer.
 - Papers: GPT-3 https://arxiv.org/abs/2005.14165 , InstructGPT https://arxiv.org/abs/2203.02155 ,
   LoRA https://arxiv.org/abs/2106.09685 , Scaling Laws https://arxiv.org/abs/2001.08361
 
@@ -103,21 +103,21 @@ the demo prompt shows clean `[1]`/`[2]` citations pointing at real source files.
 
 | Lesson | Channel | Link / how to find |
 |---|---|---|
-| Deep dive into LLMs like ChatGPT — how the models work and how to build with them | Andrej Karpathy | https://www.youtube.com/watch?v=7xTGNNLPyMI |
-| Let's build GPT-2 (124M) — the transformer decoder internals from scratch | Andrej Karpathy | https://www.youtube.com/watch?v=l8pRSuU81PU |
-| MLOps Zoomcamp — production practices that apply to LLM systems too | DataTalks.Club | https://github.com/DataTalksClub/mlops-zoomcamp |
+| Deep dive into LLMs like ChatGPT , how the models work and how to build with them | Andrej Karpathy | https://www.youtube.com/watch?v=7xTGNNLPyMI |
+| Let's build GPT-2 (124M) , the transformer decoder internals from scratch | Andrej Karpathy | https://www.youtube.com/watch?v=l8pRSuU81PU |
+| MLOps Zoomcamp , production practices that apply to LLM systems too | DataTalks.Club | https://github.com/DataTalksClub/mlops-zoomcamp |
 
 ## Exercises
 
-1. **Chunking A/B test** — Add a fixed-window chunker (e.g., 400 characters with 50-character overlap) as an alternative to the lab's `##`-heading chunking, rebuild the TF-IDF index over the same corpus, and rerun the unchanged 10-query eval set. Report hit@1 and hit@3 for both chunkers side by side and state, in two sentences, which you would ship and why.
-2. **Harder queries** — Extend the eval set with 5 adversarial queries: paraphrases of existing heading titles, synonyms the corpus never uses, and one multi-file question. Diagnose the worst failure by printing the scored top-5 chunks, then test exactly one fix (raise k, add query expansion, or add the SVD-based semantic layer from the guarded cells) and report the new hit@1.
-3. **Score the answer layer** — Draft a three-criterion rubric (faithfulness, groundedness, relevance) with concrete 0/1/2 anchors, then score the lab's extractive placeholder answers on 3 of your eval queries. Identify one query where retrieval succeeded but the assembled prompt could still yield an unfaithful or uncited answer, and quote the prompt line you would change.
+1. **Chunking A/B test** , Add a fixed-window chunker (e.g., 400 characters with 50-character overlap) as an alternative to the lab's `##`-heading chunking, rebuild the TF-IDF index over the same corpus, and rerun the unchanged 10-query eval set. Report hit@1 and hit@3 for both chunkers side by side and state, in two sentences, which you would ship and why.
+2. **Harder queries** , Extend the eval set with 5 adversarial queries: paraphrases of existing heading titles, synonyms the corpus never uses, and one multi-file question. Diagnose the worst failure by printing the scored top-5 chunks, then test exactly one fix (raise k, add query expansion, or add the SVD-based semantic layer from the guarded cells) and report the new hit@1.
+3. **Score the answer layer** , Draft a three-criterion rubric (faithfulness, groundedness, relevance) with concrete 0/1/2 anchors, then score the lab's extractive placeholder answers on 3 of your eval queries. Identify one query where retrieval succeeded but the assembled prompt could still yield an unfaithful or uncited answer, and quote the prompt line you would change.
 
-Revisit [assessment.md](assessment.md) after attempting each exercise — its answer key shows the reasoning pattern expected.
+Revisit [assessment.md](assessment.md) after attempting each exercise , its answer key shows the reasoning pattern expected.
 
 ## Project
 
-Complete `project/README.md` — **Course copilot**. Ship the mini-RAG as a clean module + CLI, keep
+Complete `project/README.md` , **Course copilot**. Ship the mini-RAG as a clean module + CLI, keep
 the eval harness, and write an analysis of three failure cases with fixes you actually tried.
 
 ## Assessment
@@ -128,17 +128,17 @@ cost, decision table, safety), three practical tasks, the answer key, and the gr
 
 ## Files in this unit
 
-- [README.md](README.md) — this file
-- [notebook.ipynb](notebook.ipynb) — mini-RAG lab over the course repo's own markdown
-- [assessment.md](assessment.md) — quiz, practicals, answer key, rubric
-- [project/README.md](project/README.md) — Course copilot project spec
+- [README.md](README.md) , this file
+- [notebook.ipynb](notebook.ipynb) , mini-RAG lab over the course repo's own markdown
+- [assessment.md](assessment.md) , quiz, practicals, answer key, rubric
+- [project/README.md](project/README.md) , Course copilot project spec
 
 ## Further reading
 
-- Language Models are Few-Shot Learners (GPT-3) — in-context learning at scale:
+- Language Models are Few-Shot Learners (GPT-3) , in-context learning at scale:
   https://arxiv.org/abs/2005.14165
-- InstructGPT — training models to follow instructions: https://arxiv.org/abs/2203.02155
-- LoRA — Low-Rank Adaptation of Large Language Models: https://arxiv.org/abs/2106.09685
+- InstructGPT , training models to follow instructions: https://arxiv.org/abs/2203.02155
+- LoRA , Low-Rank Adaptation of Large Language Models: https://arxiv.org/abs/2106.09685
 - Scaling Laws for Neural Language Models: https://arxiv.org/abs/2001.08361
 - FAISS documentation: https://github.com/facebookresearch/faiss
 - sentence-transformers documentation: https://www.sbert.net/

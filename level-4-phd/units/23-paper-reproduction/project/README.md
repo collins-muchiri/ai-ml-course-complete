@@ -1,4 +1,4 @@
-# Unit 23 Project — Paper Dissection
+# Unit 23 Project , Paper Dissection
 
 ## Goal
 
@@ -43,10 +43,10 @@ availability, and the smallest public version of each that could support a Tier 
 
 ## Deliverables
 
-- `claims_table.md` — the claims-extraction table (5+ rows)
-- `feasibility.md` — the compute/feasibility assessment and tier decision
-- `reproduction_plan.md` — milestones, controls, seeds, risks
-- `reproduction_log.md` — started log with entry zero
+- `claims_table.md` , the claims-extraction table (5+ rows)
+- `feasibility.md` , the compute/feasibility assessment and tier decision
+- `reproduction_plan.md` , milestones, controls, seeds, risks
+- `reproduction_log.md` , started log with entry zero
 - A short `README.md` naming the paper, its arXiv link, and your chosen tier
 
 ## Rubric

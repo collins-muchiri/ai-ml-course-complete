@@ -1,4 +1,4 @@
-# Unit 09 — Assessment
+# Unit 09 , Assessment
 
 ## Knowledge quiz
 
@@ -91,7 +91,7 @@ explain in one sentence which method you would report to a stakeholder and why.
 Quiz: 1-B, 2-C, 3-C, 4-B, 5-B, 6-B, 7-B, 8-B, 9-B, 10-C.
 - 1-B: CART evaluates the weighted child impurity over every candidate split.
 - 2-C: with p = (0.6, 0.2, 0.2), Gini = 1 - (0.36 + 0.04 + 0.04) = 0.56.
-- 3-C: unlimited trees memorize training data — near-perfect train accuracy, weak test accuracy.
+- 3-C: unlimited trees memorize training data , near-perfect train accuracy, weak test accuracy.
 - 4-B: each draw misses ~1/e ≈ 36.8% of rows.
 - 5-B: random forests subsample features at every split, decorrelating trees.
 - 6-B: OOB rows act as a built-in validation set during training.
@@ -111,8 +111,8 @@ concave points", "worst radius") but diverge mid-table; report permutation.
 | Component | Points | What earns full marks |
 |---|---|---|
 | Knowledge quiz | 40 | 8+ correct with verified reasoning |
-| Practical 1 — depth sweep | 15 | correct table, seed 42, correct overfit conclusion |
-| Practical 2 — OOB vs validation | 15 | three estimates reported and compared |
-| Practical 3 — importance report | 15 | both methods computed, difference explained |
+| Practical 1 , depth sweep | 15 | correct table, seed 42, correct overfit conclusion |
+| Practical 2 , OOB vs validation | 15 | three estimates reported and compared |
+| Practical 3 , importance report | 15 | both methods computed, difference explained |
 | Code quality | 15 | seed 42, comments, no leakage, runs top-to-bottom |
 | **Total** | **100** | **pass >= 70** |

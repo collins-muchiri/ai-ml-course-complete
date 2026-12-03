@@ -1,9 +1,9 @@
-# Unit 10 Project — Boosting bake-off
+# Unit 10 Project , Boosting bake-off
 
 ## Goal
 
-Run a fair three-way race — `HistGradientBoostingRegressor` vs
-`RandomForestRegressor` vs `Ridge` — on a real regression dataset, and write the
+Run a fair three-way race , `HistGradientBoostingRegressor` vs
+`RandomForestRegressor` vs `Ridge` , on a real regression dataset, and write the
 one-page verdict a practitioner actually needs: when does boosting win, when is it
 not worth the complexity?
 
@@ -12,7 +12,7 @@ not worth the complexity?
 - **California Housing** via `sklearn.datasets.fetch_california_housing()`
   (20,640 rows, 8 numeric features, target = median house value; downloads ~2 MB
   on first use, then cached). No Kaggle account needed.
-- Cap features to their raw values (no feature engineering) — this is a model
+- Cap features to their raw values (no feature engineering) , this is a model
   bake-off, not a feature project.
 
 ## Requirements

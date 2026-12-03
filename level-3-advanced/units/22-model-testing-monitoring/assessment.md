@@ -1,4 +1,4 @@
-# Unit 22 — Assessment
+# Unit 22 , Assessment
 
 ## Knowledge quiz
 
@@ -52,7 +52,7 @@
 
 9. A shadow deployment serves:
    - A) The new model's outputs to users
-   - B) No user-facing outputs — the new model runs silently for comparison
+   - B) No user-facing outputs , the new model runs silently for comparison
    - C) Only the old model
    - D) Both models to random halves of users
 
@@ -64,35 +64,35 @@
 
 ## Practical tasks
 
-1. **Detector** — implement PSI from scratch; demonstrate its value on a
+1. **Detector** , implement PSI from scratch; demonstrate its value on a
    no-shift pair (< 0.1) and a shifted pair (> 0.25) you construct.
-2. **Behavior suite** — write one invariance test and one directional test
+2. **Behavior suite** , write one invariance test and one directional test
    for any sklearn classifier; both must pass.
-3. **Alarm policy** — given a 30-window simulation, set (threshold, consecutive
+3. **Alarm policy** , given a 30-window simulation, set (threshold, consecutive
    windows) so there are zero false alarms on the calm stream and detection
    within 5 windows on the shifted one. Report both numbers.
 
 ## Answer key
 
-1. B — contracts guard the pipeline's inputs.
-2. B — schema tests catch structural breakage.
-3. B — invariance means irrelevant perturbations do not flip outputs.
-4. B — covariate drift is about inputs only.
-5. C — the relation moves, not (necessarily) the inputs.
-6. B — it is a two-sample distribution comparison.
-7. B — 0.25 is the widely used "action" threshold.
-8. B — automatic retraining on drift can amplify problems; humans first.
-9. B — that silent comparison is the definition of shadowing.
-10. B — every window would fire; nobody trusts the pager anymore.
+1. B , contracts guard the pipeline's inputs.
+2. B , schema tests catch structural breakage.
+3. B , invariance means irrelevant perturbations do not flip outputs.
+4. B , covariate drift is about inputs only.
+5. C , the relation moves, not (necessarily) the inputs.
+6. B , it is a two-sample distribution comparison.
+7. B , 0.25 is the widely used "action" threshold.
+8. B , automatic retraining on drift can amplify problems; humans first.
+9. B , that silent comparison is the definition of shadowing.
+10. B , every window would fire; nobody trusts the pager anymore.
 
 ## Grading rubric
 
 | Criterion | Points |
 |---|---|
 | Quiz (10 × 4) | 40 |
-| Practical 1 — correct PSI with two demonstrations | 15 |
-| Practical 2 — meaningful behavior tests that pass | 15 |
-| Practical 3 — policy meets both constraints with evidence | 15 |
+| Practical 1 , correct PSI with two demonstrations | 15 |
+| Practical 2 , meaningful behavior tests that pass | 15 |
+| Practical 3 , policy meets both constraints with evidence | 15 |
 | Code quality | 15 |
 
 **Pass: 70 / 100.**

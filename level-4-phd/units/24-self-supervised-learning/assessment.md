@@ -1,4 +1,4 @@
-# Unit 24 — Assessment
+# Unit 24 , Assessment
 
 ## Knowledge quiz
 
@@ -66,8 +66,8 @@ Answer from the unit README and notebook. One correct option per question.
 
 ## Practical tasks
 
-1. **Second pretext.** Extend the notebook with a second pretext task — for example patch
-   permutation (shuffle 2x2 patches, predict the permutation) — and report its pretext accuracy
+1. **Second pretext.** Extend the notebook with a second pretext task , for example patch
+   permutation (shuffle 2x2 patches, predict the permutation) , and report its pretext accuracy
    and linear-probe accuracy using the identical protocol.
 
 2. **Probe comparison.** Add a kNN probe (scikit-learn `KNeighborsClassifier` on cached features)
@@ -80,24 +80,24 @@ Answer from the unit README and notebook. One correct option per question.
 
 ## Answer key
 
-1. B — Pretext tasks manufacture supervision from the raw data itself.
-2. B — Two views of the same image form the positive pair that InfoNCE pulls together.
-3. B — More negatives make the partner-selection task finer-grained, improving features.
-4. A — The projection head specializes to the pretext loss; features before it transfer better.
-5. B — Spatial redundancy means easy reconstruction unless most of the image is hidden.
-6. B — MAE explicitly transplants BERT's masked modeling to images.
-7. B — DINO's teacher is an EMA of the student; no labels are involved.
-8. B — The linear probe measures linear separability of frozen features.
-9. B — The control attributes the gain to the pretext task rather than the architecture.
-10. A — Shortcut learning defeats transfer even when pretext accuracy is high.
+1. B , Pretext tasks manufacture supervision from the raw data itself.
+2. B , Two views of the same image form the positive pair that InfoNCE pulls together.
+3. B , More negatives make the partner-selection task finer-grained, improving features.
+4. A , The projection head specializes to the pretext loss; features before it transfer better.
+5. B , Spatial redundancy means easy reconstruction unless most of the image is hidden.
+6. B , MAE explicitly transplants BERT's masked modeling to images.
+7. B , DINO's teacher is an EMA of the student; no labels are involved.
+8. B , The linear probe measures linear separability of frozen features.
+9. B , The control attributes the gain to the pretext task rather than the architecture.
+10. A , Shortcut learning defeats transfer even when pretext accuracy is high.
 
 ## Grading rubric
 
 | Component | Points | Notes |
 |---|---|---|
 | Knowledge quiz (10 questions) | 40 | 4 points per correct answer |
-| Practical 1 — second pretext task | 15 | Same protocol; pretext + probe numbers reported |
-| Practical 2 — kNN probe comparison | 15 | Four numbers reported; tracking discussed |
-| Practical 3 — multi-seed baseline + table | 15 | 3 seeds, mean +/- std, log format respected |
+| Practical 1 , second pretext task | 15 | Same protocol; pretext + probe numbers reported |
+| Practical 2 , kNN probe comparison | 15 | Four numbers reported; tracking discussed |
+| Practical 3 , multi-seed baseline + table | 15 | 3 seeds, mean +/- std, log format respected |
 | Code quality | 15 | Notebook reruns top to bottom; seeds fixed; guarded cells stay guarded |
 | **Total** | **100** | **Pass at 70** |

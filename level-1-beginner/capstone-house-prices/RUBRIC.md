@@ -1,4 +1,4 @@
-# Capstone I — Grading Rubric
+# Capstone I , Grading Rubric
 
 Score yourself honestly before submitting; a reviewer would check every row.
 **Pass: 70 / 100.**
@@ -20,6 +20,6 @@ Score yourself honestly before submitting; a reviewer would check every row.
 
 ## Common failure modes
 
-- Scaling before the train/test split (leakage) — Criterion 5 zeroed
-- Hyperparameters tuned by test-set score — Criterion 5 zeroed
-- Notebook with stale outputs that does not run top-to-bottom — Criteria 1–4 capped at half
+- Scaling before the train/test split (leakage) , Criterion 5 zeroed
+- Hyperparameters tuned by test-set score , Criterion 5 zeroed
+- Notebook with stale outputs that does not run top-to-bottom , Criteria 1-4 capped at half

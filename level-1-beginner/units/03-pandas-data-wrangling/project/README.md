@@ -1,8 +1,8 @@
-# Unit 03 Project — Dataset Dissection
+# Unit 03 Project , Dataset Dissection
 
 ## Goal
 
-Take one real dataset — the seaborn penguins — from raw to analysis-ready: audit every missing value, repair it with a justified strategy, produce a per-species summary table, export the cleaned result, and write five findings that a reader could verify from your numbers. This mirrors the cleaning half of every ML project.
+Take one real dataset , the seaborn penguins , from raw to analysis-ready: audit every missing value, repair it with a justified strategy, produce a per-species summary table, export the cleaned result, and write five findings that a reader could verify from your numbers. This mirrors the cleaning half of every ML project.
 
 ## Dataset
 
@@ -21,7 +21,7 @@ Take one real dataset — the seaborn penguins — from raw to analysis-ready: a
 ## Deliverables
 
 - `dissection.ipynb` (or a script) implementing the pipeline above
-- `penguins_clean.csv` — the exported cleaned table
+- `penguins_clean.csv` , the exported cleaned table
 - The five findings written in markdown at the end of the notebook or report
 
 ## Rubric

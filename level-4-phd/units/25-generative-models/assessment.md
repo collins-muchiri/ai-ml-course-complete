@@ -1,4 +1,4 @@
-# Unit 25 — Assessment
+# Unit 25 , Assessment
 
 ## Knowledge quiz
 
@@ -77,24 +77,24 @@ Answer from the unit README and notebook. One correct option per question.
 
 ## Answer key
 
-1. B — Generative models model the distribution and can produce new samples.
-2. B — GANs are defined by the adversarial minimax objective.
-3. B — The generator finds a few convincing modes and ignores the rest.
-4. B — The KL ties the aggregate posterior to the prior, enabling prior sampling.
-5. B — Sampling is non-differentiable; reparameterization routes gradients through mu and sigma.
-6. B — Posterior collapse is the latent being ignored with KL near zero.
-7. B — DDPM trains an epsilon-predictor with MSE against the added noise.
-8. B — Many gradual steps approximate the reverse process stably.
-9. B — FID-style metrics compare feature distributions of real and generated sets.
-10. A — Provenance, watermarking, and policies are part of responsible deployment.
+1. B , Generative models model the distribution and can produce new samples.
+2. B , GANs are defined by the adversarial minimax objective.
+3. B , The generator finds a few convincing modes and ignores the rest.
+4. B , The KL ties the aggregate posterior to the prior, enabling prior sampling.
+5. B , Sampling is non-differentiable; reparameterization routes gradients through mu and sigma.
+6. B , Posterior collapse is the latent being ignored with KL near zero.
+7. B , DDPM trains an epsilon-predictor with MSE against the added noise.
+8. B , Many gradual steps approximate the reverse process stably.
+9. B , FID-style metrics compare feature distributions of real and generated sets.
+10. A , Provenance, watermarking, and policies are part of responsible deployment.
 
 ## Grading rubric
 
 | Component | Points | Notes |
 |---|---|---|
 | Knowledge quiz (10 questions) | 40 | 4 points per correct answer |
-| Practical 1 — latent dimension study | 15 | Both variants trained; statistics and interpretation present |
-| Practical 2 — KL weight study | 15 | ELBO components recorded; collapse reasoning correct |
-| Practical 3 — 3-level diffusion | 15 | Implementation correct; before/after statistics compared |
+| Practical 1 , latent dimension study | 15 | Both variants trained; statistics and interpretation present |
+| Practical 2 , KL weight study | 15 | ELBO components recorded; collapse reasoning correct |
+| Practical 3 , 3-level diffusion | 15 | Implementation correct; before/after statistics compared |
 | Code quality | 15 | Notebook/scripts rerun top to bottom; seeds fixed; guarded cells intact |
 | **Total** | **100** | **Pass at 70** |

@@ -1,4 +1,4 @@
-# Unit 11 — Assessment
+# Unit 11 , Assessment
 
 ## Knowledge quiz
 
@@ -60,14 +60,14 @@ Each question is worth 4 points (10 x 4 = 40).
 
 **Q10. Before k-means or PCA you should standardize because:**
 - A. Both algorithms sort features alphabetically
-- B. Both are scale sensitive — distances/variance get dominated by large-range features
+- B. Both are scale sensitive , distances/variance get dominated by large-range features
 - C. Standardization removes outliers
 - D. sklearn requires float32 input
 
 ## Practical tasks
 
 **P1. k sweep on standardized wine (15 points).** Standardize the wine data (fit on
-all rows — this is unsupervised; document that choice). For k in 2..8, fit
+all rows , this is unsupervised; document that choice). For k in 2..8, fit
 `KMeans(n_init=10, random_state=42)` and print inertia and silhouette. State your
 chosen k from the elbow and from the best silhouette, and note whether they agree.
 
@@ -89,7 +89,7 @@ Quiz: 1-B, 2-B, 3-B, 4-B, 5-B, 6-B, 7-A, 8-B, 9-B, 10-B.
 - 1-B: k-means is coordinate descent on within-cluster squared distance.
 - 2-B: inertia is monotonically non-increasing in k, so more clusters always look better.
 - 3-B: a(i) is intra-cluster cohesion; b(i) is separation to the nearest foreign cluster.
-- 4-B: k-means partitions space into Voronoi cells — convex, round-ish clusters.
+- 4-B: k-means partitions space into Voronoi cells , convex, round-ish clusters.
 - 5-B: DBSCAN's noise class is for points not density-reachable from any core.
 - 6-B: too-large eps chains every point into one giant cluster.
 - 7-A: eigenvalue share of total variance, by definition.
@@ -102,15 +102,15 @@ k = 3 on standardized wine (silhouette ~0.28 at k = 3). P2 with noise=0.1, an ep
 around 0.3 recovers two clusters with near-perfect ARI; too-small eps fragments the
 moons (many clusters + heavy noise), too-large eps merges them into one. P3 digits
 need ~21 components for 90% and ~29 for 95%; reconstruction MSE is roughly 1-2 units
-versus pixel variance ~52 — about 30x compression with low distortion.
+versus pixel variance ~52 , about 30x compression with low distortion.
 
 ## Grading rubric
 
 | Component | Points | What earns full marks |
 |---|---|---|
 | Knowledge quiz | 40 | 8+ correct with verified reasoning |
-| Practical 1 — k sweep | 15 | full table, k justified by two criteria |
-| Practical 2 — DBSCAN sensitivity | 15 | >= 6 eps values, ARI reported, extremes explained |
-| Practical 3 — PCA report | 15 | all three quantities plus interpretation |
+| Practical 1 , k sweep | 15 | full table, k justified by two criteria |
+| Practical 2 , DBSCAN sensitivity | 15 | >= 6 eps values, ARI reported, extremes explained |
+| Practical 3 , PCA report | 15 | all three quantities plus interpretation |
 | Code quality | 15 | seed 42, comments, scaling applied, runs top-to-bottom |
 | **Total** | **100** | **pass >= 70** |

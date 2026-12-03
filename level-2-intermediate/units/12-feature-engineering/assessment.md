@@ -1,4 +1,4 @@
-# Unit 12 — Assessment
+# Unit 12 , Assessment
 
 ## Knowledge quiz
 
@@ -77,7 +77,7 @@ safe and why. One table, 4 rows, no code required.
 
 **P2. Pipeline build (15 points).** Recreate the lab's messy-dataset workflow but
 replace the LogisticRegression with `HistGradientBoostingClassifier`. Note: trees do
-not need scaling — decide whether to keep the scaler, keep the imputer (or rely on
+not need scaling , decide whether to keep the scaler, keep the imputer (or rely on
 native NaN support), and one-hot or ordinal-encode `city`. Report test accuracy and
 5-fold CV mean, and explain your preprocessing choices in 3-4 sentences.
 
@@ -108,7 +108,7 @@ Practical answers: P1 city = one-hot (low-cardinality nominal); tshirt_size = or
 P2 expect accuracy similar to lab (~0.75-0.85); trees tolerate unscaled features and
 NaNs natively, so dropping the scaler is fine, but keeping the pipeline still protects
 the encoding. P3 the stronger leak typically scores equal or slightly higher on the
-single split — that is exactly the trap; under repeated CV the leak inflates every
+single split , that is exactly the trap; under repeated CV the leak inflates every
 fold because test statistics contaminate each fold's training representation.
 
 ## Grading rubric
@@ -116,8 +116,8 @@ fold because test statistics contaminate each fold's training representation.
 | Component | Points | What earns full marks |
 |---|---|---|
 | Knowledge quiz | 40 | 8+ correct with verified reasoning |
-| Practical 1 — encoder triage | 15 | correct choice + reason per column |
-| Practical 2 — tree pipeline | 15 | working pipeline, justified preprocessing choices |
-| Practical 3 — leakage quantification | 15 | comparison done, direction + CV reasoning correct |
+| Practical 1 , encoder triage | 15 | correct choice + reason per column |
+| Practical 2 , tree pipeline | 15 | working pipeline, justified preprocessing choices |
+| Practical 3 , leakage quantification | 15 | comparison done, direction + CV reasoning correct |
 | Code quality | 15 | seed 42, comments, split-first order, runs top-to-bottom |
 | **Total** | **100** | **pass >= 70** |
