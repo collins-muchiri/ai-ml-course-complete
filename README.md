@@ -213,6 +213,8 @@ MIT - see [`LICENSE`](LICENSE).
 
 - **[Choose your learning pathway](LEARNING_PATHWAYS.md):** prerequisites, level selection, pacing, compute needs and completion evidence.
 - **[Learning experience standard](docs/LEARNING_EXPERIENCE_STANDARD.md):** the expected sequence and quality criteria for every unit.
+
+- **[Accessibility guide](docs/ACCESSIBILITY.md):** text alternatives, notebook access, compute constraints and manual review.
 - **[Learner support](SUPPORT.md):** how to ask reproducible questions and participate in peer review.
 - **[Contribute](CONTRIBUTING.md):** propose lesson corrections, tests and learning improvements.
 
