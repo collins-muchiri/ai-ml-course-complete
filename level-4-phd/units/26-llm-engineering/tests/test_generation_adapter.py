@@ -1,4 +1,5 @@
 """Offline tests for the optional Unit 26 generation adapter."""
+
 from __future__ import annotations
 
 import json
@@ -52,17 +53,21 @@ class GenerationAdapterTests(unittest.TestCase):
 
     def test_ollama_reports_unavailable_service(self) -> None:
         generator = OllamaGenerator()
-        with patch(
-            "generation_adapter.urlopen", side_effect=URLError("offline")
-        ), self.assertRaisesRegex(RuntimeError, "Could not reach Ollama"):
+        with (
+            patch("generation_adapter.urlopen", side_effect=URLError("offline")),
+            self.assertRaisesRegex(RuntimeError, "Could not reach Ollama"),
+        ):
             generator.generate("Question")
 
     def test_ollama_rejects_empty_response(self) -> None:
         generator = OllamaGenerator()
-        with patch(
-            "generation_adapter.urlopen",
-            return_value=MockResponse({"response": "  "}),
-        ), self.assertRaisesRegex(RuntimeError, "did not contain generated text"):
+        with (
+            patch(
+                "generation_adapter.urlopen",
+                return_value=MockResponse({"response": "  "}),
+            ),
+            self.assertRaisesRegex(RuntimeError, "did not contain generated text"),
+        ):
             generator.generate("Question")
 
     def test_ollama_requires_http_host_and_positive_timeout(self) -> None:
