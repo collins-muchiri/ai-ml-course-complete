@@ -17,6 +17,7 @@ Create a small adapter with one stable interface:
 ```python
 from typing import Protocol
 
+
 class TextGenerator(Protocol):
     def generate(self, prompt: str) -> str:
         """Return generated text for one prompt."""
