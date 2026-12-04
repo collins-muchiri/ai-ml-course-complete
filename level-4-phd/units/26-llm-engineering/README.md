@@ -143,3 +143,8 @@ cost, decision table, safety), three practical tasks, the answer key, and the gr
 - FAISS documentation: https://github.com/facebookresearch/faiss
 - sentence-transformers documentation: https://www.sbert.net/
 - Stanford CS224n course page (NLP with deep learning): https://web.stanford.edu/class/cs224n/
+
+
+## Optional full-generation extension
+
+The required notebook remains fully offline and uses an extractive placeholder after retrieval. Learners who have a local or hosted model may complete the [Optional Generation Extension](GENERATION_EXTENSION.md), which defines a provider-neutral adapter, answer-level evaluation, citation validation, abstention and prompt-injection tests. This extension is optional and must not require paid access or API credentials for the core unit assessment.

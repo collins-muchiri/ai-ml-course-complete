@@ -20,8 +20,8 @@ jobs:
         run: pip install ruff
       - name: Ruff check
         run: ruff check .
-      - name: Ruff format check (informational)
-        run: ruff format --check . || true
+      - name: Ruff format check
+        run: ruff format --check .
 
   notebook-smoke:
     name: Notebook smoke tests
@@ -37,3 +37,28 @@ jobs:
           pip install -r requirements.txt
       - name: Execute smoke-test notebooks
         run: python setup/run_notebook_smoke.py
+
+  curriculum-validation:
+    name: Curriculum integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate all unit guides, assessments, project briefs and notebook structures
+        run: python scripts/validate_curriculum.py
+
+  llm-generation-tests:
+    name: Unit 26 generation adapter tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test runner
+        run: python -m pip install pytest
+      - name: Run offline adapter tests
+        working-directory: level-4-phd/units/26-llm-engineering
+        run: python -m pytest -q tests/test_generation_adapter.py

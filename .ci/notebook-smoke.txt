@@ -6,3 +6,5 @@ level-1-beginner/units/01-python-foundations/notebook.ipynb
 level-1-beginner/units/02-numpy-numerical-computing/notebook.ipynb
 level-1-beginner/units/05-linear-algebra/notebook.ipynb
 level-3-advanced/units/15-neural-networks-from-scratch/notebook.ipynb
+level-2-intermediate/units/09-decision-trees-random-forests/notebook.ipynb
+level-4-phd/units/23-paper-reproduction/notebook.ipynb
