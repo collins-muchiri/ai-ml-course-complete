@@ -49,7 +49,7 @@ If several answers are no, start with the course's beginner or orientation stage
 
 ## Workload and completion
 
-The Academy is a 24-week plan at approximately 10-12 hours per week. The R Course has Fast, Standard and Deep pacing tracks. The AI/ML Course estimates approximately 350 focused hours across four levels. These are planning estimates, not guarantees.
+The Academy has a provisional 24-week pathway at approximately 10-12 hours per week; paired Python and R practice may take longer, and the schedule still needs learner-pilot validation. The R Course has Fast, Standard and Deep pacing tracks. The AI/ML Course has 275 documented unit hours; capstone time is not estimated. See its workload calculation for the scope and limitations of that estimate.
 
 A course is complete when you can produce the required work, explain your decisions, interpret limitations and reproduce the project. Repository completion is not an academic degree, accredited qualification, professional certification or guarantee of employment.
 

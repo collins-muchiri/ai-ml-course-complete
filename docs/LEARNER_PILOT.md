@@ -12,7 +12,7 @@ Pilot representative activities:
 - Level 3: Unit 15/16 deep learning, with hardware and time constraints recorded.
 - Level 4: Unit 23 paper reproduction or Unit 26 offline RAG.
 
-Each participant should complete at least one learning loop: read, run, practice, assess, apply and reflect. Do not require a participant to complete all 350 hours within the pilot.
+Each participant should complete at least one learning loop: read, run, practice, assess, apply and reflect. Do not require a participant to complete all 275 documented unit hours within the pilot. Record unit and capstone time separately so later course estimates can be validated.
 
 ## Evidence to collect
 

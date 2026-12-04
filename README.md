@@ -16,7 +16,7 @@ This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **t
 - Practitioners preparing for production MLOps work
 - Students and researchers who want to reproduce papers and run experiments properly
 
-**Prerequisites:** none for Level 1 beyond curiosity. Comfortable typing and a stable internet connection are enough. High-school math is revisited inside Units 5–6.
+**Prerequisites:** none for Level 1 beyond basic computer use. Units 05 and 06 review selected mathematics, but they are not a complete algebra or calculus course. Use the [math readiness guide](docs/MATH_READINESS.md) to identify topics to review before progressing.
 
 ---
 
@@ -27,9 +27,9 @@ This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **t
 | 1 - Beginner | [`level-1-beginner/`](level-1-beginner) | 01–08 | Python, NumPy, pandas, visualization, linear algebra, probability, core supervised learning, evaluation | House Prices regression |
 | 2 - Intermediate | [`level-2-intermediate/`](level-2-intermediate) | 09–14 | Tree ensembles, gradient boosting, clustering/DR, feature engineering, tuning, time series | Ship an ML product (API + UI) |
 | 3 - Advanced | [`level-3-advanced/`](level-3-advanced) | 15–22 | Neural nets from scratch, PyTorch, CNNs, NLP, transformers, fine-tuning, MLOps, testing/monitoring | Deploy a deep-learning app |
-| 4 - PhD level | [`level-4-phd/`](level-4-phd) | 23–27 | Paper reproduction, self-supervised learning, generative models, LLM engineering, research methodology | Reproduce a published paper |
+| 4 - Research practice | [`level-4-phd/`](level-4-phd) | 23-27 | Paper reproduction, self-supervised learning, generative models, LLM engineering, research methodology | Reproduce a published paper |
 
-Estimated total: **~350 focused hours** (about 35 weeks at 10 h/week). Actual duration depends on prior experience, compute access and time spent on assessments and capstones. Most learners finish Level 1 in 4–6 weeks at 10 h/week.
+The 27 unit estimates sum to **275 hours**. This is not a complete course total because capstone time is not separately estimated. See the [workload calculation](docs/WORKLOAD_ESTIMATE.md). At 10 hours per week, the unit estimates represent about 27.5 weeks before capstone work. Actual time depends on prior experience, compute access, troubleshooting, and assessment depth. Most learners should plan about six weeks for the 60 estimated Level 1 unit hours at 10 hours per week.
 
 ---
 
@@ -211,6 +211,8 @@ MIT - see [`LICENSE`](LICENSE).
 
 ## Learner support and quality standards
 
+- **[Mathematics readiness](docs/MATH_READINESS.md):** a self-check and bridge route for algebra, statistics, linear algebra and optimisation.
+- **[Workload estimate](docs/WORKLOAD_ESTIMATE.md):** unit-hour arithmetic and the unestimated capstone work.
 - **[Choose your learning pathway](LEARNING_PATHWAYS.md):** prerequisites, level selection, pacing, compute needs and completion evidence.
 - **[Learning experience standard](docs/LEARNING_EXPERIENCE_STANDARD.md):** the expected sequence and quality criteria for every unit.
 

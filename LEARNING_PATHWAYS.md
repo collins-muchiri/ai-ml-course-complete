@@ -31,7 +31,7 @@ No prior Python or machine-learning experience is required. If the terminal or b
 
 ## Pacing
 
-The course estimates approximately 350 focused hours. At 10 hours per week this is around 35 weeks, but actual time varies by prior experience and hardware. Plan separate time for troubleshooting, reading, assessments and capstones. Do not treat the unit estimates as guaranteed completion times.
+The 27 published unit estimates sum to 275 hours. Capstone time is not separately estimated, so this is not a complete end-to-end duration. At 10 hours per week the unit estimates represent about 27.5 weeks before capstone work. See the [workload calculation](docs/WORKLOAD_ESTIMATE.md) and [mathematics readiness guide](docs/MATH_READINESS.md). Actual time varies by prior experience, hardware and the time needed for assessment and troubleshooting.
 
 ## Compute and connectivity
 
