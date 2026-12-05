@@ -12,6 +12,10 @@ This repository is a complete, self-paced AI/ML curriculum. Every unit pairs **t
 
 ---
 
+## Decision-first unit notes
+
+Use the [27 one-page decision-first notes](DECISION_FIRST_NOTES.md) before working through each unit's notebook and assessment. Every note opens with a course artefact, gives the plain-language decision path, names a common wrong intuition and provides an optional formalism lane. The same file defines how repeated cohort questions feed the next revision.
+
 ## Who this is for
 
 - Complete beginners who want a rigorous path into machine learning
