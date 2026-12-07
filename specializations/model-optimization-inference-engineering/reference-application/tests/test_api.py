@@ -66,6 +66,7 @@ def test_liveness_does_not_require_model_artifact(tmp_path):
         )
         assert response.status_code == 503
 
+
 def test_invalid_model_artifact_keeps_service_unready(tmp_path):
     from fastapi.testclient import TestClient
 
