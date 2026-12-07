@@ -65,3 +65,16 @@ def test_liveness_does_not_require_model_artifact(tmp_path):
             json={"features": [0.0] * 12},
         )
         assert response.status_code == 503
+
+def test_invalid_model_artifact_keeps_service_unready(tmp_path):
+    from fastapi.testclient import TestClient
+
+    from app.main import create_app
+
+    model_path = tmp_path / "invalid.json"
+    model_path.write_text("[]", encoding="utf-8")
+
+    with TestClient(create_app(model_path)) as test_client:
+        assert test_client.get("/health/live").status_code == 200
+        assert test_client.get("/health/ready").status_code == 503
+
