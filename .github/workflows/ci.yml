@@ -62,3 +62,47 @@ jobs:
       - name: Run offline adapter tests
         working-directory: level-4-phd/units/26-llm-engineering
         run: python -m pytest -q tests/test_generation_adapter.py
+
+  inference-serving:
+    name: Inference serving tests and Docker smoke test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: specializations/model-optimization-inference-engineering/reference-application
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install application and developer dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Run lint and formatting checks
+        run: |
+          ruff check app scripts tests
+          ruff format --check app scripts tests
+      - name: Run automated tests
+        run: pytest -q
+      - name: Train, quantise and benchmark the model
+        run: |
+          python -m scripts.train_model
+          python -m scripts.quantization_experiment --max-accuracy-drop 0.03
+          python -m scripts.benchmark --warmup 20 --requests 100
+      - name: Build and smoke-test Docker image
+        run: |
+          docker build -t inference-serving-reference:ci .
+          docker run -d --rm --name inference-serving-ci -p 8000:8000 inference-serving-reference:ci
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:8000/health/ready; then
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs inference-serving-ci
+          exit 1
+      - name: Stop Docker container
+        if: always()
+        run: docker stop inference-serving-ci || true
