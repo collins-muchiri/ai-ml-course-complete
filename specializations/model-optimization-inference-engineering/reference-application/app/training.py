@@ -91,7 +91,7 @@ def train_model(output_path: str | Path) -> dict[str, Any]:
         "training_metrics": {
             "accuracy": float(accuracy_score(y_test, probabilities >= 0.5)),
             "roc_auc": float(roc_auc_score(y_test, probabilities)),
-            "test_examples": int(len(y_test)),
+            "test_examples": len(y_test),
         },
         "quantized": None,
     }
