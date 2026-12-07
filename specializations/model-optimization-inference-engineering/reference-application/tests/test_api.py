@@ -78,4 +78,3 @@ def test_invalid_model_artifact_keeps_service_unready(tmp_path):
     with TestClient(create_app(model_path)) as test_client:
         assert test_client.get("/health/live").status_code == 200
         assert test_client.get("/health/ready").status_code == 503
-
