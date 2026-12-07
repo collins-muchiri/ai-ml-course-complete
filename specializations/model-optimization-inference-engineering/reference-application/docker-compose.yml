@@ -1,0 +1,31 @@
+services:
+  inference-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: inference-serving-reference:local
+    container_name: inference-serving-api
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"
+      MODEL_PATH: /app/app/artifacts/model.json
+      PYTHONUNBUFFERED: "1"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health/ready', timeout=2)"
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s

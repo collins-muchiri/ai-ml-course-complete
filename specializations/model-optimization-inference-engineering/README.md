@@ -71,6 +71,10 @@ Pass requires 70% overall and all mandatory capstone gates: correctness, declare
 
 Choose a compact predictive service (for example, synthetic stockout-risk scoring, fault triage or demand forecasting) or an LLM inference service using a model with an appropriate licence. Produce a model card, workload brief, baseline, controlled optimisation experiments, tested API, benchmark report, deployment record, SLO, cost assumptions, runbook and architecture decision record. Use [CAPSTONE.md](CAPSTONE.md).
 
+## Runnable reference application
+
+Build and run the accompanying [inference-serving reference application](reference-application/README.md). It includes model benchmarking, a reproducible INT8 quantisation experiment, FastAPI single and batch endpoints, Docker packaging, automated tests, GHCR image publication and an optional controlled deployment workflow.
+
 ## Course files
 
 - [Five-perspective design review](DESIGN_REVIEW.md)
