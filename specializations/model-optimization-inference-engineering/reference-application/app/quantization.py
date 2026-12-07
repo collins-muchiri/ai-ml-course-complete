@@ -61,7 +61,7 @@ def quantize_model(
         "model_name": artifact["model_name"],
         "model_version": artifact["model_version"],
         "method": artifact["quantized"]["method"],
-        "test_examples": int(len(y_test)),
+        "test_examples": len(y_test),
         "baseline": {
             "accuracy": baseline_accuracy,
             "roc_auc": baseline_auc,
