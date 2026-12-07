@@ -9,25 +9,25 @@
   "description": "A four-level, Python-first curriculum that connects theory with notebooks, assessments, mini-projects and capstones. Build classical machine learning skills, neural networks, NLP, transformers, LLM applications and production-minded MLOps practices.",
   "panelTitle": "Concepts, experiments and deployable evidence",
   "panelNote": "Work through the theory, run the notebook, complete the assessment, build the mini-project and record your evidence before advancing.",
-  "duration": "4 levels · approximately 350 focused hours",
+  "duration": "Core units: 275 h; specialist pathway: approximately 80 h; capstones additional",
   "license": "MIT",
   "learningModel": "Use the course as a sequence of experiments. Record baselines, data splits, metrics, seeds, assumptions and limitations. Use free local, Colab or Kaggle compute appropriate to the task.",
   "stats": [
     {
-      "value": "27",
-      "label": "hands-on units"
+      "value": "36",
+      "label": "core + specialist modules"
     },
     {
       "value": "4",
-      "label": "progressive levels"
+      "label": "core learning levels"
     },
     {
-      "value": "4",
+      "value": "1",
+      "label": "specialist engineering path"
+    },
+    {
+      "value": "5",
       "label": "portfolio capstones"
-    },
-    {
-      "value": "Free",
-      "label": "open-source toolchain"
     }
   ],
   "tracks": [
@@ -50,6 +50,11 @@
       "mark": "04",
       "title": "Research level",
       "description": "Generative AI, LLMs and reproducibility"
+    },
+    {
+      "mark": "05",
+      "title": "Specialist engineering",
+      "description": "Model optimisation, inference performance and production systems"
     }
   ],
   "stages": [
@@ -246,6 +251,68 @@
           "summary": "Design rigorous experiments and communicate research findings."
         }
       ]
+    },
+    {
+      "id": "specialist",
+      "title": "Specialist Path · Model Optimization & Inference",
+      "period": "9 modules · approx. 80 h",
+      "summary": "Measure, optimise, serve and operate inference systems across compact predictive models and LLM workloads.",
+      "modules": [
+        {
+          "number": "S01",
+          "title": "Performance engineering and measurement",
+          "path": "specializations/model-optimization-inference-engineering/units/01-performance-engineering/README.md",
+          "summary": "Establish workload-aware baselines, tail latency, throughput and bottleneck hypotheses."
+        },
+        {
+          "number": "S02",
+          "title": "Inference fundamentals and execution paths",
+          "path": "specializations/model-optimization-inference-engineering/units/02-inference-fundamentals/README.md",
+          "summary": "Trace model execution, serving modes, preprocessing contracts and LLM prefill/decode."
+        },
+        {
+          "number": "S03",
+          "title": "Computation graphs, compilers and runtime optimisation",
+          "path": "specializations/model-optimization-inference-engineering/units/03-graphs-compilers-runtimes/README.md",
+          "summary": "Compare graph transforms, torch.compile, ONNX export and runtime execution."
+        },
+        {
+          "number": "S04",
+          "title": "Precision, quantisation and model compression",
+          "path": "specializations/model-optimization-inference-engineering/units/04-precision-quantization-compression/README.md",
+          "summary": "Evaluate low precision, quantisation, pruning, distillation and quality trade-offs."
+        },
+        {
+          "number": "S05",
+          "title": "Hardware-aware inference and kernel profiling",
+          "path": "specializations/model-optimization-inference-engineering/units/05-hardware-aware-inference/README.md",
+          "summary": "Diagnose compute, memory, launch and device-placement bottlenecks."
+        },
+        {
+          "number": "S06",
+          "title": "LLM inference and serving engines",
+          "path": "specializations/model-optimization-inference-engineering/units/06-llm-inference-serving/README.md",
+          "summary": "Study KV cache, batching, paged attention, speculative decoding and serving engines."
+        },
+        {
+          "number": "S07",
+          "title": "Production serving systems and API engineering",
+          "path": "specializations/model-optimization-inference-engineering/units/07-production-serving-systems/README.md",
+          "summary": "Build a tested inference API with bounded concurrency, observability and safe failure behaviour."
+        },
+        {
+          "number": "S08",
+          "title": "Azure ML and end-to-end deployment",
+          "path": "specializations/model-optimization-inference-engineering/units/08-azure-ml-end-to-end/README.md",
+          "summary": "Package, register, deploy, test and safely roll out an inference service."
+        },
+        {
+          "number": "S09",
+          "title": "Production operations, capacity and advanced systems design",
+          "path": "specializations/model-optimization-inference-engineering/units/09-production-operations-advanced-design/README.md",
+          "summary": "Design SLOs, capacity, cost models, incident response and advanced inference architectures."
+        }
+      ]
     }
   ],
   "featured": {
@@ -283,6 +350,26 @@
       "title": "Research papers",
       "path": "resources/RESEARCH_PAPERS.md",
       "description": "Follow the papers that underpin advanced units."
+    },
+    {
+      "title": "Model optimisation and inference specialisation",
+      "path": "specializations/model-optimization-inference-engineering/README.md",
+      "description": "Open the full specialist pathway, module map and learning routes."
+    },
+    {
+      "title": "Specialist capstone",
+      "path": "specializations/model-optimization-inference-engineering/CAPSTONE.md",
+      "description": "Build and defend an optimised, deployed and operable inference system."
+    },
+    {
+      "title": "External resource catalog",
+      "path": "specializations/model-optimization-inference-engineering/RESOURCE_CATALOG.md",
+      "description": "Microsoft, Coursera, framework documentation and selected videos."
+    },
+    {
+      "title": "Specialist progress tracker",
+      "path": "specializations/model-optimization-inference-engineering/PROGRESS_TRACKER.md",
+      "description": "Track specialist modules, capstone gates and portfolio evidence."
     }
   ]
 }
