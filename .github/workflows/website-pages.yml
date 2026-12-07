@@ -9,6 +9,7 @@ on:
       - 'level-3-advanced/**'
       - 'level-4-phd/**'
       - 'resources/**'
+      - 'specializations/**'
       - 'README.md'
       - '.github/workflows/website-pages.yml'
   workflow_dispatch:
