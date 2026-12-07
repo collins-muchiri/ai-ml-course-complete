@@ -9,13 +9,13 @@
   "description": "A four-level, Python-first curriculum that connects theory with notebooks, assessments, mini-projects and capstones. Build classical machine learning skills, neural networks, NLP, transformers, LLM applications and production-minded MLOps practices.",
   "panelTitle": "Concepts, experiments and deployable evidence",
   "panelNote": "Work through the theory, run the notebook, complete the assessment, build the mini-project and record your evidence before advancing.",
-  "duration": "Core units: 275 h; specialist pathway: approximately 80 h; capstones additional",
+  "duration": "Core units: 275 h; specialist pathway: approximately 80 h; inference-serving practicum and capstones additional",
   "license": "MIT",
   "learningModel": "Use the course as a sequence of experiments. Record baselines, data splits, metrics, seeds, assumptions and limitations. Use free local, Colab or Kaggle compute appropriate to the task.",
   "stats": [
     {
-      "value": "36",
-      "label": "core + specialist modules"
+      "value": "40",
+      "label": "core + specialist + practicum lessons"
     },
     {
       "value": "4",
@@ -55,6 +55,11 @@
       "mark": "05",
       "title": "Specialist engineering",
       "description": "Model optimisation, inference performance and production systems"
+    },
+    {
+      "mark": "06",
+      "title": "End-to-end engineering practicum",
+      "description": "Train, quantise, benchmark, serve, containerise, test and release a working inference API"
     }
   ],
   "stages": [
@@ -313,6 +318,38 @@
           "summary": "Design SLOs, capacity, cost models, incident response and advanced inference architectures."
         }
       ]
+    },
+    {
+      "id": "inference-practicum",
+      "title": "End-to-End Project · Inference Serving",
+      "period": "Applied engineering practicum",
+      "summary": "Take a deterministic model from stakeholder review through training, quantisation, benchmarking, FastAPI serving, Docker packaging, automated tests, CI release and controlled deployment.",
+      "modules": [
+        {
+          "number": "P01",
+          "title": "Stakeholder design review and acceptance criteria",
+          "path": "specializations/model-optimization-inference-engineering/DESIGN_REVIEW.md",
+          "summary": "Review the five specialist perspectives, design decisions, trade-offs and the evidence expected from the end-to-end project."
+        },
+        {
+          "number": "P02",
+          "title": "Build and run the inference-serving application",
+          "path": "specializations/model-optimization-inference-engineering/reference-application/README.md",
+          "summary": "Follow the complete hands-on guide for training, INT8 experiments, latency benchmarks, the FastAPI endpoints, Docker, automated tests, CI and optional deployment."
+        },
+        {
+          "number": "P03",
+          "title": "System architecture, source map and verification",
+          "path": "specializations/model-optimization-inference-engineering/reference-application/docs/WEBSITE_GUIDE.md",
+          "summary": "Explore the architecture, each source module, quality gates, API contract, CI release, deployment controls, portfolio evidence and known limitations."
+        },
+        {
+          "number": "P04",
+          "title": "Architecture decisions and engineering trade-offs",
+          "path": "specializations/model-optimization-inference-engineering/reference-application/docs/ENGINEERING_DECISIONS.md",
+          "summary": "Explain why the reference uses a small deterministic model, portable JSON artifacts, a thin API, measured quantisation and separate image publication and deployment."
+        }
+      ]
     }
   ],
   "featured": {
@@ -370,6 +407,11 @@
       "title": "Specialist progress tracker",
       "path": "specializations/model-optimization-inference-engineering/PROGRESS_TRACKER.md",
       "description": "Track specialist modules, capstone gates and portfolio evidence."
+    },
+    {
+      "title": "Inference-serving project walkthrough",
+      "path": "specializations/model-optimization-inference-engineering/reference-application/docs/WEBSITE_GUIDE.md",
+      "description": "A complete technical guide to the stakeholder review, model, quantisation, benchmarks, API, Docker, tests, CI/CD and deployment limitations."
     }
   ]
 }
