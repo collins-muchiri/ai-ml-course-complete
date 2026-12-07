@@ -76,9 +76,7 @@ class ModelBundle:
             "feature_names": self.artifact.get("feature_names", []),
             "variants": self.variants,
             "quantization": (
-                self.artifact["quantized"].get("method")
-                if self.artifact.get("quantized")
-                else None
+                self.artifact["quantized"].get("method") if self.artifact.get("quantized") else None
             ),
         }
 
@@ -92,9 +90,7 @@ class ModelBundle:
         if matrix.ndim == 1:
             matrix = matrix.reshape(1, -1)
         if matrix.ndim != 2 or matrix.shape[1] != self.feature_count:
-            raise ValueError(
-                f"Expected a two-dimensional input with {self.feature_count} features"
-            )
+            raise ValueError(f"Expected a two-dimensional input with {self.feature_count} features")
         if matrix.shape[0] == 0:
             raise ValueError("At least one feature row is required")
         if not np.isfinite(matrix).all():
