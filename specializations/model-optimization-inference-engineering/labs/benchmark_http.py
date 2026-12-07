@@ -35,9 +35,7 @@ def percentile(values: list[float], quantile: float) -> float | None:
     return ordered[lower] + (ordered[upper] - ordered[lower]) * fraction
 
 
-def send_request(
-    url: str, payload: dict[str, Any], timeout: float
-) -> dict[str, Any]:
+def send_request(url: str, payload: dict[str, Any], timeout: float) -> dict[str, Any]:
     """Send one JSON POST request and return timing and status information."""
     body = json.dumps(payload).encode("utf-8")
     request = urllib.request.Request(
@@ -88,12 +86,9 @@ def run_benchmark(
     wall_started = time.perf_counter()
     observations: list[dict[str, Any]] = []
 
-    with concurrent.futures.ThreadPoolExecutor(
-        max_workers=concurrency
-    ) as executor:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=concurrency) as executor:
         futures = [
-            executor.submit(send_request, url, payload, timeout)
-            for _ in range(request_count)
+            executor.submit(send_request, url, payload, timeout) for _ in range(request_count)
         ]
         for future in concurrent.futures.as_completed(futures):
             observations.append(future.result())
@@ -101,9 +96,7 @@ def run_benchmark(
     wall_seconds = time.perf_counter() - wall_started
     latencies = [row["latency_ms"] for row in observations]
     successes = sum(row["success"] for row in observations)
-    status_counts = Counter(
-        str(row["status_code"] or "no_response") for row in observations
-    )
+    status_counts = Counter(str(row["status_code"] or "no_response") for row in observations)
 
     return {
         "url": url,
@@ -113,9 +106,7 @@ def run_benchmark(
         "successful_requests": successes,
         "failed_requests": request_count - successes,
         "error_rate": (request_count - successes) / request_count,
-        "throughput_successful_rps": (
-            successes / wall_seconds if wall_seconds else 0.0
-        ),
+        "throughput_successful_rps": (successes / wall_seconds if wall_seconds else 0.0),
         "latency_ms": {
             "mean": statistics.fmean(latencies) if latencies else None,
             "p50": percentile(latencies, 0.50),
