@@ -67,7 +67,7 @@ jobs:
         run: |
           docker build \
             -t inference-serving-reference:ci \
-            specializations/model-optimization-inference-engineering/reference-application
+            .
       - name: Run container
         run: |
           docker run -d --rm --name inference-serving-ci -p 8000:8000 inference-serving-reference:ci
