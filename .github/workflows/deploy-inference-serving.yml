@@ -1,0 +1,73 @@
+name: Deploy Inference Serving API
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: GHCR image tag to deploy, preferably sha-<commit>
+        required: true
+        default: latest
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    name: Deploy to configured Docker host
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Validate image tag and deploy over SSH
+        uses: appleboy/ssh-action@v1.2.2
+        env:
+          IMAGE_TAG: ${{ inputs.image_tag }}
+          GHCR_READ_TOKEN: ${{ secrets.GHCR_READ_TOKEN }}
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
+          envs: IMAGE_TAG,GHCR_READ_TOKEN
+          script: |
+            set -eu
+            case "$IMAGE_TAG" in
+              ""|*[!A-Za-z0-9_.-]*)
+                echo "Invalid image tag"
+                exit 2
+                ;;
+            esac
+            if [ -z "$GHCR_READ_TOKEN" ]; then
+              echo "GHCR_READ_TOKEN is required"
+              exit 2
+            fi
+
+            mkdir -p "$HOME/inference-serving"
+            cd "$HOME/inference-serving"
+            curl --fail --silent --show-error \
+              https://raw.githubusercontent.com/collins-muchiri/ai-ml-course-complete/main/specializations/model-optimization-inference-engineering/reference-application/deploy/compose.yml \
+              -o compose.yml
+
+            echo "$GHCR_READ_TOKEN" | docker login ghcr.io \
+              --username collins-muchiri --password-stdin
+
+            IMAGE="ghcr.io/collins-muchiri/ai-ml-course-complete/inference-serving:$IMAGE_TAG"
+            PREVIOUS_IMAGE=$(docker inspect --format '{{.Config.Image}}' inference-api 2>/dev/null || true)
+            docker pull "$IMAGE"
+            INFERENCE_IMAGE="$IMAGE" docker compose -p inference-serving -f compose.yml up -d
+
+            HEALTH="starting"
+            for attempt in $(seq 1 30); do
+              HEALTH=$(docker inspect --format '{{if .State.Health}}{{.State.Health.Status}}{{else}}{{.State.Status}}{{end}}' inference-api 2>/dev/null || echo missing)
+              if [ "$HEALTH" = "healthy" ]; then
+                echo "Deployment is healthy: $IMAGE"
+                exit 0
+              fi
+              sleep 2
+            done
+
+            echo "Deployment did not become healthy: $HEALTH"
+            if [ -n "$PREVIOUS_IMAGE" ]; then
+              echo "Rolling back to $PREVIOUS_IMAGE"
+              INFERENCE_IMAGE="$PREVIOUS_IMAGE" docker compose -p inference-serving -f compose.yml up -d
+            fi
+            exit 1
