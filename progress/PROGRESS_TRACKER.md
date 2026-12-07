@@ -63,3 +63,15 @@ Tip: commit this file to your own fork so your progress has history.
 | II - ML product | | | |
 | III - DL app | | | |
 | IV - Paper reproduction | | | |
+
+
+## Specialist Path - Model Optimization, Inference & End-to-End Engineering
+
+See [specialist progress tracker](../specializations/model-optimization-inference-engineering/PROGRESS_TRACKER.md).
+
+- [ ] Complete Modules S01-S03: measurement, inference and graph/runtime optimisation
+- [ ] Complete Modules S04-S06: compression, hardware and LLM serving
+- [ ] Complete Modules S07-S09: API engineering, Azure deployment and operations
+- [ ] Complete the specialist capstone and mandatory assessment gates
+
+**Specialist pathway complete: [date]**

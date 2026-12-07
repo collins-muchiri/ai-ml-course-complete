@@ -232,3 +232,19 @@ The course separates static curriculum validation from notebook execution. The C
 
 - **[Choose your Kamama course](docs/COURSE_ECOSYSTEM.md):** compare the three curricula and select an entry pathway.
 - **[Portfolio evidence standard](docs/PORTFOLIO_EVIDENCE_STANDARD.md):** common expectations for provenance, implementation, reproducibility, evaluation and communication.
+
+
+---
+
+## Specialist pathway: Model Optimization, Inference & End-to-End Engineering
+
+The four core levels are complemented by a nine-module specialist pathway for engineers who need to measure, optimise, deploy and operate production inference systems. It extends Units 16 and 19-22 without duplicating their foundations.
+
+- [Specialist course guide](specializations/model-optimization-inference-engineering/README.md)
+- [Five-perspective design review](specializations/model-optimization-inference-engineering/DESIGN_REVIEW.md)
+- [Capstone specification](specializations/model-optimization-inference-engineering/CAPSTONE.md)
+- [Assessment rubric](specializations/model-optimization-inference-engineering/ASSESSMENT_RUBRIC.md)
+- [External resource catalog](specializations/model-optimization-inference-engineering/RESOURCE_CATALOG.md)
+- [Specialist progress tracker](specializations/model-optimization-inference-engineering/PROGRESS_TRACKER.md)
+
+The specialist modules cover performance measurement, inference execution paths, computation graphs and compilers, precision and quantisation, hardware-aware optimisation, LLM inference engines, API serving, Azure ML deployment, and production operations. The open-source core can be completed locally without a GPU or paid cloud account.
