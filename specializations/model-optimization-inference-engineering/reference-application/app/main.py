@@ -40,7 +40,7 @@ def create_app(model_path: str | Path | None = None) -> FastAPI:
         try:
             application.state.model_bundle = ModelBundle.load(resolved_model_path)
             LOGGER.info("Loaded model from %s", resolved_model_path)
-        except (FileNotFoundError, ValueError, KeyError):
+        except (FileNotFoundError, ValueError, KeyError, TypeError):
             LOGGER.exception("Model unavailable at startup: %s", resolved_model_path)
         yield
 
