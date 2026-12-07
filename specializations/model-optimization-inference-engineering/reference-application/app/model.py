@@ -51,13 +51,13 @@ class ModelBundle:
                 raise ValueError("Quantized weight scale must be finite and positive")
 
     @classmethod
-    def load(cls, path: str | Path) -> "ModelBundle":
+    def load(cls, path: str | Path) -> ModelBundle:
         """Load a JSON artifact. JSON avoids unsafe pickle deserialisation."""
         source = Path(path)
         with source.open("r", encoding="utf-8") as handle:
             artifact = json.load(handle)
         if not isinstance(artifact, dict):
-            raise ValueError("Model artifact root must be a JSON object")
+            raise TypeError("Model artifact root must be a JSON object")
         return cls(artifact)
 
     @property
